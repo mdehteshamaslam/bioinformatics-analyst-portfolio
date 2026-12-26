@@ -1,0 +1,40 @@
+{
+  "raw_probes": 54675,
+  "samples": 121,
+  "missing_or_nonfinite_cells": 0,
+  "dropped_incomplete_probes": 0,
+  "dropped_unmapped_ambiguous_controls": 11781,
+  "mapped_probes": 42894,
+  "collapsed_genes": 20848,
+  "min_log2": 2.312811642,
+  "max_log2": 16.04690273,
+  "tested_genes": 20824,
+  "untestable_genes": 24,
+  "bh_only": 7633,
+  "screened": 2399,
+  "higher": 1111,
+  "lower": 1288,
+  "rank_test_supported": 2378,
+  "loo_effect_threshold_retained": 2142,
+  "group_counts": {
+    "Tumor": 104,
+    "Normal": 17
+  },
+  "fdr_threshold": 0.05,
+  "absolute_log2fc_threshold": 1.0,
+  "pca_pc1_percent": 27.43907048254821,
+  "pca_pc2_percent": 11.62822694445731
+}
+gene_id gene_symbol  log2_fold_change         bh_q  mann_whitney_q
+   1300     COL10A1          3.577497 6.215496e-31    4.282558e-08
+  81607     NECTIN4          1.864932 3.612543e-26    1.143542e-07
+ 146330      FBXL16          1.531126 4.850591e-22    1.352279e-07
+   2261       FGFR3          1.400274 3.451161e-20    4.030767e-06
+  89765       RSPH1          1.862135 3.451161e-20    3.750207e-06
+ 131578      LRRC15          1.840573 1.407749e-19    7.223380e-08
+  57549       IGSF9          1.702173 1.407749e-19    5.234590e-07
+  57530         CGN          2.781405 2.061783e-19    9.693633e-08
+  26229      B3GAT3          1.217627 1.139270e-18    4.347780e-07
+  81610      FAM83D          2.475179 3.026460e-18    1.542854e-07
+  29089       UBE2T          2.057002 3.197678e-18    3.062553e-07
+ 124222       PAQR4          2.447045 4.619365e-18    4.851373e-08

@@ -1,0 +1,27 @@
+{
+  "raw_probes": 54675,
+  "samples": 121,
+  "missing_or_nonfinite_cells": 0,
+  "dropped_incomplete_probes": 0,
+  "dropped_unmapped_ambiguous_controls": 11781,
+  "mapped_probes": 42894,
+  "collapsed_genes": 20848,
+  "min_log2": 2.312811642,
+  "max_log2": 16.04690273,
+  "tested_genes": 20824,
+  "untestable_genes": 24,
+  "bh_only": 7633,
+  "screened": 2399,
+  "higher": 1111,
+  "lower": 1288,
+  "rank_test_supported": 2378,
+  "loo_effect_threshold_retained": 2142,
+  "group_counts": {
+    "Tumor": 104,
+    "Normal": 17
+  },
+  "fdr_threshold": 0.05,
+  "absolute_log2fc_threshold": 1.0,
+  "pca_pc1_percent": 27.43907048254821,
+  "pca_pc2_percent": 11.62822694445731
+}
