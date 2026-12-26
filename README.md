@@ -1,2 +1,11 @@
-# bioinformatics-analyst-portfolio
-Reproducible bioinformatics analyst projects using public research datasets, Python/R, statistical analysis and scientific visualizations.
+# Bioinformatics Analyst Portfolio
+
+**Mohd Ehtesham** · Reproducible bioinformatics analyst projects
+
+Independent analyses of publicly accessible research data, with a transparent scientific question, verified inputs, QC, code, statistical interpretation and documented limitations. Research only; no clinical advice or unvalidated diagnostic claims.
+
+| Project | Data | Method |
+|---|---|---|
+| [01 · Breast cancer transcriptomics](2026-12-26-breast-cancer-transcriptomics/) | NCBI GEO GSE42568 / GPL570 | Microarray QC, gene annotation, Welch tests, BH correction, PCA and sensitivity analysis |
+
+Each dated project has setup and data retrieval instructions in its README. Raw datasets are excluded unless redistribution is explicitly permitted.
