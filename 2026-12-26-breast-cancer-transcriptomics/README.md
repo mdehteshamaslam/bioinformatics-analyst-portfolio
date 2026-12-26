@@ -137,7 +137,7 @@ python analysis.py
 python -m unittest -v test_analysis.py
 ```
 
-The script creates data/, , and  as required. The first run downloads about 30 MB of archived data; subsequent runs reuse files after checking hashes. No credentials are needed. If upstream data change, the script fails rather than silently analyzing a revision. Review source changes before updating expected hashes. Open report.html in a browser after running.
+The script creates data/ as required and writes aggregate outputs alongside the code. The first run downloads about 30 MB of archived data; subsequent runs reuse files after checking hashes. No credentials are needed. If upstream data change, the script fails rather than silently analyzing a revision. Review source changes before updating expected hashes. Open report.html in a browser after running.
 
 - [analysis.py](analysis.py): acquisition, validation, preprocessing, statistics, plots and HTML.
 - [test_analysis.py](test_analysis.py): synthetic contrast validation against SciPy plus real-output consistency tests.
