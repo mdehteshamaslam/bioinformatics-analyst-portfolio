@@ -1,0 +1,116 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py:131: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py", line 255, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+{
+  "raw_cells": 2700,
+  "raw_features": 32738,
+  "nonzero_entries": 2286884,
+  "duplicate_gene_symbols": 95,
+  "retained_cells": 2638,
+  "excluded_cells": 62,
+  "low_genes": 0,
+  "high_genes": 5,
+  "low_umi": 0,
+  "high_mito": 57,
+  "raw_median_umis": 2197.0,
+  "raw_median_genes": 817.0,
+  "raw_median_mito_percent": 2.02963924407959,
+  "retained_features": 13656,
+  "hvg": 1500,
+  "n_clusters": 8,
+  "annotated_cells": 2309,
+  "primary_composition": {
+    "T cells": 1128,
+    "B cells": 341,
+    "NK cells": 154,
+    "Monocytes": 655,
+    "Dendritic-like": 31,
+    "Platelet-like": 0,
+    "Unresolved": 329
+  },
+  "pca_pc1_percent": 2.854583740234375,
+  "pca_pc2_percent": 1.9592972993850708,
+  "alt_neighbor_clusters": 7,
+  "alt_neighbor_ari": 0.9419534476909431,
+  "alt_neighbor_label_agreement": 0.9772554965883244,
+  "relaxed_cells": 2692,
+  "relaxed_clusters": 8,
+  "relaxed_ari": 0.9093569749123205,
+  "relaxed_label_agreement": 0.9776345716451857,
+  "available_panels": {
+    "T cells": [
+      "CD3D",
+      "CD3E",
+      "CD2",
+      "LCK"
+    ],
+    "B cells": [
+      "MS4A1",
+      "CD79A",
+      "CD79B",
+      "CD19",
+      "BANK1"
+    ],
+    "NK cells": [
+      "GNLY",
+      "NKG7",
+      "KLRD1",
+      "PRF1",
+      "NCR1"
+    ],
+    "Monocytes": [
+      "LST1",
+      "LYZ",
+      "TYROBP",
+      "CTSS",
+      "FCN1",
+      "MS4A7"
+    ],
+    "Dendritic-like": [
+      "FCER1A",
+      "CD1C",
+      "CLEC10A",
+      "CD1E"
+    ],
+    "Platelet-like": [
+      "PPBP",
+      "PF4",
+      "NRGN",
+      "RGS18"
+    ]
+  }
+}
+ cluster  cells putative_label     best_panel  panel_score      runner_up  score_margin  supporting_markers   percent  median_umis  median_genes  median_mito_percent
+       1    975        T cells        T cells     0.503481 Dendritic-like      0.592648                   4 36.959818       2330.0         816.0             1.690269
+       2    456      Monocytes      Monocytes     1.302190  Platelet-like      1.158922                   6 17.285823       2315.0         855.0             2.219272
+       3    341        B cells        B cells     1.763737 Dendritic-like      1.738017                   5 12.926459       1773.0         679.0             2.067416
+       4    329     Unresolved        T cells     0.593555       NK cells      0.041727                   4 12.471569       2000.0         806.0             2.351684
+       5    199      Monocytes      Monocytes     1.317897  Platelet-like      0.505610                   6  7.543594       3650.0        1215.0             2.407516
+       6    154       NK cells       NK cells     2.315884 Dendritic-like      2.392550                   4  5.837756       1906.5         890.0             1.964134
+       7    153        T cells        T cells     0.464165 Dendritic-like      0.508272                   4  5.799848       2404.0         796.0             2.165859
+       8     31 Dendritic-like Dendritic-like     4.295783      Monocytes      3.581823                   3  1.175133       5441.0        1573.0             2.117594
+    variant putative_label  cells   percent
+       Main        T cells   1128 42.759666
+       Main        B cells    341 12.926459
+       Main       NK cells    154  5.837756
+       Main      Monocytes    655 24.829416
+       Main Dendritic-like     31  1.175133
+       Main  Platelet-like      0  0.000000
+       Main     Unresolved    329 12.471569
+30-neighbor        T cells   1148 43.517817
+30-neighbor        B cells    343 13.002274
+30-neighbor       NK cells    156  5.913571
+30-neighbor      Monocytes    686 26.004549
+30-neighbor Dendritic-like      0  0.000000
+30-neighbor  Platelet-like      0  0.000000
+30-neighbor     Unresolved    305 11.561789
+ Relaxed QC        T cells   1156 42.942051
+ Relaxed QC        B cells    349 12.964339
+ Relaxed QC       NK cells    149  5.534918
+ Relaxed QC      Monocytes    665 24.702823
+ Relaxed QC Dendritic-like     32  1.188707
+ Relaxed QC  Platelet-like      0  0.000000
+ Relaxed QC     Unresolved    341 12.667162

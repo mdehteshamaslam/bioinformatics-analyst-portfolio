@@ -1,0 +1,9 @@
+cluster,cells,putative_label,best_panel,panel_score,runner_up,score_margin,supporting_markers,percent,median_umis,median_genes,median_mito_percent
+1,975,T cells,T cells,0.503481,Dendritic-like,0.592648,4,36.9598,2330,816,1.69027
+2,456,Monocytes,Monocytes,1.30219,Platelet-like,1.15892,6,17.2858,2315,855,2.21927
+3,341,B cells,B cells,1.76374,Dendritic-like,1.73802,5,12.9265,1773,679,2.06742
+4,329,Unresolved,T cells,0.593555,NK cells,0.0417274,4,12.4716,2000,806,2.35168
+5,199,Monocytes,Monocytes,1.3179,Platelet-like,0.50561,6,7.54359,3650,1215,2.40752
+6,154,NK cells,NK cells,2.31588,Dendritic-like,2.39255,4,5.83776,1906.5,890,1.96413
+7,153,T cells,T cells,0.464165,Dendritic-like,0.508272,4,5.79985,2404,796,2.16586
+8,31,Dendritic-like,Dendritic-like,4.29578,Monocytes,3.58182,3,1.17513,5441,1573,2.11759

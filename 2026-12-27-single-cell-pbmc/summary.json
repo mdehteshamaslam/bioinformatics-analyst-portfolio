@@ -1,0 +1,79 @@
+{
+  "raw_cells": 2700,
+  "raw_features": 32738,
+  "nonzero_entries": 2286884,
+  "duplicate_gene_symbols": 95,
+  "retained_cells": 2638,
+  "excluded_cells": 62,
+  "low_genes": 0,
+  "high_genes": 5,
+  "low_umi": 0,
+  "high_mito": 57,
+  "raw_median_umis": 2197.0,
+  "raw_median_genes": 817.0,
+  "raw_median_mito_percent": 2.02963924407959,
+  "retained_features": 13656,
+  "hvg": 1500,
+  "n_clusters": 8,
+  "annotated_cells": 2309,
+  "primary_composition": {
+    "T cells": 1128,
+    "B cells": 341,
+    "NK cells": 154,
+    "Monocytes": 655,
+    "Dendritic-like": 31,
+    "Platelet-like": 0,
+    "Unresolved": 329
+  },
+  "pca_pc1_percent": 2.854583740234375,
+  "pca_pc2_percent": 1.9592972993850708,
+  "alt_neighbor_clusters": 7,
+  "alt_neighbor_ari": 0.9419534476909431,
+  "alt_neighbor_label_agreement": 0.9772554965883244,
+  "relaxed_cells": 2692,
+  "relaxed_clusters": 8,
+  "relaxed_ari": 0.9093569749123205,
+  "relaxed_label_agreement": 0.9776345716451857,
+  "available_panels": {
+    "T cells": [
+      "CD3D",
+      "CD3E",
+      "CD2",
+      "LCK"
+    ],
+    "B cells": [
+      "MS4A1",
+      "CD79A",
+      "CD79B",
+      "CD19",
+      "BANK1"
+    ],
+    "NK cells": [
+      "GNLY",
+      "NKG7",
+      "KLRD1",
+      "PRF1",
+      "NCR1"
+    ],
+    "Monocytes": [
+      "LST1",
+      "LYZ",
+      "TYROBP",
+      "CTSS",
+      "FCN1",
+      "MS4A7"
+    ],
+    "Dendritic-like": [
+      "FCER1A",
+      "CD1C",
+      "CLEC10A",
+      "CD1E"
+    ],
+    "Platelet-like": [
+      "PPBP",
+      "PF4",
+      "NRGN",
+      "RGS18"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+test_graph_partition_seed (test_analysis.Tests.test_graph_partition_seed) ... ok
+test_normalization_size_factors (test_analysis.Tests.test_normalization_size_factors) ... ok
+test_qc_thresholds (test_analysis.Tests.test_qc_thresholds) ... ok
+test_real_summary (test_analysis.Tests.test_real_summary) ... ok
+test_report_artifacts (test_analysis.Tests.test_report_artifacts) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.029s
+
+OK

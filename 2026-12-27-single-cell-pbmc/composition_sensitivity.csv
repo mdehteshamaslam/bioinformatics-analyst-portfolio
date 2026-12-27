@@ -1,0 +1,22 @@
+variant,putative_label,cells,percent
+Main,T cells,1128,42.7597
+Main,B cells,341,12.9265
+Main,NK cells,154,5.83776
+Main,Monocytes,655,24.8294
+Main,Dendritic-like,31,1.17513
+Main,Platelet-like,0,0
+Main,Unresolved,329,12.4716
+30-neighbor,T cells,1148,43.5178
+30-neighbor,B cells,343,13.0023
+30-neighbor,NK cells,156,5.91357
+30-neighbor,Monocytes,686,26.0045
+30-neighbor,Dendritic-like,0,0
+30-neighbor,Platelet-like,0,0
+30-neighbor,Unresolved,305,11.5618
+Relaxed QC,T cells,1156,42.9421
+Relaxed QC,B cells,349,12.9643
+Relaxed QC,NK cells,149,5.53492
+Relaxed QC,Monocytes,665,24.7028
+Relaxed QC,Dendritic-like,32,1.18871
+Relaxed QC,Platelet-like,0,0
+Relaxed QC,Unresolved,341,12.6672
