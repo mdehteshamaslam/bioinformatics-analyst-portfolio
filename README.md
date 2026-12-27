@@ -7,5 +7,6 @@ Independent analyses of publicly accessible research data, with a transparent sc
 | Project | Data | Method |
 |---|---|---|
 | [01 · Breast cancer transcriptomics](2026-12-26-breast-cancer-transcriptomics/) | NCBI GEO GSE42568 / GPL570 | Microarray QC, gene annotation, Welch tests, BH correction, PCA and sensitivity analysis |
+| [02 · Single-cell immune composition](2026-12-27-single-cell-pbmc/) | 10x Genomics PBMC3k | Sparse QC, PCA, Louvain clustering, marker annotation and robustness |
 
 Each dated project has setup and data retrieval instructions in its README. Raw datasets are excluded unless redistribution is explicitly permitted.
