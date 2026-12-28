@@ -1,0 +1,12 @@
+test_category_mapping (test_analysis.BenchmarkTests.test_category_mapping) ... ok
+test_group_aggregation_and_reproducibility (test_analysis.BenchmarkTests.test_group_aggregation_and_reproducibility) ... ok
+test_literal_guard_can_lose_true_match (test_analysis.BenchmarkTests.test_literal_guard_can_lose_true_match) ... ok
+test_many_to_many_wrong_and_discordant (test_analysis.BenchmarkTests.test_many_to_many_wrong_and_discordant) ... ok
+test_missing_not_equal (test_analysis.BenchmarkTests.test_missing_not_equal) ... ok
+test_unknown_not_counted_as_disagreement (test_analysis.BenchmarkTests.test_unknown_not_counted_as_disagreement) ... ok
+test_wrong_unique_rs (test_analysis.BenchmarkTests.test_wrong_unique_rs) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.313s
+
+OK

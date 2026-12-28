@@ -1,0 +1,31 @@
+{'build': 'GRCh37', 'raw': 4625152, 'autosomal': 4420869, 'valid': 4419338, 'projected_duplicates': 0, 'nonunique_vid_records': 0, 'retained': 4419338}
+{'build': 'GRCh38', 'raw': 4625190, 'autosomal': 4420854, 'valid': 4418986, 'projected_duplicates': 0, 'nonunique_vid_records': 0, 'retained': 4418986}
+37->38 {'n_matched': 4418543, 'same_chr': 4418539, 'eligible': 4024530, 'cls_disagreement': 0}
+38->37 {'n_matched': 4418543, 'same_chr': 4418539, 'eligible': 4024530, 'cls_disagreement': 0}
+{
+  "reference_qc": {
+    "37->38": {
+      "n_matched": 4418543,
+      "same_chr": 4418539,
+      "eligible": 4024530,
+      "cls_disagreement": 0
+    },
+    "38->37": {
+      "n_matched": 4418543,
+      "same_chr": 4418539,
+      "eligible": 4024530,
+      "cls_disagreement": 0
+    }
+  },
+  "primary_n": 4024530,
+  "primary_naive_discordant": 89966,
+  "primary_guard_discordant": 0,
+  "primary_reduction_pct_point": 2.2354411571040593,
+  "primary_recovery_cost_pct_point": 0.10003652600427415,
+  "block_bootstrap": {
+    "chromosomes": 22,
+    "replicates": 2000,
+    "lo_pct_point": 2.0190114828155754,
+    "hi_pct_point": 2.4398313752989575
+  }
+}

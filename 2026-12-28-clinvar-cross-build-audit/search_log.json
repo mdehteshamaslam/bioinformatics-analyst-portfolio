@@ -1,0 +1,574 @@
+[
+  {
+    "phase": "rejected",
+    "label": "PubMed",
+    "query": "ClinVar GRCh37 GRCh38 variant matching rsID dbSNP assembly reference build indels identifier harmonization",
+    "domains": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "pmc.ncbi.nlm.nih.gov"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "T2T-CHM13 reference genome reduces mapping bias and enhances alignment accuracy at disease-associated variants",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595211/"
+      },
+      {
+        "title": "Ensembl variation resources",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894800/"
+      },
+      {
+        "title": "Principles and Recommendations for Standardizing the Use of the Next-Generation Sequencing Variant File in Clinical Settings",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5417043/"
+      },
+      {
+        "title": "Evaluation of Liftover Tools for the Conversion of Genome Reference Consortium Human Build 37 to Build 38 Using ClinVar Variants",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10606611/"
+      },
+      {
+        "title": "ClinVar: improvements to accessing data",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943040/"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "rejected",
+    "label": "Scholarly",
+    "query": "ClinVar variant identifier rsID cross assembly harmonization multi allelic SNV indel matching annotation benchmark",
+    "domains": [
+      "nature.com",
+      "academic.oup.com",
+      "biomedcentral.com",
+      "europepmc.org"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Next-generation sequencing for constitutional variants in the clinical laboratory, 2021 revision: a technical standard of the American College of Medical Genetics and Genomics (ACMG)",
+        "url": "https://www.nature.com/articles/s41436-021-01139-4"
+      },
+      {
+        "title": "Ensembl 2022",
+        "url": "https://academic.oup.com/nar/article/50/D1/D988/6430486"
+      },
+      {
+        "title": "Empirical design of a variant quality control pipeline for whole genome sequencing data using replicate discordance",
+        "url": "https://www.nature.com/articles/s41598-019-52614-7.pdf#page=9"
+      },
+      {
+        "title": "ClinGen Variant Curation Interface: a variant classification platform for the application of evidence criteria from ACMG/AMP guidelines",
+        "url": "https://genomemedicine.biomedcentral.com/counter/pdf/10.1186/s13073-021-01004-8#page=6"
+      },
+      {
+        "title": "Toward streamline variant classification: discrepancies in variant nomenclature and syntax for ClinVar pathogenic variants across annotation tools",
+        "url": "https://humgenomics.biomedcentral.com/counter/pdf/10.1186/s40246-025-00778-x#page=9"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "rejected",
+    "label": "Preprint",
+    "query": "ClinVar rsID variant identifier cross build GRCh37 GRCh38 harmonization indels",
+    "domains": [
+      "biorxiv.org",
+      "medrxiv.org",
+      "arxiv.org"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Supplemental Note",
+        "url": "https://www.medrxiv.org/content/medrxiv/early/2024/05/31/2024.05.29.24307783/DC1/embed/media-1.pdf?download=true#page=1"
+      },
+      {
+        "title": "Supplemental Note",
+        "url": "https://www.medrxiv.org/content/medrxiv/early/2024/05/31/2024.05.29.24307783/DC1/embed/media-1.pdf?download=true#page=4"
+      },
+      {
+        "title": "Microsoft Word - 3906159-file00.docx",
+        "url": "https://www.medrxiv.org/content/10.1101/2024.11.01.24316571v1.full.pdf#page=5"
+      },
+      {
+        "title": "# Materials and Methods",
+        "url": "https://www.medrxiv.org/content/10.1101/2025.08.30.25334747v1.full.pdf#page=3"
+      },
+      {
+        "title": "Evaluation of GRCh38 and de novo haploid genome assemblies demonstrates the enduring quality of the reference assembly",
+        "url": "https://www.biorxiv.org/content/10.1101/072116v2.full.pdf#page=37"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "rejected",
+    "label": "Source",
+    "query": "ClinVar VCF GRCh37 GRCh38 VariationID RS dbSNP identifier multiple alleles NCBI download",
+    "domains": [
+      "ncbi.nlm.nih.gov"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Accessing and using data in ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/maintenance_use/"
+      },
+      {
+        "title": "Identifiers in ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/identifiers/"
+      },
+      {
+        "title": "Downloads",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/downloads/"
+      },
+      {
+        "title": "Variation Viewer",
+        "url": "https://trace.ncbi.nlm.nih.gov/variation/view/help/"
+      },
+      {
+        "title": "How to construct links to ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/linking/"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "rejected",
+    "label": "Code",
+    "query": "ClinVar GRCh37 GRCh38 rsID matching variation ID cross build indels benchmark",
+    "domains": [
+      "github.com",
+      "zenodo.org",
+      "osf.io"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "clinvar-link/docs/data.md at main · berntpopp/clinvar-link · GitHub",
+        "url": "https://github.com/berntpopp/clinvar-link/blob/main/docs/data.md"
+      },
+      {
+        "title": "GitHub - HTGenomeAnalysisUnit/rsid_tools: Small utilities to play with dbSNP rsID: annotate rsID for a var or get position for an rsID · GitHub",
+        "url": "https://github.com/HTGenomeAnalysisUnit/rsid_tools"
+      },
+      {
+        "title": "GitHub - Lavanya-sawant/Population_Genomics-project: Population-stratified allele-frequency analysis of pharmacogenomic variants: South Asian vs European (1000 Genomes) · GitHub",
+        "url": "https://github.com/Lavanya-sawant/Population_Genomics-project/"
+      },
+      {
+        "title": "allelix/README.md at main · allelix/allelix · GitHub",
+        "url": "https://github.com/allelix/allelix/blob/main/README.md"
+      },
+      {
+        "title": "Releases · allelix/allelix · GitHub",
+        "url": "https://github.com/allelix/allelix/releases"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "rejected",
+    "label": "Exact",
+    "query": "ClinVar cross-build dbSNP rsID join allele matching missingness indels SNVs variation ID between genome assemblies comparison",
+    "domains": null,
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Supplemental Note",
+        "url": "https://www.medrxiv.org/content/medrxiv/early/2024/05/31/2024.05.29.24307783/DC1/embed/media-1.pdf?download=true#page=4"
+      },
+      {
+        "title": "SPDI: Data Model for Variants and Applications at NCBI",
+        "url": "https://scispace.com/pdf/spdi-data-model-for-variants-and-applications-at-ncbi-4i67x3cy28.pdf#page=23"
+      },
+      {
+        "title": "Guide to using files from the ftp site or accessed via e-utilities",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/ftp_primer/"
+      },
+      {
+        "title": "Nucleic Acids Research, 2014, Vol. 42, D",
+        "url": "https://rcastoragev2.blob.core.windows.net/ab9dcc270e2233321d5d751706f26027/PMC3965032.pdf#page=2"
+      },
+      {
+        "title": "The ClinGen Allele Registry, Linked Data Hub, and Evidence Repository H3A-RDWG / ClinGen Workshop",
+        "url": "https://www.clinicalgenome.org/site/assets/files/5780/kevin_riehle-clingen_allele_registry-linked_data_hub-evidence_repository.pdf#page=56"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "rejected",
+    "label": "Industry",
+    "query": "bioinformatics analyst variant annotation genomics Python VCF harmonization reference genome job 2026",
+    "domains": null,
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Bioinformatics Analyst at Callieregroup — Apply | CareerPlan",
+        "url": "https://careerplan.io/jobs/gadcc018-bioinformatics-analyst-at-callieregroup"
+      },
+      {
+        "title": "Bioinformatics Analyst",
+        "url": "https://callieregroup.zohorecruit.com/recruit/PortalDetail.na?digest=u6RCQRHkFYC6J5ac54igRV.HM4CApGNHP7NPApd3oUE-&embedsource=CareerSite&iframe=true&jobid=531753000016264073&widgetid=531753000002251387"
+      },
+      {
+        "title": "Bioinformatics Scientist – NGS, Genomics & Pipeline Development - Gurugram, Haryana - Indeed.com",
+        "url": "https://in.indeed.com/viewjob?jk=f488668d36e48b0d"
+      },
+      {
+        "title": "175 Clinical sql python jobs in India | Glassdoor",
+        "url": "https://www.glassdoor.co.in/Job/clinical-sql-python-jobs-SRCH_KO0%2C19.htm"
+      },
+      {
+        "title": "6 Exome Sequencing Jobs and Vacancies - 28 December 2026 | Indeed",
+        "url": "https://in.indeed.com/q-exome-sequencing-jobs.html"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "PubMed",
+    "query": "ClinVar rsID ambiguity multi allelic variants incorrect clinical significance annotation variant classification discordant rsID",
+    "domains": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "pmc.ncbi.nlm.nih.gov"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Variant Classification Discordance: Contributing Factors and Predictive Models.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38008287/"
+      },
+      {
+        "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5753237/"
+      },
+      {
+        "title": "F1000Research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5941247/pdf/#page=23"
+      },
+      {
+        "title": "ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10347827/"
+      },
+      {
+        "title": "Human Variome Project Quality Assessment Criteria for Variation Databases",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317523/"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "Scholarly",
+    "query": "dbSNP rsID ClinVar allele specific clinical significance conflicting annotation transfer genotype cross reference assembly multi allelic variants",
+    "domains": [
+      "academic.oup.com",
+      "nature.com",
+      "biomedcentral.com",
+      "europepmc.org"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "The Ensembl Variant Effect Predictor",
+        "url": "https://genomebiology.biomedcentral.com/track/pdf/10.1186/s13059-016-0974-4#page=2"
+      },
+      {
+        "title": "Ensembl 2022",
+        "url": "https://academic.oup.com/nar/article/50/D1/D988/6430486"
+      },
+      {
+        "title": "Thomas et al. *BMC Bioinformatics* 2011, **12**(Suppl 4):S4",
+        "url": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-12-S4-S4#page=9"
+      },
+      {
+        "title": "tmVar 2.0: integrating genomic variant information from literature with dbSNP and ClinVar for precision medicine | Bioinformatics | Oxford Academic",
+        "url": "https://academic.oup.com/bioinformatics/article/34/1/80/4101939"
+      },
+      {
+        "title": "Recent advances of automated methods for searching and extracting genomic variant information from biomedical literature",
+        "url": "https://academic.oup.com/bib/article/22/3/bbaa142/5882186"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "Preprint",
+    "query": "ClinVar variant clinical significance misannotation rsID multiallelic variant identifier assembly variant annotation",
+    "domains": [
+      "biorxiv.org",
+      "medrxiv.org",
+      "arxiv.org"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "93353213",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.04.28.651081v1.full.pdf#page=27"
+      },
+      {
+        "title": "Regional nonsense constraint offers clinical and biological insights into rare genetic disorders",
+        "url": "https://www.medrxiv.org/content/10.1101/2024.10.10.24315185v1.full"
+      },
+      {
+        "title": "Supplemental Note",
+        "url": "https://www.medrxiv.org/content/medrxiv/early/2024/05/31/2024.05.29.24307783/DC1/embed/media-1.pdf?download=true#page=4"
+      },
+      {
+        "title": "# ClinVar Details",
+        "url": "https://www.biorxiv.org/content/10.1101/2023.08.11.550418v1.full.pdf#page=7"
+      },
+      {
+        "title": "# VariantKey",
+        "url": "https://www.biorxiv.org/content/10.1101/473744v3.full.pdf#page=1"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "Source citation",
+    "query": "ClinVar 2024 VCF RS field Variation ID ALLELEID CLNSIG dbSNP rsid multiple alleles same reference SNP ClinVar official citation terms of use NCBI",
+    "domains": null,
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "Identifiers in ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/identifiers/"
+      },
+      {
+        "title": "How to search ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/help/"
+      },
+      {
+        "title": "Representation of classifications in ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/clinsig/"
+      },
+      {
+        "title": "VCF Submissions",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK573545/"
+      },
+      {
+        "title": "Instructions for ClinVar submission spreadsheets",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/spreadsheet/"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "Code",
+    "query": "ClinVar rsID multi allele clinical significance ambiguous variant matching rsID-only annotation join wrong variant",
+    "domains": [
+      "github.com",
+      "zenodo.org",
+      "osf.io"
+    ],
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "clinvar/src/join_variant_summary_with_clinvar_alleles.py at master · macarthur-lab/clinvar · GitHub",
+        "url": "https://github.com/macarthur-lab/clinvar/blob/master/src/join_variant_summary_with_clinvar_alleles.py"
+      },
+      {
+        "title": "platform-docs/evidence.md at main · opentargets/platform-docs · GitHub",
+        "url": "https://github.com/opentargets/platform-docs/blob/main/evidence.md"
+      },
+      {
+        "title": "platform-docs/platform-docs/evidence.md at main · opentargets/platform-docs · GitHub",
+        "url": "https://github.com/opentargets/platform-docs/blob/main/platform-docs/evidence.md"
+      },
+      {
+        "title": "clinvar_ncbi/ClassificationOnClinVar.md at master · AR-Shicheng/clinvar_ncbi · GitHub",
+        "url": "https://github.com/AR-Shicheng/clinvar_ncbi/blob/master/ClassificationOnClinVar.md"
+      },
+      {
+        "title": "Some conflicting ClinVar interpretations could be displayed with better information · Issue #535 · exomiser/Exomiser · GitHub",
+        "url": "https://github.com/exomiser/Exomiser/issues/535"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "Exact",
+    "query": "ClinVar cross assembly rsID only annotation join clinical significance discordance false match variation ID benchmark GRCh37 GRCh38",
+    "domains": null,
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "How to search ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/help/"
+      },
+      {
+        "title": "How ClinVar validates submissions",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/validation/"
+      },
+      {
+        "title": "Comparison of the Record Report and the Variation Report",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/compare_displays/"
+      },
+      {
+        "title": "Clinotator: analyzing ClinVar variation reports to prioritize reclassification efforts",
+        "url": "https://f1000research.com/articles/7-462"
+      },
+      {
+        "title": "ClinVar This! Documentation",
+        "url": "https://clinvar-this.readthedocs.io/_/downloads/en/stable/pdf/#page=22"
+      }
+    ],
+    "status": "retrieved"
+  },
+  {
+    "phase": "revised",
+    "label": "Industry",
+    "query": "variant scientist bioinformatics jobs variant annotation VCF Python genomic data harmonization 2026 site:careers.*",
+    "domains": null,
+    "engine": "web search (domain restriction when supplied)",
+    "date": "2026-12-28",
+    "results": [],
+    "status": "no indexed results"
+  },
+  {
+    "phase": "revised",
+    "label": "Crossref scholarly metadata",
+    "query": "ClinVar rsID allele variant matching genome assembly clinical classification",
+    "engine": "Crossref REST query.bibliographic, rows=5",
+    "date": "2026-12-28",
+    "results": [
+      {
+        "title": "ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden",
+        "url": "https://doi.org/10.1186/s13073-023-01199-y"
+      },
+      {
+        "title": "Evaluating the Consistency of Smarcb1 Variant Classification and Assertions of Genotype-Phenotype Relationships in Clinvar",
+        "url": "https://doi.org/10.2139/ssrn.5170821"
+      },
+      {
+        "title": "A Submission-Level Analysis of Variant Classification and Concordance Among Saudi and Non-Saudi ClinVar Submitters",
+        "url": "https://doi.org/10.3390/genes17121589"
+      },
+      {
+        "title": "In-silico Analysis of NF1 Missense Variants in ClinVar: Translating Variant Predictions into Variant Interpretation and Classification",
+        "url": "https://doi.org/10.3390/ijms21030721"
+      },
+      {
+        "title": "ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden",
+        "url": "https://doi.org/10.1101/2022.10.26.22281567"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "Identifiers in ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/identifiers/"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "FAQ about using ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/faq/"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "Clinotator: analyzing ClinVar variation reports to prioritize reclassification efforts",
+        "url": "https://f1000research.com/articles/7-462"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "How ClinVar validates submissions",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/validation/"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "Variant identifiers | Human genetic variation",
+        "url": "https://www.ebi.ac.uk/training/online/courses/human-genetic-variation-introduction/variant-identification-and-analysis/variant-identifiers/"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "Baseline Annotation Training",
+        "url": "https://www.clinicalgenome.org/site/assets/files/6876/benefits_of_web_assisted_annotation_for_biocuration_breakout_session_8.pdf#page=53"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "How to search ClinVar",
+        "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/help/"
+      }
+    ]
+  },
+  {
+    "phase": "revised",
+    "label": "Exact endpoint follow-up",
+    "date": "2026-12-28",
+    "query": "ClinVar allele-specific rs identifier same rsID different pathogenicity variant annotation ambiguity benchmark variant ID",
+    "results": [
+      {
+        "title": "ClinGen Human Variant Database Application",
+        "url": "https://www.clinicalgenome.org/site/assets/files/3978/original_application_june_22_2018.pdf#page=15"
+      }
+    ]
+  }
+]

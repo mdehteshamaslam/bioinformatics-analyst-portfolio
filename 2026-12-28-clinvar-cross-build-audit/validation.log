@@ -1,0 +1,8 @@
+Independent pandas implementation agrees on all metrics in chr22, both directions.
+direction  chromosome            method     n  returned  abstain  multiple  correct  wrong  discordant  opposite  unknown_alt  exact_agreement
+   37->38          22          naive_rs 91701     59538    32163      9640    59538   9640        2067       232          784             True
+   37->38          22         unique_rs 91701     49898    41803      9640    49898      0           0         0            0             True
+   37->38          22 unique_rs_alleles 91701     59448    32253         0    59448      0           0         0            0             True
+   38->37          22          naive_rs 91701     59538    32163      9640    59538   9640        2067       232          784             True
+   38->37          22         unique_rs 91701     49898    41803      9640    49898      0           0         0            0             True
+   38->37          22 unique_rs_alleles 91701     59448    32253         0    59448      0           0         0            0             True
