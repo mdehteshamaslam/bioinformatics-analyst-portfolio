@@ -8,5 +8,8 @@ Independent analyses of publicly accessible research data, with a transparent sc
 |---|---|---|
 | [01 · Breast cancer transcriptomics](2026-12-26-breast-cancer-transcriptomics/) | NCBI GEO GSE42568 / GPL570 | Microarray QC, gene annotation, Welch tests, BH correction, PCA and sensitivity analysis |
 | [02 · Single-cell immune composition](2026-12-27-single-cell-pbmc/) | 10x Genomics PBMC3k | Sparse QC, PCA, Louvain clustering, marker annotation and robustness |
+| [03 · ClinVar cross-build classification-aware linkage audit](2026-12-28-clinvar-cross-build-audit/) | NCBI ClinVar 2026-12-15 GRCh37/GRCh38 VCFs | Variant identity QC, exposure/recovery, chromosome sensitivity and independent implementation |
+
+Projects 01–02 are portfolio/replication baselines. Project 03 is a provisionally novelty-screened research benchmark, not a claim of journal acceptance.
 
 Each dated project has setup and data retrieval instructions in its README. Raw datasets are excluded unless redistribution is explicitly permitted.
