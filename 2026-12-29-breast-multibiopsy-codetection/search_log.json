@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-29",
+  "rejected_candidate": [
+    {
+      "mode": "pubmed",
+      "query": "site:pubmed.ncbi.nlm.nih.gov APC two truncating mutations KRAS driver retention repeats colorectal cancer decay driver mutations intestinal transformation",
+      "results": [
+        {
+          "title": "The concerted action of oncogenic driver mutations directs global translation in intestinal epithelial cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34616863/",
+          "ref": "turn294682623search0"
+        },
+        {
+          "title": "Detection of therapeutically relevant and concomitant rare somatic variants in colorectal cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34641699/",
+          "ref": "turn294682623search1"
+        },
+        {
+          "title": "Combined Mutation of Apc, Kras, and Tgfbr2 Effectively Drives Metastasis of Intestinal Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29282223/",
+          "ref": "turn294682623search2"
+        },
+        {
+          "title": "Different APC genotypes in proximal and distal sporadic colorectal cancers suggest distinct WNT/β-catenin signalling thresholds for tumourigenesis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23085758/",
+          "ref": "turn294682623search3"
+        }
+      ]
+    },
+    {
+      "mode": "scholarly",
+      "query": "site:europepmc.org colorectal APC truncation position KRAS double hit Wnt driver mutation interdependence",
+      "results": [
+        {
+          "title": "Am. J. Hum. Genet. 62:77–85, 1998",
+          "url": "https://staging.europepmc.org/articles/PMC1376810/pdf/9443879.pdf#page=7",
+          "ref": "turn196637571search24"
+        },
+        {
+          "title": "Resource",
+          "url": null,
+          "ref": "turn196637571search25"
+        },
+        {
+          "title": "Resource",
+          "url": null,
+          "ref": "turn196637571search26"
+        },
+        {
+          "title": "Resource",
+          "url": null,
+          "ref": "turn196637571search27"
+        }
+      ]
+    },
+    {
+      "mode": "preprints",
+      "query": "site:biorxiv.org OR site:medrxiv.org APC KRAS truncation repeat retention colorectal cancer driver mutation priming",
+      "results": [
+        {
+          "title": "40349762",
+          "url": "https://www.biorxiv.org/content/10.1101/2024.07.10.602868v1.full.pdf#page=2",
+          "ref": "turn727119603search0"
+        },
+        {
+          "title": "Spectrum of somatic mutational features of colorectal tumors in ancestrally diverse populations",
+          "url": "https://www.medrxiv.org/content/10.1101/2024.03.11.24303880v1.full",
+          "ref": "turn727119603search1"
+        },
+        {
+          "title": "Comparative Proteogenomic Analysis of Right-sided Colon Cancer, Left-sided Colon Cancer and Rectal Cancers Reveal Distinct Mutational Profiles.",
+          "url": "https://www.biorxiv.org/content/10.1101/359679v2.full.pdf#page=12",
+          "ref": "turn727119603search2"
+        },
+        {
+          "title": "Development of an accessible gene expression bioinformatics pipeline to study driver mutations of colorectal cancer",
+          "url": "https://www.medrxiv.org/content/10.1101/2021.11.10.21266196v1.full",
+          "ref": "turn727119603search3"
+        }
+      ]
+    },
+    {
+      "mode": "dataset",
+      "query": "AACR GENIE CRC cohort colorectal APC truncating mutations KRAS C terminal 20 amino acid repeat decay driver mutations intestinal transformation dataset",
+      "results": [
+        {
+          "title": "Decay of driver mutations shapes the landscape of intestinal transformation",
+          "url": "https://www.nature.com/articles/s41586-025-09762-w",
+          "ref": "turn774329555search0"
+        },
+        {
+          "title": "Decay of driver mutations shapes the landscape of intestinal transformation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804087/",
+          "ref": "turn774329555search1"
+        },
+        {
+          "title": "Decay of driver mutations shape the landscape of intestinal",
+          "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/10907cc7-893e-4804-99da-2ca6b1460bc8/content#page=55",
+          "ref": "turn774329555search23"
+        },
+        {
+          "title": "Decay of driver mutations shape the landscape of intestinal",
+          "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/10907cc7-893e-4804-99da-2ca6b1460bc8/content#page=38",
+          "ref": "turn774329555search24"
+        }
+      ]
+    },
+    {
+      "mode": "code",
+      "query": "site:github.com OR site:zenodo.org OR site:osf.io APC KRAS colorectal cancer mutation truncating driver genotype analysis GENIE WNT",
+      "results": [
+        {
+          "title": "cbioportal/docs/user-guide/oql.md at master · cBioPortal/cbioportal · GitHub",
+          "url": "https://github.com/cbioportal/cbioportal/blob/master/docs/user-guide/oql.md",
+          "ref": "turn618061596search0"
+        },
+        {
+          "title": "GitHub - chrovis/cancer-molecular-profile: Tumor molecular profiles for various cancer types · GitHub",
+          "url": "https://github.com/chrovis/cancer-molecular-profile",
+          "ref": "turn618061596search1"
+        },
+        {
+          "title": "SangerOrganoidBiobank/scripts/Main_figures.Rmd at main · Garnett-Lab/SangerOrganoidBiobank · GitHub",
+          "url": "https://github.com/Garnett-Lab/SangerOrganoidBiobank/blob/main/scripts/Main_figures.Rmd",
+          "ref": "turn618061596search2"
+        },
+        {
+          "title": "GitHub - ggruenhagen3/coselens: Calculation of excess of non-synonymous mutations between two groups · GitHub",
+          "url": "https://github.com/ggruenhagen3/coselens",
+          "ref": "turn618061596search3"
+        }
+      ]
+    }
+  ],
+  "revised_candidate": [
+    {
+      "mode": "pubmed",
+      "query": "site:pubmed.ncbi.nlm.nih.gov OR site:pmc.ncbi.nlm.nih.gov breast cancer multiple biopsies patient-level mutation co-occurrence aggregation distinct samples genomic heterogeneity same sample gene pairs",
+      "results": [
+        {
+          "title": "Clinical outcomes based on multigene profiling in metastatic breast cancer patients",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5363515/",
+          "ref": "turn179485121search0"
+        },
+        {
+          "title": "Interpreting Mutation Co-Occurrence in Cancer Genomics Under Biological Context",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565463/",
+          "ref": "turn179485121search1"
+        },
+        {
+          "title": "Comprehensive characterization of distinct genetic alterations in metastatic breast cancer across various metastatic sites",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285498/",
+          "ref": "turn179485121search2"
+        },
+        {
+          "title": "Genomic profiling of multiple breast cancer reveals inter-lesional heterogeneity",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7054255/",
+          "ref": "turn179485121search3"
+        },
+        {
+          "title": "Uncovering the genomic heterogeneity of multifocal breast cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25850943/",
+          "ref": "turn179485121search4"
+        },
+        {
+          "title": "Analysis of Shared Variants between Cancer Biospecimens.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39561276/",
+          "ref": "turn179485121search5"
+        }
+      ]
+    },
+    {
+      "mode": "scholarly",
+      "query": "breast cancer genomic alterations multiple tumor biopsies patient-level union mutation co-occurrence same sample versus patient synthetic co-alteration longitudinal sequencing statistical analysis Europe PMC Crossref",
+      "results": [
+        {
+          "title": "Comprehensive characterization of distinct genetic alterations in metastatic breast cancer across various metastatic sites",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285498/",
+          "ref": "turn232086517search0"
+        },
+        {
+          "title": "Analysis of shared variants between cancer biospecimens",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747808/",
+          "ref": "turn232086517search1"
+        },
+        {
+          "title": "Integrated RNA and DNA sequencing reveals early drivers of metastatic breast cancer",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5873890/",
+          "ref": "turn232086517search2"
+        },
+        {
+          "title": "Comprehensive characterization of distinct genetic alterations in metastatic breast cancer across various metastatic sites",
+          "url": "https://www.nature.com/articles/s41523-021-00303-y",
+          "ref": "turn232086517search3"
+        },
+        {
+          "title": "Multifocal clonal evolution characterized using circulating tumour DNA in a case of metastatic breast cancer",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4659935/",
+          "ref": "turn232086517search4"
+        },
+        {
+          "title": "Concordance of Genomic Alterations Between Primary and Recurrent Breast Cancer",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4348062/",
+          "ref": "turn232086517search5"
+        }
+      ]
+    },
+    {
+      "mode": "preprints",
+      "query": "site:biorxiv.org OR site:medrxiv.org OR site:arxiv.org longitudinal breast cancer genomic sequencing multiple specimens patient-level aggregation gene mutation co-occurrence mutually exclusive across samples",
+      "results": [
+        {
+          "title": "RECOMB_CCB_2026_Draft",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.04.29.721672v1.full.pdf#page=2",
+          "ref": "turn787802515search0"
+        },
+        {
+          "title": "The Metastatic Breast Cancer Project: leveraging patient-partnered research to expand the clinical and genomic landscape of metastatic breast cancer and accelerate discoveries",
+          "url": "https://www.medrxiv.org/content/10.1101/2023.06.07.23291117v1.full",
+          "ref": "turn787802515search1"
+        },
+        {
+          "title": "Evolution of synchronous bilateral breast cancers provide insights into interactions between host, tumor and immunity",
+          "url": "https://www.medrxiv.org/content/10.1101/2021.12.28.21267674v1.full",
+          "ref": "turn787802515search2"
+        },
+        {
+          "title": "Genomic and Transcriptomic Determinants of Resistance to CDK4/6 Inhibitors and Response to Combined Exemestane plus Everolimus and Palbociclib in Patients with Metastatic Hormone Receptor Positive Breast Cancer",
+          "url": "https://www.medrxiv.org/content/10.1101/2022.07.11.22277416v1.full",
+          "ref": "turn787802515search3"
+        },
+        {
+          "title": "39145186",
+          "url": "https://www.medrxiv.org/content/10.1101/2024.01.30.24301554v1.full.pdf#page=7",
+          "ref": "turn787802515search4"
+        },
+        {
+          "title": "A unifying functional dichotomy organises breast cancer molecular landscape, resolves PIK3CA ambiguity, and supports tiered tumour classification",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.02.22.26346715v1.full",
+          "ref": "turn787802515search5"
+        }
+      ]
+    },
+    {
+      "mode": "dataset",
+      "query": "breast_msk_2018 brca_mbcproject_2022 paired longitudinal sequencing breast cancer cBioPortal mutation co-occurrence multiple biopsies primary metastatic study",
+      "results": [
+        {
+          "title": "brca_mbcproject_2022, brca_mbcproject_wagle_2017, brca_metabric, brca_sanger, brca_tcga, and brca_tcga_pub. Because some patients were present in multiple studies, only the first record for each patient was used.",
+          "url": "https://www.nature.com/articles/s41514-026-00392-8_reference.pdf#page=23",
+          "ref": "turn355557881search0"
+        },
+        {
+          "title": "cBioPortal for Cancer Genomics",
+          "url": "https://www.cbioportal.org/study/plots?id=breast_msk_2018",
+          "ref": "turn355557881search1"
+        },
+        {
+          "title": "MBCproject BioRxiv Full Manuscript",
+          "url": "https://www.medrxiv.org/content/10.1101/2023.06.07.23291117v1.full.pdf#page=5",
+          "ref": "turn355557881search2"
+        },
+        {
+          "title": "The Genomic Landscape of Endocrine-Resistant Advanced Breast Cancers",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6327853/",
+          "ref": "turn355557881search3"
+        },
+        {
+          "title": "The Metastatic Breast Cancer Project: leveraging patient-partnered research to expand the clinical and genomic landscape of metastatic breast cancer and accelerate discoveries",
+          "url": "https://www.medrxiv.org/content/10.1101/2023.06.07.23291117v1",
+          "ref": "turn355557881search4"
+        },
+        {
+          "title": "data/cBioPortal/brca_mbcproject_2022/data_clinical_patient.txt · wei82/precancer-omics-data at a02849fa0344bcca68c287ae30e1371b40f50b70",
+          "url": "https://huggingface.co/datasets/wei82/precancer-omics-data/blob/a02849fa0344bcca68c287ae30e1371b40f50b70/data/cBioPortal/brca_mbcproject_2022/data_clinical_patient.txt",
+          "ref": "turn355557881search5"
+        }
+      ]
+    },
+    {
+      "mode": "code",
+      "query": "site:github.com OR site:zenodo.org OR site:osf.io cBioPortal patient level co-occurrence mutation multiple samples breast cancer union alterations pairwise co-occurrence",
+      "results": [
+        {
+          "title": "cbioportal/docs/user-guide/faq.md at master · cBioPortal/cbioportal · GitHub",
+          "url": "https://github.com/cbioportal/cbioportal/blob/master/docs/user-guide/faq.md",
+          "ref": "turn763103106search0"
+        },
+        {
+          "title": "cbioportal/docs/Supported-Data-Types.md at master · cBioPortal/cbioportal · GitHub",
+          "url": "https://github.com/cbioportal/cbioportal/blob/master/docs/Supported-Data-Types.md",
+          "ref": "turn763103106search1"
+        },
+        {
+          "title": "cbioportal/docs/mutation-data-transcript-annotation.md at master · cBioPortal/cbioportal · GitHub",
+          "url": "https://github.com/cbioportal/cbioportal/blob/master/docs/mutation-data-transcript-annotation.md",
+          "ref": "turn763103106search2"
+        },
+        {
+          "title": "cbioportal/docs/File-Formats.md at master · cBioPortal/cbioportal · GitHub",
+          "url": "https://github.com/cbioportal/cbioportal/blob/master/docs/File-Formats.md",
+          "ref": "turn763103106search3"
+        },
+        {
+          "title": "datahub/docs/curation-process.md at master · cBioPortal/datahub · GitHub",
+          "url": "https://github.com/cBioPortal/datahub/blob/master/docs/curation-process.md",
+          "ref": "turn763103106search4"
+        },
+        {
+          "title": "cbioportal/docs/deployment/customization/application.properties-Reference.md at master · cBioPortal/cbioportal · GitHub",
+          "url": "https://github.com/cbioportal/cbioportal/blob/master/docs/deployment/customization/application.properties-Reference.md",
+          "ref": "turn763103106search5"
+        }
+      ]
+    },
+    {
+      "mode": "exact",
+      "query": "\"co-occurrence\" \"patient\" \"multiple samples\" mutation cBioPortal across specimens patient-level union same sample breast cancer mutually exclusive mutations",
+      "results": [
+        {
+          "title": "Review Reports - Mutational Characterization of Astrocytoma, IDH-Mutant, CNS WHO Grade III in the AACR GENIE Database | MDPI",
+          "url": "https://www.mdpi.com/2673-8856/5/3/43/review_report",
+          "ref": "turn456933646search0"
+        },
+        {
+          "title": "Interpreting Mutation Co-Occurrence in Cancer Genomics Under Biological Context",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565463/pdf/#page=9",
+          "ref": "turn456933646search1"
+        },
+        {
+          "title": "Interpreting Mutation Co-Occurrence in Cancer Genomics Under Biological Context",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565463/",
+          "ref": "turn456933646search2"
+        },
+        {
+          "title": "PowerPoint Presentation",
+          "url": "https://investor.incyte.com/static-files/97f03a9e-fa15-4a59-bff3-f4907d8b3d15#page=1",
+          "ref": "turn456933646search22"
+        },
+        {
+          "title": "Issue 10 | Center for Cancer Genomics",
+          "url": "https://ccgdata.cancer.gov/news-publications/e-newsletter-issue/issue-10",
+          "ref": "turn456933646search3"
+        },
+        {
+          "title": "Simultaneous Inference of Cancer Pathways and Tumor Progression from Cross-Sectional Mutation Data",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4449706/",
+          "ref": "turn456933646search4"
+        }
+      ]
+    }
+  ],
+  "scholarly_api": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "query": "(breast cancer) AND (multiple biopsies OR multi-region OR longitudinal) AND (co-occurrence OR co-detection OR mutual exclusivity)",
+    "hit_count": 3527,
+    "top_result": {
+      "title": "Interpreting Mutation Co-Occurrence in Cancer Genomics Under Biological Context",
+      "doi": "10.3390/cancers18172833",
+      "pmid": "42738353"
+    },
+    "crossref": {
+      "query": "breast cancer multiple biopsies patient sample mutation co-occurrence co-detection aggregation",
+      "results": [
+        "10.1021/acs.estlett.0c00104.s001",
+        "10.21236/ada453356",
+        "10.1021/acsomega.6c01899.s001",
+        "10.3390/diagnostics11010004",
+        "10.1016/j.ctrc.2015.03.004"
+      ],
+      "note": "Top five were off-topic; supplemented with Europe PMC results and targeted scholarly web search."
+    }
+  }
+}

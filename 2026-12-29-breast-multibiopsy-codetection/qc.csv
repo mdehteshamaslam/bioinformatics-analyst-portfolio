@@ -1,0 +1,3 @@
+study,raw_samples,raw_patients,sequenced_samples,tissue_samples,nominally_joint_covered_tissue_samples,single_tissue_patients,candidate_repeat_patients,repeat_excluded_coverage,eligible_repeat_patients,eligible_repeat_samples,mutation_rows,excluded_variant_class,excluded_status,duplicate_gene_sample_calls,distinct_accepted_gene_sample_calls,eligible_zero_call_samples,explicit_somatic_rows_after_class_filter,unknown_status_rows_after_class_filter
+breast_msk_2018,1918,1756,1918,1918,1918,1612,144,0,144,306,2817,11,0,174,2632,41,2696,110
+brca_mbcproject_2022,379,301,379,379,379,245,56,0,56,134,395,4,0,15,376,47,0,391

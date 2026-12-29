@@ -1,0 +1,349 @@
+{
+  "source": "cBioPortal public API; dynamic dated snapshot; no publisher checksum, local SHA256 verifies cached bytes",
+  "records": [
+    {
+      "local_file": "brca_mbcproject_2022_mutations.json",
+      "url": "https://www.cbioportal.org/api/molecular-profiles/brca_mbcproject_2022_mutations/mutations/fetch?projection=DETAILED&pageSize=10000",
+      "method": "POST",
+      "body": {
+        "sampleListId": "brca_mbcproject_2022_sequenced",
+        "entrezGeneIds": [
+          207,
+          999,
+          2064,
+          2099,
+          2625,
+          4763,
+          5290,
+          5728,
+          5925,
+          7157
+        ]
+      },
+      "retrieved_utc": "2026-12-29T12:07:37.372442+00:00",
+      "bytes": 364950,
+      "sha256": "bff7977fd8ac02d413c02e2cdc6208c11d78fd881a87360396d20b3b5bcd8838",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "brca_mbcproject_2022_paneldata.json",
+      "url": "https://www.cbioportal.org/api/molecular-profiles/brca_mbcproject_2022_mutations/gene-panel-data/fetch?pageSize=5000",
+      "method": "POST",
+      "body": {
+        "sampleListId": "brca_mbcproject_2022_sequenced"
+      },
+      "retrieved_utc": "2026-12-29T12:07:37.367198+00:00",
+      "bytes": 140754,
+      "sha256": "01ed61ff38a0b6cb5693c6acaf06e29f0d26b36d50d132de498d749b481ddeaa",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "brca_mbcproject_2022_profiles.json",
+      "url": "https://www.cbioportal.org/api/studies/brca_mbcproject_2022/molecular-profiles",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:37.224496+00:00",
+      "bytes": 1533,
+      "sha256": "9d6f6eb73278d22119083221284bbd13e58c33834e28e000f86c8ad1fbbf25c2",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "brca_mbcproject_2022_samples.json",
+      "url": "https://www.cbioportal.org/api/studies/brca_mbcproject_2022/samples?projection=DETAILED&pageSize=5000",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:37.283395+00:00",
+      "bytes": 146060,
+      "sha256": "07e65cf08fe5a2222612f6cc8fb3069639184117f8297884fb447be49ff78227",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "brca_mbcproject_2022_sequenced.json",
+      "url": "https://www.cbioportal.org/api/sample-lists/brca_mbcproject_2022_sequenced/sample-ids?pageSize=5000",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:37.246234+00:00",
+      "bytes": 16261,
+      "sha256": "58f95cad495e0e74b8454c1c6e34b5ecc2eb7a8b8b5cdd5f14155d082573e3b8",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "brca_mbcproject_2022_study.json",
+      "url": "https://www.cbioportal.org/api/studies/brca_mbcproject_2022",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:34.139575+00:00",
+      "bytes": 1814,
+      "sha256": "9593b424aed5952ffaf4f6f5583abebf55b3c690067c0b1c5ce4ed848eab6943",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:34 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_mutations.json",
+      "url": "https://www.cbioportal.org/api/molecular-profiles/breast_msk_2018_mutations/mutations/fetch?projection=DETAILED&pageSize=10000",
+      "method": "POST",
+      "body": {
+        "sampleListId": "breast_msk_2018_sequenced",
+        "entrezGeneIds": [
+          207,
+          999,
+          2064,
+          2099,
+          2625,
+          4763,
+          5290,
+          5728,
+          5925,
+          7157
+        ]
+      },
+      "retrieved_utc": "2026-12-29T12:07:37.417384+00:00",
+      "bytes": 2283476,
+      "sha256": "db9fbf2d34d14be478f16a83633ba318273cb62376471b7bcb4e72b48a865363",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_panel_IMPACT341.json",
+      "url": "https://www.cbioportal.org/api/gene-panels/IMPACT341",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:40.105148+00:00",
+      "bytes": 16135,
+      "sha256": "39c73b0bb30f55d36738635e1833bba537573f4d22af33692dccd8face7d4d47",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:40 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_panel_IMPACT410.json",
+      "url": "https://www.cbioportal.org/api/gene-panels/IMPACT410",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:43.261044+00:00",
+      "bytes": 19374,
+      "sha256": "33993250208653234e0eacc1623784def3c33e8eeb78aea49cbf963933e3fe7e",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:43 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_panel_IMPACT468.json",
+      "url": "https://www.cbioportal.org/api/gene-panels/IMPACT468",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:46.557174+00:00",
+      "bytes": 22168,
+      "sha256": "1229743fa5052ce2cf681d0de76965001d72f6ef8387bea29220174e8f673a6d",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:46 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_paneldata.json",
+      "url": "https://www.cbioportal.org/api/molecular-profiles/breast_msk_2018_mutations/gene-panel-data/fetch?pageSize=5000",
+      "method": "POST",
+      "body": {
+        "sampleListId": "breast_msk_2018_sequenced"
+      },
+      "retrieved_utc": "2026-12-29T12:07:37.497959+00:00",
+      "bytes": 569648,
+      "sha256": "13123c619735a6829cb7d061d1e61bad0520b9cbde80933208f5b7fdca81733f",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_profiles.json",
+      "url": "https://www.cbioportal.org/api/studies/breast_msk_2018/molecular-profiles",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:37.199367+00:00",
+      "bytes": 827,
+      "sha256": "5fdec2f6b2702d0b851cf5c22e98e4ac85dea9fed692290389ec9a304dde700d",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_sample_type.json",
+      "url": "https://www.cbioportal.org/api/studies/breast_msk_2018/clinical-data?attributeId=SAMPLE_TYPE&clinicalDataType=SAMPLE&projection=DETAILED&pageSize=5000",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:09:09.053312+00:00",
+      "bytes": 1031050,
+      "sha256": "984ad9b29796822ec0e45118efe95d4ed0754d7b64e44f4392b6901b57566429",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:09:08 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_samples.json",
+      "url": "https://www.cbioportal.org/api/studies/breast_msk_2018/samples?projection=DETAILED&pageSize=5000",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:37.304937+00:00",
+      "bytes": 556244,
+      "sha256": "5e4971c87ab1ade49f031913427b24fa73f37ccee6cb3d2d0d822663ef105410",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_sequenced.json",
+      "url": "https://www.cbioportal.org/api/sample-lists/breast_msk_2018_sequenced/sample-ids?pageSize=5000",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:37.246379+00:00",
+      "bytes": 38362,
+      "sha256": "db7d4fdae69f61edaee9a612edbf0b5026ed89fd622734ae132d29e43ff6a592",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:37 GMT"
+      }
+    },
+    {
+      "local_file": "breast_msk_2018_study.json",
+      "url": "https://www.cbioportal.org/api/studies/breast_msk_2018",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:34.100634+00:00",
+      "bytes": 841,
+      "sha256": "31da0dedb8d6bd58571e21e2f0ff608bdc1d5c899f7fa75e6137a15698dff6ca",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:34 GMT"
+      }
+    },
+    {
+      "local_file": "gene_AKT1.json",
+      "url": "https://www.cbioportal.org/api/genes/207",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:49.309520+00:00",
+      "bytes": 69,
+      "sha256": "a230c2c40c6efb8102cacee7899987e52478dbfcc324626420618fc26ad32c8e",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:49 GMT"
+      }
+    },
+    {
+      "local_file": "gene_CDH1.json",
+      "url": "https://www.cbioportal.org/api/genes/999",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:49.307049+00:00",
+      "bytes": 69,
+      "sha256": "4ab297abb04f72a22995d217f9415ae5df37a3ed84bc3f71529ddf2894dfc247",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:49 GMT"
+      }
+    },
+    {
+      "local_file": "gene_ERBB2.json",
+      "url": "https://www.cbioportal.org/api/genes/2064",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:49.308227+00:00",
+      "bytes": 71,
+      "sha256": "1be3d5396853eaa60c89e4889e44f100843aed36a268247d208fa59c69cb1450",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:49 GMT"
+      }
+    },
+    {
+      "local_file": "gene_ESR1.json",
+      "url": "https://www.cbioportal.org/api/genes/2099",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:49.307433+00:00",
+      "bytes": 70,
+      "sha256": "09f83cb50cf36cbb5639f91014bd05cc1f592f41116c09775b9131839baef5dd",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:49 GMT"
+      }
+    },
+    {
+      "local_file": "gene_GATA3.json",
+      "url": "https://www.cbioportal.org/api/genes/2625",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:49.322185+00:00",
+      "bytes": 71,
+      "sha256": "0170a86b311037cbc3be2c0192ae6a1734442691825f0fd1d7ea2f97877afa16",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:49 GMT"
+      }
+    },
+    {
+      "local_file": "gene_NF1.json",
+      "url": "https://www.cbioportal.org/api/genes/4763",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:54.065642+00:00",
+      "bytes": 69,
+      "sha256": "d6580ed09c2e354148f03dd4a54db0c5ca53cc63a1b6a43a8cb284650882f413",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:54 GMT"
+      }
+    },
+    {
+      "local_file": "gene_PIK3CA.json",
+      "url": "https://www.cbioportal.org/api/genes/5290",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:54.080603+00:00",
+      "bytes": 72,
+      "sha256": "c7480db250caae910d27e6cbea59a77d8b34c93ba8b7b612253c040129402672",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:54 GMT"
+      }
+    },
+    {
+      "local_file": "gene_PTEN.json",
+      "url": "https://www.cbioportal.org/api/genes/5728",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:54.078223+00:00",
+      "bytes": 70,
+      "sha256": "74d7193a510788910327667abf89b87af3d48752fb2b90ae3547759192c42f1f",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:54 GMT"
+      }
+    },
+    {
+      "local_file": "gene_RB1.json",
+      "url": "https://www.cbioportal.org/api/genes/5925",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:54.065482+00:00",
+      "bytes": 69,
+      "sha256": "26335f75acfa29b0109de6d1441a2904f2605412ff60ca072c6acce8ac903096",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:54 GMT"
+      }
+    },
+    {
+      "local_file": "gene_TP53.json",
+      "url": "https://www.cbioportal.org/api/genes/7157",
+      "method": "GET",
+      "body": null,
+      "retrieved_utc": "2026-12-29T12:07:54.073768+00:00",
+      "bytes": 70,
+      "sha256": "edca9826813c9379f1eab08648e2e2cd29151db0bf454e3a4e902824cc340dae",
+      "response_headers": {
+        "date": "Tue, 29 Dec 2026 12:07:54 GMT"
+      }
+    }
+  ]
+}

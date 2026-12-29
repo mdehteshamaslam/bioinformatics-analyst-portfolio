@@ -1,0 +1,13 @@
+test_disjoint_specimens (test_analysis.AuditTests.test_disjoint_specimens) ... ok
+test_partial_overlap (test_analysis.AuditTests.test_partial_overlap) ... ok
+test_profile_coverage (test_analysis.AuditTests.test_profile_coverage) ... ok
+test_random_independent_comparison (test_analysis.AuditTests.test_random_independent_comparison) ... ok
+test_same_specimen (test_analysis.AuditTests.test_same_specimen) ... ok
+test_several_biopsies (test_analysis.AuditTests.test_several_biopsies) ... ok
+test_wilson_and_suppression (test_analysis.AuditTests.test_wilson_and_suppression) ... ok
+test_zero_and_duplicate (test_analysis.AuditTests.test_zero_and_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK

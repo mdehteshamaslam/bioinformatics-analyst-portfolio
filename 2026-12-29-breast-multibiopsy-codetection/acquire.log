@@ -1,0 +1,27 @@
+breast_msk_2018_study.json 27 841
+brca_mbcproject_2022_study.json 25 1814
+breast_msk_2018_profiles.json 3 827
+brca_mbcproject_2022_profiles.json 5 1533
+brca_mbcproject_2022_sequenced.json 379 16261
+breast_msk_2018_sequenced.json 1918 38362
+brca_mbcproject_2022_samples.json 379 146060
+breast_msk_2018_samples.json 1918 556244
+brca_mbcproject_2022_paneldata.json 379 140754
+brca_mbcproject_2022_mutations.json 395 364950
+breast_msk_2018_mutations.json 2817 2283476
+breast_msk_2018_paneldata.json 1918 569648
+breast_msk_2018_panel_IMPACT341.json 3 16135
+breast_msk_2018_panel_IMPACT410.json 3 19374
+breast_msk_2018_panel_IMPACT468.json 3 22168
+gene_CDH1.json 3 69
+gene_ESR1.json 3 70
+gene_ERBB2.json 3 71
+gene_AKT1.json 3 69
+gene_GATA3.json 3 71
+gene_RB1.json 3 69
+gene_NF1.json 3 69
+gene_TP53.json 3 70
+gene_PTEN.json 3 70
+gene_PIK3CA.json 3 72
+breast_msk_2018_sample_type.json 1918 1031050
+SAMPLE_TYPE keys ['uniqueSampleKey', 'uniquePatientKey', 'sampleId', 'patientId', 'studyId', 'clinicalAttribute', 'patientAttribute', 'clinicalAttributeId', 'value'] categories Counter({'Metastasis': 1000, 'Primary': 918})

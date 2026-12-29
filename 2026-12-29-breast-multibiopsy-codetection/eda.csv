@@ -1,0 +1,48 @@
+study,category,value,n
+breast_msk_2018,sample_api_type,Primary Solid Tumor,1918
+breast_msk_2018,sample_designated_type,metastasis,1000
+breast_msk_2018,sample_designated_type,primary,918
+breast_msk_2018,gene_panel,IMPACT341,432
+breast_msk_2018,gene_panel,IMPACT410,968
+breast_msk_2018,gene_panel,IMPACT468,518
+breast_msk_2018,mutation_class,frame_shift_del,282
+breast_msk_2018,mutation_class,frame_shift_ins,305
+breast_msk_2018,mutation_class,in_frame_del,66
+breast_msk_2018,mutation_class,in_frame_ins,26
+breast_msk_2018,mutation_class,missense_mutation,1694
+breast_msk_2018,mutation_class,nonsense_mutation,275
+breast_msk_2018,mutation_class,nonstop_mutation,1
+breast_msk_2018,mutation_class,splice_region,11
+breast_msk_2018,mutation_class,splice_site,153
+breast_msk_2018,mutation_class,translation_start_site,4
+breast_msk_2018,mutation_status,na,2
+breast_msk_2018,mutation_status,somatic,2707
+breast_msk_2018,mutation_status,unknown,108
+breast_msk_2018,retained_status,na,2
+breast_msk_2018,retained_status,somatic,2696
+breast_msk_2018,retained_status,unknown,108
+breast_msk_2018,eligible_specimen_count,2,128
+breast_msk_2018,eligible_specimen_count,3,14
+breast_msk_2018,eligible_specimen_count,4,2
+breast_msk_2018,eligible_site_group,Metastasis only,79
+breast_msk_2018,eligible_site_group,Primary + metastasis,42
+breast_msk_2018,eligible_site_group,Primary only,23
+brca_mbcproject_2022,sample_api_type,Primary Solid Tumor,379
+brca_mbcproject_2022,sample_designated_type,not available,379
+brca_mbcproject_2022,gene_panel,WES design (no panel ID),379
+brca_mbcproject_2022,mutation_class,frame_shift_del,33
+brca_mbcproject_2022,mutation_class,frame_shift_ins,40
+brca_mbcproject_2022,mutation_class,in_frame_del,6
+brca_mbcproject_2022,mutation_class,in_frame_ins,1
+brca_mbcproject_2022,mutation_class,missense_mutation,254
+brca_mbcproject_2022,mutation_class,nonsense_mutation,41
+brca_mbcproject_2022,mutation_class,splice_region,4
+brca_mbcproject_2022,mutation_class,splice_site,14
+brca_mbcproject_2022,mutation_class,translation_start_site,2
+brca_mbcproject_2022,mutation_status,__unknown__,395
+brca_mbcproject_2022,retained_status,__unknown__,391
+brca_mbcproject_2022,eligible_specimen_count,2,42
+brca_mbcproject_2022,eligible_specimen_count,3,8
+brca_mbcproject_2022,eligible_specimen_count,4,4
+brca_mbcproject_2022,eligible_specimen_count,5,2
+brca_mbcproject_2022,eligible_site_group,Unknown/mixed other,56
