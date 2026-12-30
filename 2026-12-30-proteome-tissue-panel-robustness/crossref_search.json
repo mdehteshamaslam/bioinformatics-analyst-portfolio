@@ -1,0 +1,199 @@
+{
+  "url": "https://api.crossref.org/works?query.bibliographic=protein+atlas+tissue+specificity+tissue+coverage+selective+organ+sampling+benchmark+cross+atlas&rows=12&select=DOI%2Ctitle%2Cissued%2CURL",
+  "result": {
+    "status": "ok",
+    "message-type": "work-list",
+    "message-version": "1.0.0",
+    "message": {
+      "facets": {},
+      "total-results": 767111,
+      "items": [
+        {
+          "DOI": "10.1201/9780203494387.ch7",
+          "title": [
+            "Organ and Tissue Removal"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                18
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1201/9780203494387.ch7"
+        },
+        {
+          "DOI": "10.1201/9780203494387-12",
+          "title": [
+            "Organ and Tissue Removal"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                18
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1201/9780203494387-12"
+        },
+        {
+          "DOI": "10.64898/2026.08.21.746320",
+          "title": [
+            "A tissue-resolved endothelial surface proteome atlas informs organ-selective vascular targeting"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                24
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.64898/2026.08.21.746320"
+        },
+        {
+          "DOI": "10.1201/9781315382357-8",
+          "title": [
+            "Chapter 7 Organ and Tissue Removal"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2016,
+                12
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1201/9781315382357-8"
+        },
+        {
+          "DOI": "10.7717/peerj.15774/fig-4",
+          "title": [
+            "Figure 4: Expressions of COX-2 and NUCB1 in normal colon tissue and colorectal adenocarcinoma tissue from the Human Protein Atlas (HPA)."
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                null
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.7717/peerj.15774/fig-4"
+        },
+        {
+          "DOI": "10.7717/peerj.8509/fig-4",
+          "title": [
+            "Figure 4:  Validation the protein expression of hub genes in normal lung tissue and LUAD by the Human Protein Atlas database."
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                null
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.7717/peerj.8509/fig-4"
+        },
+        {
+          "DOI": "10.7717/peerj.18362/fig-1",
+          "title": [
+            "Figure 1: Single cell atlas in HCC tissue."
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                null
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.7717/peerj.18362/fig-1"
+        },
+        {
+          "DOI": "10.1016/s1061-3315(18)30048-9",
+          "title": [
+            "A Subepithelial Connective Tissue Graft Procedure for Optimum Root Coverage"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                1999,
+                9
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1016/s1061-3315(18)30048-9"
+        },
+        {
+          "DOI": "10.1201/b14350-49",
+          "title": [
+            "Techniques of soft tissue coverage of the foot and ankle"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2005,
+                7,
+                14
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1201/b14350-49"
+        },
+        {
+          "DOI": "10.1007/978-3-030-31232-9_19",
+          "title": [
+            "Organ Tissue"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2020
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1007/978-3-030-31232-9_19"
+        },
+        {
+          "DOI": "10.1159/000388837",
+          "title": [
+            "A Histochemical Atlas of Tissue Oxidation in the Brain Stem of the Cat"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                null
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.1159/000388837"
+        },
+        {
+          "DOI": "10.32614/cran.package.tpacdata",
+          "title": [
+            "TPACData: Human Protein Atlas Data for Tissue-Adjusted Pathway Analysis of Cancer (TPAC)"
+          ],
+          "issued": {
+            "date-parts": [
+              [
+                2023,
+                10,
+                24
+              ]
+            ]
+          },
+          "URL": "https://doi.org/10.32614/cran.package.tpacdata"
+        }
+      ],
+      "items-per-page": 12,
+      "query": {
+        "start-index": 0,
+        "search-terms": null
+      }
+    }
+  }
+}

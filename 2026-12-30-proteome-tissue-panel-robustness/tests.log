@@ -1,0 +1,13 @@
+test_all_controls (test_analysis.OmissionTests.test_all_controls) ... ok
+test_already_enriched (test_analysis.OmissionTests.test_already_enriched) ... ok
+test_at_boundary (test_analysis.OmissionTests.test_at_boundary) ... ok
+test_ids (test_analysis.OmissionTests.test_ids) ... ok
+test_independent_random_blocker_predicate (test_analysis.OmissionTests.test_independent_random_blocker_predicate) ... ok
+test_positive_only (test_analysis.OmissionTests.test_positive_only) ... ok
+test_removed_two_blockers (test_analysis.OmissionTests.test_removed_two_blockers) ... ok
+test_unremoved_blocker (test_analysis.OmissionTests.test_unremoved_blocker) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.050s
+
+OK

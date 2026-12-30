@@ -1,0 +1,137 @@
+[
+  {
+    "mode": "PubMed",
+    "query": "site:pubmed.ncbi.nlm.nih.gov tissue specificity proteome tissue coverage tissue marker tissue sampling protein atlas reproducibility",
+    "date": "2026-12-30",
+    "engine": "live web search, database/source domain restriction as shown",
+    "results": [
+      "A deep proteome and transcriptome abundance atlas of 29 healthy human tissues. (https://pubmed.ncbi.nlm.nih.gov/30777892/)",
+      "A proteome-centered atlas links tissue specialization and phytohormone variation in rapeseed. (https://pubmed.ncbi.nlm.nih.gov/42606937/)",
+      "Comprehensive comparison of large-scale tissue expression datasets. (https://pubmed.ncbi.nlm.nih.gov/26157623/)",
+      "A deep proteome and transcriptome abundance atlas of 29 healthy human tissues (https://pubmed.ncbi.nlm.nih.gov/30777892/?dopt=Abstract)",
+      "Human proteome distribution atlas for tissue-specific plasma proteome dynamics. (https://pubmed.ncbi.nlm.nih.gov/40203824/)",
+      "Robust collection and processing for label-free single voxel proteomics. (https://pubmed.ncbi.nlm.nih.gov/39805815/)"
+    ]
+  },
+  {
+    "mode": "Europe PMC",
+    "query": "site:europepmc.org protein tissue specificity proteome tissue sampling organ coverage tissue markers reference dataset reproducibility",
+    "date": "2026-12-30",
+    "engine": "live web search, database/source domain restriction as shown",
+    "results": [
+      "Mapping out the path to data – Europe PMC News Blog (https://blog.europepmc.org/2018/11/mapping-out-the-path-to-data.html)",
+      "About - Europe PMC (https://dev.europepmc.org/About)",
+      "Europe PMC adopts the Principles of Open Scholarly Infrastructure – Europe PMC News Blog (https://blog.europepmc.org/2022/02/europe-pmc-adopts-the-principles-of-open-scholarly-infrastructure.html)",
+      "Announcing the new version of SciLite – the Europe PMC tool for highlighting annotations – Europe PMC News Blog (https://blog.europepmc.org/2020/09/announcing-the-new-version-of-scilite-the-europe-pmc-tool-for-highlighting-annotations.html)",
+      "Europe PMC improves discoverability of preprints – Europe PMC News Blog (https://blog.europepmc.org/2022/05/europe-pmc-improves-discoverability-of-preprints.html)",
+      "Introducing Europe PMC Annotated Full-text Corpus for bioentities and associations – Europe PMC News Blog (https://blog.europepmc.org/2023/03/introducing-europe-pmc-annotated-full-text-corpus-for-bioentities-and-associations.html)"
+    ]
+  },
+  {
+    "mode": "Preprints",
+    "query": "(site:biorxiv.org OR site:medrxiv.org OR site:arxiv.org) tissue specific protein expression proteome atlas marker validation tissue panel coverage human tissue proteomics",
+    "date": "2026-12-30",
+    "engine": "live web search, database/source domain restriction as shown",
+    "results": [
+      "Regulation of protein abundance in normal human tissues (https://www.medrxiv.org/content/10.1101/2025.01.10.25320181v1.full)",
+      "Machine learning-guided deconvolution of plasma protein levels (https://www.medrxiv.org/content/10.1101/2025.01.09.25320257v1.full)",
+      "# A multimodal protein expression resource across human tissues (https://www.biorxiv.org/content/10.64898/2026.05.26.727663v1.full.pdf#page=15)",
+      "Microsoft Word - 8368081-file00.docx (https://www.medrxiv.org/content/10.1101/2024.09.19.24314009v1.full.pdf#page=22)",
+      "description of protein expression across tissues may provide complementary information to transcriptomic studies and inform how protein levels relate to human biology and disease. (https://www.biorxiv.org/content/10.1101/797373v2.full.pdf#page=2)",
+      "Large-Scale Identification of Novel Protein Biomarkers and Therapeutic Targets in Heart and Brain Disease (https://www.medrxiv.org/content/10.64898/2026.01.26.26344874v1.full)"
+    ]
+  },
+  {
+    "mode": "Source and citing",
+    "query": "\"PXD010154\" OR \"PXD074522\" tissue specificity proteomics comparative atlas tissue coverage cross validation marker",
+    "date": "2026-12-30",
+    "engine": "live web search, database/source domain restriction as shown",
+    "results": [
+      "ProteomeXchange Dataset: PXD010154 (https://proteomecentral.proteomexchange.org/?pxid=PXD010154)",
+      "pr4c00973 1..18 (https://pubs.acs.org/doi/pdf/10.1021/acs.jproteome.4c00973?download=true#page=4)",
+      "Machine Learning on Large-Scale Proteomics Data Identifies Tissue and Cell-Type Specific Proteins (https://pmc.ncbi.nlm.nih.gov/articles/PMC10088018/)",
+      "ProteomeXchange Dataset: PXD010154-4 (https://proteomecentral.proteomexchange.org/ui?pxid=PXD010154-4)",
+      "ProteomeXchange Dataset: PXD010154-1 (https://proteomecentral.proteomexchange.org/ui?pxid=PXD010154-1)",
+      "Tissue-based absolute quantification using large-scale TMT and LFQ experiments (https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/pmic.202300188)"
+    ]
+  },
+  {
+    "mode": "Code",
+    "query": "(site:github.com OR site:zenodo.org OR site:osf.io) proteomics tissue specificity atlas tissue marker leave tissue out tissue enrichment benchmark",
+    "date": "2026-12-30",
+    "engine": "live web search, database/source domain restriction as shown",
+    "results": [
+      "GitHub - bigbio/mokume: Integrated library to perform feature normalization and multiple abundance computing based on qpx · GitHub (https://github.com/bigbio/mokume)",
+      "css-zoomap-open/proteomics.rmd at main · pfizer-opensource/css-zoomap-open · GitHub (https://github.com/pfizer-opensource/css-zoomap-open/blob/main/proteomics.rmd)",
+      "GitHub - ChrYang/Protein2Tissue: Protein2Tissue is an R package for tissue enrichment analysis of protein and gene lists. Given a set of proteins or genes of interest and an optional background set, the package identifies tissues that are significantly over-represented using statistical tests. · GitHub (https://github.com/ChrYang/Protein2Tissue)"
+    ]
+  },
+  {
+    "mode": "Exact",
+    "query": "proteome tissue atlas \"tissue specificity\" \"leave-one\" tissue OR \"tissue omission\" tissue-specific proteins marker generalization independent atlas random tissues",
+    "date": "2026-12-30",
+    "engine": "live web search, database/source domain restriction as shown",
+    "results": [
+      "Gut Microbiota–Host Interactions Reprogram Tissue-Specific Transcription and Alternative Splicing (https://pmc.ncbi.nlm.nih.gov/articles/PMC13800962/)",
+      "EpiSeq-5hmC: discriminating 5-hydroxymethylcytosine-enriched from 5-methylcytosine-dominant CpG sites by integrating DNA sequence and chromatin features (https://link.springer.com/article/10.1186/s12859-026-06844-y)",
+      "Plasma cell-free RNA profiling distinguishes cancers from pre-malignant conditions in solid and hematologic malignancies (https://www.nature.com/articles/s41698-022-00270-y.pdf#page=9)",
+      "Prostate cancer reshapes the secreted and extracellular vesicle urinary proteomes (https://pmc.ncbi.nlm.nih.gov/articles/PMC11176296/)",
+      "A transcriptome-wide Mendelian randomization study to uncover tissue-dependent regulatory mechanisms across the human phenome (https://www.nature.com/articles/s41467-019-13921-9)",
+      "Machine learning prediction of oncology drug targets based on protein and network properties (https://pmc.ncbi.nlm.nih.gov/articles/PMC7071582/)"
+    ]
+  },
+  {
+    "mode": "supplemental",
+    "date": "2026-12-30",
+    "results": [
+      "Comprehensive comparison of large-scale tissue expression datasets. (https://pubmed.ncbi.nlm.nih.gov/26157623/) | site:pubmed.ncbi.nlm.nih.gov tissue specificity protein atlas omitting tissues missing tissue specificity tissue coverage benchmark human protein Jiang Wang",
+      "A deep proteome and transcriptome abundance atlas of 29 healthy human tissues. (https://pubmed.ncbi.nlm.nih.gov/30777892/) | site:pubmed.ncbi.nlm.nih.gov tissue specificity protein atlas omitting tissues missing tissue specificity tissue coverage benchmark human protein Jiang Wang",
+      "A global view of protein expression in human cells, tissues, and organs. (https://pubmed.ncbi.nlm.nih.gov/20029370/) | site:pubmed.ncbi.nlm.nih.gov tissue specificity protein atlas omitting tissues missing tissue specificity tissue coverage benchmark human protein Jiang Wang",
+      "A tissue-specific atlas of protein-protein associations enables prioritization of candidate disease genes. (https://pubmed.ncbi.nlm.nih.gov/40316700/) | site:pubmed.ncbi.nlm.nih.gov tissue specificity protein atlas omitting tissues missing tissue specificity tissue coverage benchmark human protein Jiang Wang",
+      "A deep proteome and transcriptome abundance atlas of 29 healthy human tissues (https://pubmed.ncbi.nlm.nih.gov/30777892/?dopt=Abstract) | site:pubmed.ncbi.nlm.nih.gov tissue specificity protein atlas omitting tissues missing tissue specificity tissue coverage benchmark human protein Jiang Wang"
+    ]
+  },
+  {
+    "mode": "supplemental",
+    "date": "2026-12-30",
+    "results": [
+      "A cell type-resolved proteomic atlas of the human body (https://www.biorxiv.org/content/10.64898/2026.05.26.727663v1.full) | site:biorxiv.org \"A cell type-resolved proteomic atlas of the human body\" Weiss bulk proteomic tissue specificity",
+      "# A cell type-resolved proteomic atlas of the human body (https://www.biorxiv.org/content/10.64898/2026.05.26.727663v1.full.pdf#page=1) | site:biorxiv.org \"A cell type-resolved proteomic atlas of the human body\" Weiss bulk proteomic tissue specificity",
+      "Intersection of protein and transcript detection across four molecular profiling layers: bulk MS, DVP, sc/snRNAseq, and bulk RNA. Numbers indicate genes per intersection. (D) Venn diagrams comparing protein and transcript detection across four kidney-related datasets by MS (left) and RNAseq (right). Selected proteins exclusively detected in a single cell type/bulk by MS are shown with representative images for NPHS2 (glomeruli), SLC1A1 (proximal tubules), TMEM52B (distal tubules), AQP3 (collecting ducts), and LSP1 (bulk). (E) Ranked protein intensity distributions for bulk ovarian tissue and DVP-profiled oocytes (left). Cancer-testis antigen (CTA) detection across bulk MS, DVP, bulk RNA, and single-cell RNA sequencing shown as pie charts for MS and RNA modalities (right, top). IHC validation of STK31, MAGEB1, and HMGB3 in oocytes (right, bottom). (https://www.biorxiv.org/content/10.64898/2026.05.26.727663v1.full.pdf#page=18) | site:biorxiv.org \"A cell type-resolved proteomic atlas of the human body\" Weiss bulk proteomic tissue specificity",
+      "computational analyses, generated the figures, interpreted the data, and drafted the manuscript. G.D. contributed to study conceptualization, interpretation of the transcriptomic findings, and critical revision of the manuscript. S.F., N.N., K.O., A.K., M.A., Y.K., K.A., and H.N. contributed to clinical, immunologic, and cardiovascular interpretation of the findings and critically revised the manuscript for important intellectual content. H.M. supervised the study, contributed to study conceptualization and interpretation, and critically revised the manuscript. Generative AI tools were used as described in Methods; the authors reviewed and verified all outputs and retain full responsibility. (https://www.biorxiv.org/content/10.64898/2026.09.06.749635v1.full.pdf#page=12) | site:biorxiv.org \"A cell type-resolved proteomic atlas of the human body\" Weiss bulk proteomic tissue specificity",
+      "34128816 (https://www.biorxiv.org/content/10.1101/2025.09.02.673726v2.full.pdf#page=46) | site:biorxiv.org \"A cell type-resolved proteomic atlas of the human body\" Weiss bulk proteomic tissue specificity"
+    ]
+  },
+  {
+    "mode": "supplemental",
+    "date": "2026-12-30",
+    "results": [
+      "css-zoomap-open/proteomics.rmd at main · pfizer-opensource/css-zoomap-open · GitHub (https://github.com/pfizer-opensource/css-zoomap-open/blob/main/proteomics.rmd) | site:github.com AdaTiSS tissue specificity proteomics Wang Jiang protein tissue enrichment code",
+      "GitHub - mwgrassgreen/AdaTiSS · GitHub (https://github.com/mwgrassgreen/AdaTiSS) | site:github.com AdaTiSS tissue specificity proteomics Wang Jiang protein tissue enrichment code",
+      "css-zoomap-open/AdaTiSS.R at main · pfizer-opensource/css-zoomap-open · GitHub (https://github.com/pfizer-opensource/css-zoomap-open/blob/main/AdaTiSS.R) | site:github.com AdaTiSS tissue specificity proteomics Wang Jiang protein tissue enrichment code",
+      "GitHub - bigbio/pgt-pangenome: Protegenomics analysis based on Pangenome references · GitHub (https://github.com/bigbio/pgt-pangenome) | site:github.com AdaTiSS tissue specificity proteomics Wang Jiang protein tissue enrichment code"
+    ]
+  },
+  {
+    "mode": "supplemental",
+    "date": "2026-12-30",
+    "results": [
+      "ALEX’S LEMONADE STAND FOUNDATION (https://scholar.google.com/mandates/al_stand_found_us-2021-08-21.pdf#page=3) | site:scholar.google.com tissue specificity robustness number of tissues tau gene expression tissue sampling loss specificity",
+      "Google Scholar Search Help (https://scholar.google.com/intl/en-US/scholar/help.html) | site:scholar.google.com tissue specificity robustness number of tissues tau gene expression tissue sampling loss specificity",
+      "Google Scholar Search Help (https://scholar.google.com/intl/us/scholar/help.html) | site:scholar.google.com tissue specificity robustness number of tissues tau gene expression tissue sampling loss specificity",
+      "About Google Scholar (https://scholar.google.com/intl/en-us/scholar/about.html) | site:scholar.google.com tissue specificity robustness number of tissues tau gene expression tissue sampling loss specificity",
+      "Google Scholar Search Help (https://scholar.google.com/intl/tl/scholar/help.html) | site:scholar.google.com tissue specificity robustness number of tissues tau gene expression tissue sampling loss specificity"
+    ]
+  },
+  {
+    "mode": "supplemental",
+    "date": "2026-12-30",
+    "results": [
+      "Is RNA-Seq the best method to measure tissue specificity of gene expression? | RNA-Seq Blog (https://www.rna-seqblog.com/is-rna-seq-the-best-method-to-measure-tissue-specificity-of-gene-expression/) | tissue specificity measure robustness number tissues sampling tissue subtypes tau tissue specific gene benchmark Kryuchkova Mostacci tissue",
+      "A benchmark of gene expression tissue-specificity metrics (https://pmc.ncbi.nlm.nih.gov/articles/PMC5444245/) | tissue specificity measure robustness number tissues sampling tissue subtypes tau tissue specific gene benchmark Kryuchkova Mostacci tissue",
+      "# General Methods (https://pure.manchester.ac.uk/ws/portalfiles/portal/194691851/FULL_TEXT.PDF#page=65) | tissue specificity measure robustness number tissues sampling tissue subtypes tau tissue specific gene benchmark Kryuchkova Mostacci tissue",
+      "Tissue-specificity metrics - tspex Documentation (https://apcamargo.github.io/tspex/metrics/) | tissue specificity measure robustness number tissues sampling tissue subtypes tau tissue specific gene benchmark Kryuchkova Mostacci tissue",
+      "Functional buffering via cell-specific gene expression promotes tissue homeostasis and cancer robustness (https://pmc.ncbi.nlm.nih.gov/articles/PMC8863889/) | tissue specificity measure robustness number tissues sampling tissue subtypes tau tissue specific gene benchmark Kryuchkova Mostacci tissue"
+    ]
+  }
+]

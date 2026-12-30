@@ -1,0 +1,102 @@
+          atlas  raw_rows  invalid_id_rows  duplicate_rows  unique_genes  valid_positive_cells  missing_cells  complete_genes  ambiguous_symbol_genes
+      Wang 2019     13640                0               0         13640                137160          40160            6749                     NaN
+MannLab HPA v26    250861                0               0         19297                 83476         167385            3038                     0.0
+Mapping {'matched_ids': 13366, 'complete_both': 2787, 'incomplete_matched': 10579, 'wang_only_ids': 274, 'hpa_only_ids': 5931, 'matched_symbol_disagreements': 582}
+        tissue  wang_positive  hpa_positive  matched_positive_both  matched_genes  complete_both
+         colon          10766          4606                   4360          13366           2787
+      duodenum          11187          5937                   5631          13366           2787
+       stomach          10872          5719                   5428          13366           2787
+         heart          10013          5138                   4790          13366           2787
+        kidney          10214          5282                   4898          13366           2787
+         liver          10372          6295                   5925          13366           2787
+          lung          11732          7146                   6782          13366           2787
+    lymph node          10248          8514                   7686          13366           2787
+         ovary          10251          6973                   6356          13366           2787
+      pancreas           9817          5469                   5045          13366           2787
+salivary gland          10368          7263                   6744          13366           2787
+        spleen           9872          7192                   6595          13366           2787
+fallopian tube          11448          7942                   7578          13366           2787
+{
+  "mode": "primary",
+  "log2_threshold": 2.0,
+  "genes": 2787,
+  "target_gene_units": 8361,
+  "targeted_confirmed_count": 0,
+  "mean_control_count": 0.0,
+  "targeted_per_1000": 0.0,
+  "control_per_1000": 0.0,
+  "difference_per_1000": 0.0,
+  "gene_bootstrap_low": 0.0,
+  "gene_bootstrap_high": 0.0,
+  "bootstrap_replicates": 2000,
+  "joint_control_panels": 91125,
+  "control_min_count": 0,
+  "control_max_count": 0,
+  "control_tail_fraction_ge_targeted": 1.0,
+  "verification_indicators": 27600,
+  "exhaustive_blocker_indicators": 769212,
+  "direction_supported_descriptively": false
+}
+{
+  "mode": "2-fold",
+  "log2_threshold": 1.0,
+  "genes": 2787,
+  "target_gene_units": 8361,
+  "targeted_confirmed_count": 7,
+  "mean_control_count": 0.4444444444444444,
+  "targeted_per_1000": 0.8372204281784476,
+  "control_per_1000": 0.05315685258275857,
+  "difference_per_1000": 0.784063575595689,
+  "gene_bootstrap_low": 0.06637961966271977,
+  "gene_bootstrap_high": 1.887068266687929,
+  "bootstrap_replicates": 2000,
+  "joint_control_panels": 91125,
+  "control_min_count": 0,
+  "control_max_count": 3,
+  "control_tail_fraction_ge_targeted": 0.0,
+  "verification_indicators": 0,
+  "exhaustive_blocker_indicators": 0,
+  "direction_supported_descriptively": true
+}
+{
+  "mode": "8-fold",
+  "log2_threshold": 3.0,
+  "genes": 2787,
+  "target_gene_units": 8361,
+  "targeted_confirmed_count": 0,
+  "mean_control_count": 0.022222222222222223,
+  "targeted_per_1000": 0.0,
+  "control_per_1000": 0.0026578426291379285,
+  "difference_per_1000": -0.002657842629137929,
+  "gene_bootstrap_low": -0.007973527887413786,
+  "gene_bootstrap_high": 0.0,
+  "bootstrap_replicates": 2000,
+  "joint_control_panels": 91125,
+  "control_min_count": 0,
+  "control_max_count": 1,
+  "control_tail_fraction_ge_targeted": 1.0,
+  "verification_indicators": 0,
+  "exhaustive_blocker_indicators": 0,
+  "direction_supported_descriptively": false
+}
+{
+  "mode": "tissue median centered",
+  "log2_threshold": 2.0,
+  "genes": 2787,
+  "target_gene_units": 8361,
+  "targeted_confirmed_count": 0,
+  "mean_control_count": 0.0,
+  "targeted_per_1000": 0.0,
+  "control_per_1000": 0.0,
+  "difference_per_1000": 0.0,
+  "gene_bootstrap_low": 0.0,
+  "gene_bootstrap_high": 0.0,
+  "bootstrap_replicates": 2000,
+  "joint_control_panels": 91125,
+  "control_min_count": 0,
+  "control_max_count": 0,
+  "control_tail_fraction_ge_targeted": 1.0,
+  "verification_indicators": 0,
+  "exhaustive_blocker_indicators": 0,
+  "direction_supported_descriptively": false
+}

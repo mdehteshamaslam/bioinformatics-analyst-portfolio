@@ -1,0 +1,5 @@
+mode,log2_threshold,genes,target_gene_units,targeted_confirmed_count,mean_control_count,targeted_per_1000,control_per_1000,difference_per_1000,gene_bootstrap_low,gene_bootstrap_high,bootstrap_replicates,joint_control_panels,control_min_count,control_max_count,control_tail_fraction_ge_targeted,verification_indicators,exhaustive_blocker_indicators,direction_supported_descriptively
+primary,2.0,2787,8361,0,0.0,0.0,0.0,0.0,0.0,0.0,2000,91125,0,0,1.0,27600,769212,False
+2-fold,1.0,2787,8361,7,0.4444444444444444,0.8372204281784476,0.05315685258275857,0.784063575595689,0.06637961966271977,1.887068266687929,2000,91125,0,3,0.0,0,0,True
+8-fold,3.0,2787,8361,0,0.022222222222222223,0.0,0.0026578426291379285,-0.002657842629137929,-0.007973527887413786,0.0,2000,91125,0,1,1.0,0,0,False
+tissue median centered,2.0,2787,8361,0,0.0,0.0,0.0,0.0,0.0,0.0,2000,91125,0,0,1.0,0,0,False

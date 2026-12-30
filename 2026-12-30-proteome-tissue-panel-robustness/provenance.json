@@ -1,0 +1,44 @@
+[
+  {
+    "name": "wang_ev1.zip",
+    "source_accession": "PXD010154",
+    "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20188503/MediaObjects/44320_2019_BFMSB188503_MOESM3_ESM.zip",
+    "retrieved_url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20188503/MediaObjects/44320_2019_BFMSB188503_MOESM3_ESM.zip",
+    "retrieved_utc": "2026-12-30T03:21:48.620972+00:00",
+    "bytes": 9020300,
+    "sha256": "b9b91d91319435f5ebbfb1d5c1f5bd22131e879f7872e767cd4f32a8b55b382e",
+    "headers": {
+      "Content-Type": "application/octet-stream",
+      "Last-Modified": "Tue, 18 Nov 2025 13:34:44 GMT",
+      "ETag": "\"9991b8b3777ab1368d7244942357c0a9\"",
+      "Content-Length": "9020300"
+    },
+    "members": [
+      {
+        "name": "Table_EV1.xlsx",
+        "size": 9027918
+      }
+    ]
+  },
+  {
+    "name": "hpa_ms.zip",
+    "source_accession": "PXD074522; HPA v26.0",
+    "url": "https://www.proteinatlas.org/download/tsv/ms_tissue.tsv.zip",
+    "retrieved_url": "https://www.proteinatlas.org/download/tsv/ms_tissue.tsv.zip",
+    "retrieved_utc": "2026-12-30T03:21:52.690528+00:00",
+    "bytes": 2215153,
+    "sha256": "d501c5bf55e6cfd54fce6e4cdfa1231938d4cd000af6d2ef5c75687744e27178",
+    "headers": {
+      "Content-Type": "application/zip",
+      "Last-Modified": "Tue, 10 Nov 2026 18:28:02 GMT",
+      "ETag": "\"21ccf1-65ff03d177080\"",
+      "Content-Length": "2215153"
+    },
+    "members": [
+      {
+        "name": "ms_tissue.tsv",
+        "size": 13890051
+      }
+    ]
+  }
+]

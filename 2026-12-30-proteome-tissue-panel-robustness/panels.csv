@@ -1,0 +1,553 @@
+mode,log2_threshold,target,panel,omit_1,omit_2,genes,wang_full,hpa_full,wang_reduced,hpa_reduced,wang_new,hpa_new,confirmed_new,any_new,confirmed_per_1000,confirmation_given_wang_new,confirmation_given_hpa_new
+primary,2.0,colon,GI removal,duodenum,stomach,2787,2,8,4,24,2,16,0,18,0.0,0.0,0.0
+primary,2.0,colon,control,heart,kidney,2787,2,8,4,8,2,0,0,2,0.0,0.0,
+primary,2.0,colon,control,heart,liver,2787,2,8,4,10,2,2,0,4,0.0,0.0,0.0
+primary,2.0,colon,control,heart,lung,2787,2,8,4,8,2,0,0,2,0.0,0.0,
+primary,2.0,colon,control,heart,lymph node,2787,2,8,6,9,4,1,0,5,0.0,0.0,0.0
+primary,2.0,colon,control,heart,ovary,2787,2,8,5,8,3,0,0,3,0.0,0.0,
+primary,2.0,colon,control,heart,pancreas,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,heart,salivary gland,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,heart,spleen,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,heart,fallopian tube,2787,2,8,4,8,2,0,0,2,0.0,0.0,
+primary,2.0,colon,control,kidney,liver,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,kidney,lung,2787,2,8,2,8,0,0,0,0,0.0,,
+primary,2.0,colon,control,kidney,lymph node,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,kidney,ovary,2787,2,8,3,9,1,1,0,2,0.0,0.0,0.0
+primary,2.0,colon,control,kidney,pancreas,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,kidney,salivary gland,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,kidney,spleen,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,kidney,fallopian tube,2787,2,8,2,8,0,0,0,0,0.0,,
+primary,2.0,colon,control,liver,lung,2787,2,8,3,9,1,1,0,2,0.0,0.0,0.0
+primary,2.0,colon,control,liver,lymph node,2787,2,8,4,11,2,3,0,5,0.0,0.0,0.0
+primary,2.0,colon,control,liver,ovary,2787,2,8,3,9,1,1,0,2,0.0,0.0,0.0
+primary,2.0,colon,control,liver,pancreas,2787,2,8,2,10,0,2,0,2,0.0,,0.0
+primary,2.0,colon,control,liver,salivary gland,2787,2,8,2,10,0,2,0,2,0.0,,0.0
+primary,2.0,colon,control,liver,spleen,2787,2,8,2,10,0,2,0,2,0.0,,0.0
+primary,2.0,colon,control,liver,fallopian tube,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,lung,lymph node,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,lung,ovary,2787,2,8,3,8,1,0,0,1,0.0,0.0,
+primary,2.0,colon,control,lung,pancreas,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,lung,salivary gland,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,lung,spleen,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,lung,fallopian tube,2787,2,8,2,8,0,0,0,0,0.0,,
+primary,2.0,colon,control,lymph node,ovary,2787,2,8,5,11,3,3,0,6,0.0,0.0,0.0
+primary,2.0,colon,control,lymph node,pancreas,2787,2,8,4,10,2,2,0,4,0.0,0.0,0.0
+primary,2.0,colon,control,lymph node,salivary gland,2787,2,8,4,10,2,2,0,4,0.0,0.0,0.0
+primary,2.0,colon,control,lymph node,spleen,2787,2,8,4,12,2,4,0,6,0.0,0.0,0.0
+primary,2.0,colon,control,lymph node,fallopian tube,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,ovary,pancreas,2787,2,8,3,9,1,1,0,2,0.0,0.0,0.0
+primary,2.0,colon,control,ovary,salivary gland,2787,2,8,3,9,1,1,0,2,0.0,0.0,0.0
+primary,2.0,colon,control,ovary,spleen,2787,2,8,4,9,2,1,0,3,0.0,0.0,0.0
+primary,2.0,colon,control,ovary,fallopian tube,2787,2,8,3,8,1,0,0,1,0.0,0.0,
+primary,2.0,colon,control,pancreas,salivary gland,2787,2,8,2,11,0,3,0,3,0.0,,0.0
+primary,2.0,colon,control,pancreas,spleen,2787,2,8,2,10,0,2,0,2,0.0,,0.0
+primary,2.0,colon,control,pancreas,fallopian tube,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,salivary gland,spleen,2787,2,8,2,10,0,2,0,2,0.0,,0.0
+primary,2.0,colon,control,salivary gland,fallopian tube,2787,2,8,2,9,0,1,0,1,0.0,,0.0
+primary,2.0,colon,control,spleen,fallopian tube,2787,2,8,2,10,0,2,0,2,0.0,,0.0
+primary,2.0,duodenum,GI removal,colon,stomach,2787,6,2,9,3,3,1,0,4,0.0,0.0,0.0
+primary,2.0,duodenum,control,heart,kidney,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,heart,liver,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,heart,lung,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,heart,lymph node,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,heart,ovary,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,heart,pancreas,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,heart,salivary gland,2787,6,2,6,4,0,2,0,2,0.0,,0.0
+primary,2.0,duodenum,control,heart,spleen,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,heart,fallopian tube,2787,6,2,8,4,2,2,0,4,0.0,0.0,0.0
+primary,2.0,duodenum,control,kidney,liver,2787,6,2,12,2,6,0,0,6,0.0,0.0,
+primary,2.0,duodenum,control,kidney,lung,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,kidney,lymph node,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,kidney,ovary,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,kidney,pancreas,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,kidney,salivary gland,2787,6,2,6,4,0,2,0,2,0.0,,0.0
+primary,2.0,duodenum,control,kidney,spleen,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,kidney,fallopian tube,2787,6,2,8,4,2,2,0,4,0.0,0.0,0.0
+primary,2.0,duodenum,control,liver,lung,2787,6,2,8,2,2,0,0,2,0.0,0.0,
+primary,2.0,duodenum,control,liver,lymph node,2787,6,2,7,3,1,1,0,2,0.0,0.0,0.0
+primary,2.0,duodenum,control,liver,ovary,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,liver,pancreas,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,liver,salivary gland,2787,6,2,7,5,1,3,0,4,0.0,0.0,0.0
+primary,2.0,duodenum,control,liver,spleen,2787,6,2,8,2,2,0,0,2,0.0,0.0,
+primary,2.0,duodenum,control,liver,fallopian tube,2787,6,2,9,4,3,2,0,5,0.0,0.0,0.0
+primary,2.0,duodenum,control,lung,lymph node,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,lung,ovary,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,lung,pancreas,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,lung,salivary gland,2787,6,2,7,4,1,2,0,3,0.0,0.0,0.0
+primary,2.0,duodenum,control,lung,spleen,2787,6,2,7,2,1,0,0,1,0.0,0.0,
+primary,2.0,duodenum,control,lung,fallopian tube,2787,6,2,9,4,3,2,0,5,0.0,0.0,0.0
+primary,2.0,duodenum,control,lymph node,ovary,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,lymph node,pancreas,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,lymph node,salivary gland,2787,6,2,6,4,0,2,0,2,0.0,,0.0
+primary,2.0,duodenum,control,lymph node,spleen,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,lymph node,fallopian tube,2787,6,2,8,5,2,3,0,5,0.0,0.0,0.0
+primary,2.0,duodenum,control,ovary,pancreas,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,ovary,salivary gland,2787,6,2,6,4,0,2,0,2,0.0,,0.0
+primary,2.0,duodenum,control,ovary,spleen,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,ovary,fallopian tube,2787,6,2,8,4,2,2,0,4,0.0,0.0,0.0
+primary,2.0,duodenum,control,pancreas,salivary gland,2787,6,2,6,7,0,5,0,5,0.0,,0.0
+primary,2.0,duodenum,control,pancreas,spleen,2787,6,2,6,2,0,0,0,0,0.0,,
+primary,2.0,duodenum,control,pancreas,fallopian tube,2787,6,2,8,4,2,2,0,4,0.0,0.0,0.0
+primary,2.0,duodenum,control,salivary gland,spleen,2787,6,2,6,4,0,2,0,2,0.0,,0.0
+primary,2.0,duodenum,control,salivary gland,fallopian tube,2787,6,2,8,6,2,4,0,6,0.0,0.0,0.0
+primary,2.0,duodenum,control,spleen,fallopian tube,2787,6,2,8,4,2,2,0,4,0.0,0.0,0.0
+primary,2.0,stomach,GI removal,colon,duodenum,2787,6,1,8,5,2,4,0,6,0.0,0.0,0.0
+primary,2.0,stomach,control,heart,kidney,2787,6,1,8,1,2,0,0,2,0.0,0.0,
+primary,2.0,stomach,control,heart,liver,2787,6,1,6,4,0,3,0,3,0.0,,0.0
+primary,2.0,stomach,control,heart,lung,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,heart,lymph node,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,heart,ovary,2787,6,1,8,2,2,1,0,3,0.0,0.0,0.0
+primary,2.0,stomach,control,heart,pancreas,2787,6,1,8,5,2,4,0,6,0.0,0.0,0.0
+primary,2.0,stomach,control,heart,salivary gland,2787,6,1,7,1,1,0,0,1,0.0,0.0,
+primary,2.0,stomach,control,heart,spleen,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,heart,fallopian tube,2787,6,1,7,3,1,2,0,3,0.0,0.0,0.0
+primary,2.0,stomach,control,kidney,liver,2787,6,1,7,4,1,3,0,4,0.0,0.0,0.0
+primary,2.0,stomach,control,kidney,lung,2787,6,1,8,1,2,0,0,2,0.0,0.0,
+primary,2.0,stomach,control,kidney,lymph node,2787,6,1,7,1,1,0,0,1,0.0,0.0,
+primary,2.0,stomach,control,kidney,ovary,2787,6,1,9,2,3,1,0,4,0.0,0.0,0.0
+primary,2.0,stomach,control,kidney,pancreas,2787,6,1,9,4,3,3,0,6,0.0,0.0,0.0
+primary,2.0,stomach,control,kidney,salivary gland,2787,6,1,7,1,1,0,0,1,0.0,0.0,
+primary,2.0,stomach,control,kidney,spleen,2787,6,1,8,1,2,0,0,2,0.0,0.0,
+primary,2.0,stomach,control,kidney,fallopian tube,2787,6,1,8,2,2,1,0,3,0.0,0.0,0.0
+primary,2.0,stomach,control,liver,lung,2787,6,1,7,4,1,3,0,4,0.0,0.0,0.0
+primary,2.0,stomach,control,liver,lymph node,2787,6,1,6,4,0,3,0,3,0.0,,0.0
+primary,2.0,stomach,control,liver,ovary,2787,6,1,8,5,2,4,0,6,0.0,0.0,0.0
+primary,2.0,stomach,control,liver,pancreas,2787,6,1,8,7,2,6,0,8,0.0,0.0,0.0
+primary,2.0,stomach,control,liver,salivary gland,2787,6,1,6,4,0,3,0,3,0.0,,0.0
+primary,2.0,stomach,control,liver,spleen,2787,6,1,6,4,0,3,0,3,0.0,,0.0
+primary,2.0,stomach,control,liver,fallopian tube,2787,6,1,7,6,1,5,0,6,0.0,0.0,0.0
+primary,2.0,stomach,control,lung,lymph node,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,lung,ovary,2787,6,1,8,2,2,1,0,3,0.0,0.0,0.0
+primary,2.0,stomach,control,lung,pancreas,2787,6,1,8,4,2,3,0,5,0.0,0.0,0.0
+primary,2.0,stomach,control,lung,salivary gland,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,lung,spleen,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,lung,fallopian tube,2787,6,1,8,2,2,1,0,3,0.0,0.0,0.0
+primary,2.0,stomach,control,lymph node,ovary,2787,6,1,8,3,2,2,0,4,0.0,0.0,0.0
+primary,2.0,stomach,control,lymph node,pancreas,2787,6,1,8,4,2,3,0,5,0.0,0.0,0.0
+primary,2.0,stomach,control,lymph node,salivary gland,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,lymph node,spleen,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,lymph node,fallopian tube,2787,6,1,7,2,1,1,0,2,0.0,0.0,0.0
+primary,2.0,stomach,control,ovary,pancreas,2787,6,1,10,5,4,4,0,8,0.0,0.0,0.0
+primary,2.0,stomach,control,ovary,salivary gland,2787,6,1,8,3,2,2,0,4,0.0,0.0,0.0
+primary,2.0,stomach,control,ovary,spleen,2787,6,1,8,2,2,1,0,3,0.0,0.0,0.0
+primary,2.0,stomach,control,ovary,fallopian tube,2787,6,1,9,4,3,3,0,6,0.0,0.0,0.0
+primary,2.0,stomach,control,pancreas,salivary gland,2787,6,1,8,4,2,3,0,5,0.0,0.0,0.0
+primary,2.0,stomach,control,pancreas,spleen,2787,6,1,8,4,2,3,0,5,0.0,0.0,0.0
+primary,2.0,stomach,control,pancreas,fallopian tube,2787,6,1,9,5,3,4,0,7,0.0,0.0,0.0
+primary,2.0,stomach,control,salivary gland,spleen,2787,6,1,6,1,0,0,0,0,0.0,,
+primary,2.0,stomach,control,salivary gland,fallopian tube,2787,6,1,7,2,1,1,0,2,0.0,0.0,0.0
+primary,2.0,stomach,control,spleen,fallopian tube,2787,6,1,7,2,1,1,0,2,0.0,0.0,0.0
+2-fold,1.0,colon,GI removal,duodenum,stomach,2787,7,45,15,69,8,24,1,31,0.3588087549336204,0.125,0.041666666666666664
+2-fold,1.0,colon,control,heart,kidney,2787,7,45,9,54,2,9,0,11,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,liver,2787,7,45,9,53,2,8,0,10,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,lung,2787,7,45,9,52,2,7,0,9,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,lymph node,2787,7,45,10,60,3,15,0,18,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,ovary,2787,7,45,12,53,5,8,0,13,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,pancreas,2787,7,45,9,56,2,11,0,13,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,salivary gland,2787,7,45,9,59,2,14,0,16,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,spleen,2787,7,45,10,53,3,8,0,11,0.0,0.0,0.0
+2-fold,1.0,colon,control,heart,fallopian tube,2787,7,45,9,52,2,7,0,9,0.0,0.0,0.0
+2-fold,1.0,colon,control,kidney,liver,2787,7,45,7,53,0,8,0,8,0.0,,0.0
+2-fold,1.0,colon,control,kidney,lung,2787,7,45,8,51,1,6,0,7,0.0,0.0,0.0
+2-fold,1.0,colon,control,kidney,lymph node,2787,7,45,8,55,1,10,0,11,0.0,0.0,0.0
+2-fold,1.0,colon,control,kidney,ovary,2787,7,45,10,49,3,4,0,7,0.0,0.0,0.0
+2-fold,1.0,colon,control,kidney,pancreas,2787,7,45,7,52,0,7,0,7,0.0,,0.0
+2-fold,1.0,colon,control,kidney,salivary gland,2787,7,45,8,55,1,10,0,11,0.0,0.0,0.0
+2-fold,1.0,colon,control,kidney,spleen,2787,7,45,8,52,1,7,0,8,0.0,0.0,0.0
+2-fold,1.0,colon,control,kidney,fallopian tube,2787,7,45,7,50,0,5,0,5,0.0,,0.0
+2-fold,1.0,colon,control,liver,lung,2787,7,45,7,50,0,5,0,5,0.0,,0.0
+2-fold,1.0,colon,control,liver,lymph node,2787,7,45,8,54,1,9,0,10,0.0,0.0,0.0
+2-fold,1.0,colon,control,liver,ovary,2787,7,45,9,49,2,4,0,6,0.0,0.0,0.0
+2-fold,1.0,colon,control,liver,pancreas,2787,7,45,7,52,0,7,0,7,0.0,,0.0
+2-fold,1.0,colon,control,liver,salivary gland,2787,7,45,7,55,0,10,0,10,0.0,,0.0
+2-fold,1.0,colon,control,liver,spleen,2787,7,45,8,51,1,6,0,7,0.0,0.0,0.0
+2-fold,1.0,colon,control,liver,fallopian tube,2787,7,45,7,50,0,5,0,5,0.0,,0.0
+2-fold,1.0,colon,control,lung,lymph node,2787,7,45,8,53,1,8,0,9,0.0,0.0,0.0
+2-fold,1.0,colon,control,lung,ovary,2787,7,45,9,48,2,3,0,5,0.0,0.0,0.0
+2-fold,1.0,colon,control,lung,pancreas,2787,7,45,7,50,0,5,0,5,0.0,,0.0
+2-fold,1.0,colon,control,lung,salivary gland,2787,7,45,7,54,0,9,0,9,0.0,,0.0
+2-fold,1.0,colon,control,lung,spleen,2787,7,45,8,50,1,5,0,6,0.0,0.0,0.0
+2-fold,1.0,colon,control,lung,fallopian tube,2787,7,45,7,50,0,5,0,5,0.0,,0.0
+2-fold,1.0,colon,control,lymph node,ovary,2787,7,45,11,52,4,7,0,11,0.0,0.0,0.0
+2-fold,1.0,colon,control,lymph node,pancreas,2787,7,45,10,54,3,9,0,12,0.0,0.0,0.0
+2-fold,1.0,colon,control,lymph node,salivary gland,2787,7,45,8,58,1,13,0,14,0.0,0.0,0.0
+2-fold,1.0,colon,control,lymph node,spleen,2787,7,45,9,57,2,12,0,14,0.0,0.0,0.0
+2-fold,1.0,colon,control,lymph node,fallopian tube,2787,7,45,8,54,1,9,0,10,0.0,0.0,0.0
+2-fold,1.0,colon,control,ovary,pancreas,2787,7,45,9,49,2,4,0,6,0.0,0.0,0.0
+2-fold,1.0,colon,control,ovary,salivary gland,2787,7,45,9,53,2,8,0,10,0.0,0.0,0.0
+2-fold,1.0,colon,control,ovary,spleen,2787,7,45,10,50,3,5,0,8,0.0,0.0,0.0
+2-fold,1.0,colon,control,ovary,fallopian tube,2787,7,45,9,48,2,3,0,5,0.0,0.0,0.0
+2-fold,1.0,colon,control,pancreas,salivary gland,2787,7,45,9,55,2,10,0,12,0.0,0.0,0.0
+2-fold,1.0,colon,control,pancreas,spleen,2787,7,45,8,51,1,6,0,7,0.0,0.0,0.0
+2-fold,1.0,colon,control,pancreas,fallopian tube,2787,7,45,7,50,0,5,0,5,0.0,,0.0
+2-fold,1.0,colon,control,salivary gland,spleen,2787,7,45,8,56,1,11,0,12,0.0,0.0,0.0
+2-fold,1.0,colon,control,salivary gland,fallopian tube,2787,7,45,7,54,0,9,0,9,0.0,,0.0
+2-fold,1.0,colon,control,spleen,fallopian tube,2787,7,45,9,50,2,5,0,7,0.0,0.0,0.0
+2-fold,1.0,duodenum,GI removal,colon,stomach,2787,19,8,31,30,12,22,3,31,1.0764262648008611,0.25,0.13636363636363635
+2-fold,1.0,duodenum,control,heart,kidney,2787,19,8,27,11,8,3,2,9,0.7176175098672408,0.25,0.6666666666666666
+2-fold,1.0,duodenum,control,heart,liver,2787,19,8,28,11,9,3,2,10,0.7176175098672408,0.2222222222222222,0.6666666666666666
+2-fold,1.0,duodenum,control,heart,lung,2787,19,8,24,12,5,4,2,7,0.7176175098672408,0.4,0.5
+2-fold,1.0,duodenum,control,heart,lymph node,2787,19,8,26,12,7,4,2,9,0.7176175098672408,0.2857142857142857,0.5
+2-fold,1.0,duodenum,control,heart,ovary,2787,19,8,24,14,5,6,2,9,0.7176175098672408,0.4,0.3333333333333333
+2-fold,1.0,duodenum,control,heart,pancreas,2787,19,8,26,13,7,5,2,10,0.7176175098672408,0.2857142857142857,0.4
+2-fold,1.0,duodenum,control,heart,salivary gland,2787,19,8,27,17,8,9,2,15,0.7176175098672408,0.25,0.2222222222222222
+2-fold,1.0,duodenum,control,heart,spleen,2787,19,8,24,11,5,3,2,6,0.7176175098672408,0.4,0.6666666666666666
+2-fold,1.0,duodenum,control,heart,fallopian tube,2787,19,8,24,14,5,6,2,9,0.7176175098672408,0.4,0.3333333333333333
+2-fold,1.0,duodenum,control,kidney,liver,2787,19,8,36,9,17,1,1,17,0.3588087549336204,0.058823529411764705,1.0
+2-fold,1.0,duodenum,control,kidney,lung,2787,19,8,21,9,2,1,0,3,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,kidney,lymph node,2787,19,8,22,9,3,1,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,kidney,ovary,2787,19,8,21,12,2,4,0,6,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,kidney,pancreas,2787,19,8,21,10,2,2,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,kidney,salivary gland,2787,19,8,25,14,6,6,0,12,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,kidney,spleen,2787,19,8,21,8,2,0,0,2,0.0,0.0,
+2-fold,1.0,duodenum,control,kidney,fallopian tube,2787,19,8,21,13,2,5,0,7,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,liver,lung,2787,19,8,21,10,2,2,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,liver,lymph node,2787,19,8,22,11,3,3,0,6,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,liver,ovary,2787,19,8,21,10,2,2,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,liver,pancreas,2787,19,8,21,11,2,3,0,5,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,liver,salivary gland,2787,19,8,24,15,5,7,0,12,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,liver,spleen,2787,19,8,22,8,3,0,0,3,0.0,0.0,
+2-fold,1.0,duodenum,control,liver,fallopian tube,2787,19,8,21,11,2,3,0,5,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lung,lymph node,2787,19,8,20,11,1,3,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lung,ovary,2787,19,8,20,11,1,3,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lung,pancreas,2787,19,8,19,11,0,3,0,3,0.0,,0.0
+2-fold,1.0,duodenum,control,lung,salivary gland,2787,19,8,23,15,4,7,0,11,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lung,spleen,2787,19,8,21,9,2,1,0,3,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lung,fallopian tube,2787,19,8,20,13,1,5,0,6,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lymph node,ovary,2787,19,8,20,11,1,3,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lymph node,pancreas,2787,19,8,20,11,1,3,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lymph node,salivary gland,2787,19,8,24,15,5,7,0,12,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lymph node,spleen,2787,19,8,21,9,2,1,0,3,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,lymph node,fallopian tube,2787,19,8,20,12,1,4,0,5,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,ovary,pancreas,2787,19,8,19,12,0,4,0,4,0.0,,0.0
+2-fold,1.0,duodenum,control,ovary,salivary gland,2787,19,8,22,16,3,8,0,11,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,ovary,spleen,2787,19,8,20,10,1,2,0,3,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,ovary,fallopian tube,2787,19,8,19,14,0,6,0,6,0.0,,0.0
+2-fold,1.0,duodenum,control,pancreas,salivary gland,2787,19,8,23,23,4,15,0,19,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,pancreas,spleen,2787,19,8,20,11,1,3,0,4,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,pancreas,fallopian tube,2787,19,8,19,13,0,5,0,5,0.0,,0.0
+2-fold,1.0,duodenum,control,salivary gland,spleen,2787,19,8,22,14,3,6,0,9,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,salivary gland,fallopian tube,2787,19,8,23,17,4,9,0,13,0.0,0.0,0.0
+2-fold,1.0,duodenum,control,spleen,fallopian tube,2787,19,8,20,11,1,3,0,4,0.0,0.0,0.0
+2-fold,1.0,stomach,GI removal,colon,duodenum,2787,18,23,28,51,10,28,3,35,1.0764262648008611,0.3,0.10714285714285714
+2-fold,1.0,stomach,control,heart,kidney,2787,18,23,25,33,7,10,0,17,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,liver,2787,18,23,21,39,3,16,0,19,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,lung,2787,18,23,20,33,2,10,0,12,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,lymph node,2787,18,23,18,44,0,21,0,21,0.0,,0.0
+2-fold,1.0,stomach,control,heart,ovary,2787,18,23,21,32,3,9,0,12,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,pancreas,2787,18,23,21,41,3,18,0,21,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,salivary gland,2787,18,23,22,38,4,15,0,19,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,spleen,2787,18,23,22,33,4,10,0,14,0.0,0.0,0.0
+2-fold,1.0,stomach,control,heart,fallopian tube,2787,18,23,19,38,1,15,0,16,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,liver,2787,18,23,29,30,11,7,0,18,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,lung,2787,18,23,27,25,9,2,0,11,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,lymph node,2787,18,23,25,36,7,13,0,20,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,ovary,2787,18,23,30,26,12,3,0,15,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,pancreas,2787,18,23,27,34,9,11,0,20,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,salivary gland,2787,18,23,29,29,11,6,0,17,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,spleen,2787,18,23,30,25,12,2,0,14,0.0,0.0,0.0
+2-fold,1.0,stomach,control,kidney,fallopian tube,2787,18,23,28,29,10,6,0,16,0.0,0.0,0.0
+2-fold,1.0,stomach,control,liver,lung,2787,18,23,24,31,6,8,0,14,0.0,0.0,0.0
+2-fold,1.0,stomach,control,liver,lymph node,2787,18,23,21,39,3,16,0,19,0.0,0.0,0.0
+2-fold,1.0,stomach,control,liver,ovary,2787,18,23,23,30,5,7,1,11,0.3588087549336204,0.2,0.14285714285714285
+2-fold,1.0,stomach,control,liver,pancreas,2787,18,23,23,38,5,15,0,20,0.0,0.0,0.0
+2-fold,1.0,stomach,control,liver,salivary gland,2787,18,23,25,34,7,11,0,18,0.0,0.0,0.0
+2-fold,1.0,stomach,control,liver,spleen,2787,18,23,25,31,7,8,0,15,0.0,0.0,0.0
+2-fold,1.0,stomach,control,liver,fallopian tube,2787,18,23,22,34,4,11,0,15,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lung,lymph node,2787,18,23,20,34,2,11,0,13,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lung,ovary,2787,18,23,22,25,4,2,0,6,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lung,pancreas,2787,18,23,22,34,4,11,0,15,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lung,salivary gland,2787,18,23,23,28,5,5,0,10,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lung,spleen,2787,18,23,25,25,7,2,0,9,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lung,fallopian tube,2787,18,23,22,30,4,7,0,11,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lymph node,ovary,2787,18,23,21,35,3,12,0,15,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lymph node,pancreas,2787,18,23,20,47,2,24,0,26,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lymph node,salivary gland,2787,18,23,21,40,3,17,0,20,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lymph node,spleen,2787,18,23,22,35,4,12,0,16,0.0,0.0,0.0
+2-fold,1.0,stomach,control,lymph node,fallopian tube,2787,18,23,20,40,2,17,0,19,0.0,0.0,0.0
+2-fold,1.0,stomach,control,ovary,pancreas,2787,18,23,22,32,4,9,0,13,0.0,0.0,0.0
+2-fold,1.0,stomach,control,ovary,salivary gland,2787,18,23,23,29,5,6,0,11,0.0,0.0,0.0
+2-fold,1.0,stomach,control,ovary,spleen,2787,18,23,24,24,6,1,0,7,0.0,0.0,0.0
+2-fold,1.0,stomach,control,ovary,fallopian tube,2787,18,23,22,30,4,7,0,11,0.0,0.0,0.0
+2-fold,1.0,stomach,control,pancreas,salivary gland,2787,18,23,24,41,6,18,0,24,0.0,0.0,0.0
+2-fold,1.0,stomach,control,pancreas,spleen,2787,18,23,24,34,6,11,0,17,0.0,0.0,0.0
+2-fold,1.0,stomach,control,pancreas,fallopian tube,2787,18,23,21,37,3,14,0,17,0.0,0.0,0.0
+2-fold,1.0,stomach,control,salivary gland,spleen,2787,18,23,26,28,8,5,0,13,0.0,0.0,0.0
+2-fold,1.0,stomach,control,salivary gland,fallopian tube,2787,18,23,22,32,4,9,0,13,0.0,0.0,0.0
+2-fold,1.0,stomach,control,spleen,fallopian tube,2787,18,23,23,29,5,6,0,11,0.0,0.0,0.0
+8-fold,3.0,colon,GI removal,duodenum,stomach,2787,0,3,1,3,1,0,0,1,0.0,0.0,
+8-fold,3.0,colon,control,heart,kidney,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,heart,liver,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,heart,lung,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,heart,lymph node,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,heart,ovary,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,heart,pancreas,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,heart,salivary gland,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,heart,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,heart,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,kidney,liver,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,kidney,lung,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,kidney,lymph node,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,kidney,ovary,2787,0,3,0,4,0,1,0,1,0.0,,0.0
+8-fold,3.0,colon,control,kidney,pancreas,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,kidney,salivary gland,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,kidney,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,kidney,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,liver,lung,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,liver,lymph node,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,liver,ovary,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,liver,pancreas,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,liver,salivary gland,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,liver,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,liver,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,lung,lymph node,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,lung,ovary,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,lung,pancreas,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,lung,salivary gland,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,lung,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,lung,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,lymph node,ovary,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,lymph node,pancreas,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,lymph node,salivary gland,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,lymph node,spleen,2787,0,3,2,4,2,1,0,3,0.0,0.0,0.0
+8-fold,3.0,colon,control,lymph node,fallopian tube,2787,0,3,2,3,2,0,0,2,0.0,0.0,
+8-fold,3.0,colon,control,ovary,pancreas,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,ovary,salivary gland,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,ovary,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,ovary,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,pancreas,salivary gland,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,pancreas,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,pancreas,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,salivary gland,spleen,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,salivary gland,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,colon,control,spleen,fallopian tube,2787,0,3,0,3,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,GI removal,colon,stomach,2787,1,0,3,0,2,0,0,2,0.0,0.0,
+8-fold,3.0,duodenum,control,heart,kidney,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,heart,liver,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,heart,lung,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,heart,lymph node,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,heart,ovary,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,heart,pancreas,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,heart,salivary gland,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,heart,spleen,2787,1,0,2,1,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,duodenum,control,heart,fallopian tube,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,kidney,liver,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,kidney,lung,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,kidney,lymph node,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,kidney,ovary,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,kidney,pancreas,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,kidney,salivary gland,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,kidney,spleen,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,kidney,fallopian tube,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,liver,lung,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,liver,lymph node,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,liver,ovary,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,liver,pancreas,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,liver,salivary gland,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,liver,spleen,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,liver,fallopian tube,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,lung,lymph node,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,lung,ovary,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,lung,pancreas,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,lung,salivary gland,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,lung,spleen,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,lung,fallopian tube,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,lymph node,ovary,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,lymph node,pancreas,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,lymph node,salivary gland,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,lymph node,spleen,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,lymph node,fallopian tube,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,ovary,pancreas,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,ovary,salivary gland,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,ovary,spleen,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,ovary,fallopian tube,2787,1,0,1,0,0,0,0,0,0.0,,
+8-fold,3.0,duodenum,control,pancreas,salivary gland,2787,1,0,2,1,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,duodenum,control,pancreas,spleen,2787,1,0,2,1,1,1,1,1,0.3588087549336204,1.0,1.0
+8-fold,3.0,duodenum,control,pancreas,fallopian tube,2787,1,0,2,0,1,0,0,1,0.0,0.0,
+8-fold,3.0,duodenum,control,salivary gland,spleen,2787,1,0,1,2,0,2,0,2,0.0,,0.0
+8-fold,3.0,duodenum,control,salivary gland,fallopian tube,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,duodenum,control,spleen,fallopian tube,2787,1,0,1,1,0,1,0,1,0.0,,0.0
+8-fold,3.0,stomach,GI removal,colon,duodenum,2787,2,1,3,1,1,0,0,1,0.0,0.0,
+8-fold,3.0,stomach,control,heart,kidney,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,heart,liver,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,heart,lung,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,heart,lymph node,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,heart,ovary,2787,2,1,3,1,1,0,0,1,0.0,0.0,
+8-fold,3.0,stomach,control,heart,pancreas,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,heart,salivary gland,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,heart,spleen,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,heart,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,kidney,liver,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,kidney,lung,2787,2,1,3,1,1,0,0,1,0.0,0.0,
+8-fold,3.0,stomach,control,kidney,lymph node,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,kidney,ovary,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,kidney,pancreas,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,kidney,salivary gland,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,kidney,spleen,2787,2,1,3,1,1,0,0,1,0.0,0.0,
+8-fold,3.0,stomach,control,kidney,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,liver,lung,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,liver,lymph node,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,liver,ovary,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,liver,pancreas,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,liver,salivary gland,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,liver,spleen,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,liver,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lung,lymph node,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lung,ovary,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lung,pancreas,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,lung,salivary gland,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lung,spleen,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lung,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lymph node,ovary,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lymph node,pancreas,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,lymph node,salivary gland,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lymph node,spleen,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,lymph node,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,ovary,pancreas,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,ovary,salivary gland,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,ovary,spleen,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,ovary,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,pancreas,salivary gland,2787,2,1,4,2,2,1,0,3,0.0,0.0,0.0
+8-fold,3.0,stomach,control,pancreas,spleen,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,pancreas,fallopian tube,2787,2,1,3,2,1,1,0,2,0.0,0.0,0.0
+8-fold,3.0,stomach,control,salivary gland,spleen,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,salivary gland,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+8-fold,3.0,stomach,control,spleen,fallopian tube,2787,2,1,2,1,0,0,0,0,0.0,,
+tissue median centered,2.0,colon,GI removal,duodenum,stomach,2787,2,12,4,33,2,21,0,23,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,kidney,2787,2,12,3,18,1,6,0,7,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,liver,2787,2,12,4,15,2,3,0,5,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,lung,2787,2,12,3,14,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,lymph node,2787,2,12,5,15,3,3,0,6,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,ovary,2787,2,12,3,13,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,pancreas,2787,2,12,4,14,2,2,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,salivary gland,2787,2,12,3,14,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,spleen,2787,2,12,3,14,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,heart,fallopian tube,2787,2,12,3,13,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,kidney,liver,2787,2,12,3,17,1,5,0,6,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,kidney,lung,2787,2,12,2,16,0,4,0,4,0.0,,0.0
+tissue median centered,2.0,colon,control,kidney,lymph node,2787,2,12,4,18,2,6,0,8,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,kidney,ovary,2787,2,12,2,15,0,3,0,3,0.0,,0.0
+tissue median centered,2.0,colon,control,kidney,pancreas,2787,2,12,2,16,0,4,0,4,0.0,,0.0
+tissue median centered,2.0,colon,control,kidney,salivary gland,2787,2,12,3,15,1,3,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,kidney,spleen,2787,2,12,2,16,0,4,0,4,0.0,,0.0
+tissue median centered,2.0,colon,control,kidney,fallopian tube,2787,2,12,2,15,0,3,0,3,0.0,,0.0
+tissue median centered,2.0,colon,control,liver,lung,2787,2,12,3,15,1,3,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,liver,lymph node,2787,2,12,5,16,3,4,0,7,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,liver,ovary,2787,2,12,3,14,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,liver,pancreas,2787,2,12,3,15,1,3,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,liver,salivary gland,2787,2,12,3,14,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,liver,spleen,2787,2,12,3,15,1,3,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,liver,fallopian tube,2787,2,12,3,14,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,lung,lymph node,2787,2,12,4,14,2,2,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,lung,ovary,2787,2,12,2,13,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,colon,control,lung,pancreas,2787,2,12,2,14,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,colon,control,lung,salivary gland,2787,2,12,2,13,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,colon,control,lung,spleen,2787,2,12,2,14,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,colon,control,lung,fallopian tube,2787,2,12,2,13,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,colon,control,lymph node,ovary,2787,2,12,4,14,2,2,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,lymph node,pancreas,2787,2,12,4,15,2,3,0,5,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,lymph node,salivary gland,2787,2,12,4,13,2,1,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,lymph node,spleen,2787,2,12,4,14,2,2,0,4,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,lymph node,fallopian tube,2787,2,12,4,13,2,1,0,3,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,ovary,pancreas,2787,2,12,3,13,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,ovary,salivary gland,2787,2,12,2,12,0,0,0,0,0.0,,
+tissue median centered,2.0,colon,control,ovary,spleen,2787,2,12,3,13,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,colon,control,ovary,fallopian tube,2787,2,12,2,12,0,0,0,0,0.0,,
+tissue median centered,2.0,colon,control,pancreas,salivary gland,2787,2,12,2,14,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,colon,control,pancreas,spleen,2787,2,12,2,14,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,colon,control,pancreas,fallopian tube,2787,2,12,2,13,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,colon,control,salivary gland,spleen,2787,2,12,2,13,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,colon,control,salivary gland,fallopian tube,2787,2,12,2,12,0,0,0,0,0.0,,
+tissue median centered,2.0,colon,control,spleen,fallopian tube,2787,2,12,2,14,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,duodenum,GI removal,colon,stomach,2787,3,1,5,4,2,3,0,5,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,heart,kidney,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,heart,liver,2787,3,1,5,1,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,duodenum,control,heart,lung,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,heart,lymph node,2787,3,1,4,2,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,heart,ovary,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,heart,pancreas,2787,3,1,5,1,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,duodenum,control,heart,salivary gland,2787,3,1,4,3,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,heart,spleen,2787,3,1,5,1,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,duodenum,control,heart,fallopian tube,2787,3,1,4,2,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,kidney,liver,2787,3,1,7,1,4,0,0,4,0.0,0.0,
+tissue median centered,2.0,duodenum,control,kidney,lung,2787,3,1,3,1,0,0,0,0,0.0,,
+tissue median centered,2.0,duodenum,control,kidney,lymph node,2787,3,1,3,2,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,duodenum,control,kidney,ovary,2787,3,1,3,1,0,0,0,0,0.0,,
+tissue median centered,2.0,duodenum,control,kidney,pancreas,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,kidney,salivary gland,2787,3,1,3,3,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,duodenum,control,kidney,spleen,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,kidney,fallopian tube,2787,3,1,3,2,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,duodenum,control,liver,lung,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,liver,lymph node,2787,3,1,4,3,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,liver,ovary,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,liver,pancreas,2787,3,1,5,1,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,duodenum,control,liver,salivary gland,2787,3,1,4,3,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,liver,spleen,2787,3,1,5,1,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,duodenum,control,liver,fallopian tube,2787,3,1,4,2,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,lung,lymph node,2787,3,1,3,2,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,duodenum,control,lung,ovary,2787,3,1,3,1,0,0,0,0,0.0,,
+tissue median centered,2.0,duodenum,control,lung,pancreas,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,lung,salivary gland,2787,3,1,3,3,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,duodenum,control,lung,spleen,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,lung,fallopian tube,2787,3,1,3,2,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,duodenum,control,lymph node,ovary,2787,3,1,3,2,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,duodenum,control,lymph node,pancreas,2787,3,1,4,2,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,lymph node,salivary gland,2787,3,1,3,4,0,3,0,3,0.0,,0.0
+tissue median centered,2.0,duodenum,control,lymph node,spleen,2787,3,1,4,2,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,lymph node,fallopian tube,2787,3,1,4,3,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,ovary,pancreas,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,ovary,salivary gland,2787,3,1,3,3,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,duodenum,control,ovary,spleen,2787,3,1,4,1,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,duodenum,control,ovary,fallopian tube,2787,3,1,3,2,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,duodenum,control,pancreas,salivary gland,2787,3,1,4,6,1,5,0,6,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,pancreas,spleen,2787,3,1,5,1,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,duodenum,control,pancreas,fallopian tube,2787,3,1,5,2,2,1,0,3,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,salivary gland,spleen,2787,3,1,4,3,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,duodenum,control,salivary gland,fallopian tube,2787,3,1,3,5,0,4,0,4,0.0,,0.0
+tissue median centered,2.0,duodenum,control,spleen,fallopian tube,2787,3,1,4,2,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,GI removal,colon,duodenum,2787,6,3,9,10,3,7,0,10,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,heart,kidney,2787,6,3,8,4,2,1,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,heart,liver,2787,6,3,6,8,0,5,0,5,0.0,,0.0
+tissue median centered,2.0,stomach,control,heart,lung,2787,6,3,6,4,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,stomach,control,heart,lymph node,2787,6,3,6,4,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,stomach,control,heart,ovary,2787,6,3,7,5,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,heart,pancreas,2787,6,3,8,10,2,7,0,9,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,heart,salivary gland,2787,6,3,6,6,0,3,0,3,0.0,,0.0
+tissue median centered,2.0,stomach,control,heart,spleen,2787,6,3,6,5,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,stomach,control,heart,fallopian tube,2787,6,3,6,5,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,stomach,control,kidney,liver,2787,6,3,7,7,1,4,0,5,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,kidney,lung,2787,6,3,8,3,2,0,0,2,0.0,0.0,
+tissue median centered,2.0,stomach,control,kidney,lymph node,2787,6,3,7,3,1,0,0,1,0.0,0.0,
+tissue median centered,2.0,stomach,control,kidney,ovary,2787,6,3,8,4,2,1,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,kidney,pancreas,2787,6,3,9,7,3,4,0,7,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,kidney,salivary gland,2787,6,3,7,4,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,kidney,spleen,2787,6,3,8,4,2,1,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,kidney,fallopian tube,2787,6,3,7,4,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,liver,lung,2787,6,3,7,7,1,4,0,5,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,liver,lymph node,2787,6,3,6,7,0,4,0,4,0.0,,0.0
+tissue median centered,2.0,stomach,control,liver,ovary,2787,6,3,7,8,1,5,0,6,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,liver,pancreas,2787,6,3,8,11,2,8,0,10,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,liver,salivary gland,2787,6,3,6,9,0,6,0,6,0.0,,0.0
+tissue median centered,2.0,stomach,control,liver,spleen,2787,6,3,6,8,0,5,0,5,0.0,,0.0
+tissue median centered,2.0,stomach,control,liver,fallopian tube,2787,6,3,6,8,0,5,0,5,0.0,,0.0
+tissue median centered,2.0,stomach,control,lung,lymph node,2787,6,3,6,3,0,0,0,0,0.0,,
+tissue median centered,2.0,stomach,control,lung,ovary,2787,6,3,7,4,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,lung,pancreas,2787,6,3,8,7,2,4,0,6,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,lung,salivary gland,2787,6,3,6,4,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,stomach,control,lung,spleen,2787,6,3,6,4,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,stomach,control,lung,fallopian tube,2787,6,3,7,4,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,lymph node,ovary,2787,6,3,7,4,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,lymph node,pancreas,2787,6,3,8,7,2,4,0,6,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,lymph node,salivary gland,2787,6,3,6,4,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,stomach,control,lymph node,spleen,2787,6,3,6,4,0,1,0,1,0.0,,0.0
+tissue median centered,2.0,stomach,control,lymph node,fallopian tube,2787,6,3,7,4,1,1,0,2,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,ovary,pancreas,2787,6,3,9,8,3,5,0,8,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,ovary,salivary gland,2787,6,3,7,5,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,ovary,spleen,2787,6,3,7,5,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,ovary,fallopian tube,2787,6,3,7,5,1,2,0,3,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,pancreas,salivary gland,2787,6,3,8,10,2,7,0,9,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,pancreas,spleen,2787,6,3,8,8,2,5,0,7,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,pancreas,fallopian tube,2787,6,3,8,8,2,5,0,7,0.0,0.0,0.0
+tissue median centered,2.0,stomach,control,salivary gland,spleen,2787,6,3,6,5,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,stomach,control,salivary gland,fallopian tube,2787,6,3,6,5,0,2,0,2,0.0,,0.0
+tissue median centered,2.0,stomach,control,spleen,fallopian tube,2787,6,3,6,5,0,2,0,2,0.0,,0.0

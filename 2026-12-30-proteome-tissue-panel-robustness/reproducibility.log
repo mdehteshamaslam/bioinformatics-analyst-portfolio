@@ -1,0 +1,8 @@
+qc.csv: OK
+coverage.csv: OK
+panels.csv: OK
+summary.csv: OK
+summary.json: OK
+control_distribution.csv: OK
+atlas_concordance.csv: OK
+confirmed_targeted_genes.csv: OK
