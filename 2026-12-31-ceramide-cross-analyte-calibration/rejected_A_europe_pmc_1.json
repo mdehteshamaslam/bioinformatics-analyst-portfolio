@@ -1,0 +1,311 @@
+{
+  "query": "(metabolomics OR lipidomics) AND (annotation OR identification) AND (consensus OR concordance) AND (instrument OR platform) AND (extraction OR preparation)",
+  "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28metabolomics+OR+lipidomics%29+AND+%28annotation+OR+identification%29+AND+%28consensus+OR+concordance%29+AND+%28instrument+OR+platform%29+AND+%28extraction+OR+preparation%29&format=json&pageSize=30&resultType=core",
+  "result": {
+    "hitCount": 10703,
+    "resultList": {
+      "result": [
+        {
+          "id": "43124696",
+          "source": "MED",
+          "title": "MetaXtract: Extracting Metadata from RAW Files for FAIR Data Practices and Workflow Optimization.",
+          "doi": "10.1021/acs.jproteome.6c00507",
+          "pmid": "43124696",
+          "pmcid": "PMC13846735",
+          "pubYear": "2026",
+          "authorString": "Lutfi A, Chen ZA, Fischer L, Rappsilber J."
+        },
+        {
+          "id": "42619640",
+          "source": "MED",
+          "title": "Multi-omic analyses of the same sample using metabolomics, lipidomics, proteomics, phosphoproteomics, and glycoproteomics.",
+          "doi": "10.1039/d6cc03477b",
+          "pmid": "42619640",
+          "pmcid": "PMC13491391",
+          "pubYear": "2026",
+          "authorString": "Wang Y, Peng X, Liu H, Gidley M, Kelly B, Pearce EL, Pearce EJ, Han X, Zhang H."
+        },
+        {
+          "id": "42943676",
+          "source": "MED",
+          "title": "Mass Spectrometry-Based Omics: An Integrated Framework for Analytical Quality, Data Integrity, and Biological Interpretation.",
+          "doi": "10.3390/molecules31203604",
+          "pmid": "42943676",
+          "pmcid": "PMC13707520",
+          "pubYear": "2026",
+          "authorString": "Gawor A, Bulska E."
+        },
+        {
+          "id": "42578864",
+          "source": "MED",
+          "title": "MetaboGraph: A Framework for Metabolomics and Lipidomics Annotation and Pathway Network Analysis.",
+          "doi": "10.1021/acs.analchem.6c01446",
+          "pmid": "42578864",
+          "pmcid": "PMC13470976",
+          "pubYear": "2026",
+          "authorString": "Daramola O, Nwaiwu J, Oluokun O, Fowowe M, Mechref Y."
+        },
+        {
+          "id": "43222100",
+          "source": "MED",
+          "title": "From ion images to concentration maps: quantitative DESI-MSI in spatial metabolomics.",
+          "doi": "10.1007/s11306-026-02572-9",
+          "pmid": "43222100",
+          "pmcid": "PMC13893783",
+          "pubYear": "2026",
+          "authorString": "de Melo Porcari A, Sanches PHG, Silva AAR."
+        },
+        {
+          "id": "42865745",
+          "source": "MED",
+          "title": "Integrated counter current separation and omics approaches for discovery of bioactive compounds from medicinal plants.",
+          "doi": "10.3389/fphar.2026.1901153",
+          "pmid": "42865745",
+          "pmcid": "PMC13655692",
+          "pubYear": "2026",
+          "authorString": "Chettupalli AK, Pathak P, Sharma P, Jadi RK, Thota SK."
+        },
+        {
+          "id": "43187690",
+          "source": "MED",
+          "title": "Integrating data-dependent and data-independent acquisition methods for comprehensive lipidomic profiling using ion mobility spectrometry-mass spectrometry and a streamlined data analysis workflow.",
+          "doi": "10.1038/s42004-026-02164-7",
+          "pmid": "43187690",
+          "pmcid": "PMC13869784",
+          "pubYear": "2026",
+          "authorString": "Ross DH, Jacobson JR, Bilbao A, Guo J, Eder JG, Schepmoes AA, Liu T, Kyle JE, Zheng X."
+        },
+        {
+          "id": "42646266",
+          "source": "MED",
+          "title": "Exercise and Sports Metabolomics: Analytical Platforms, Metabolite Annotation, Pathway-Level Interpretation, and Biomarker-Panel Readiness.",
+          "doi": "10.3390/metabo16080530",
+          "pmid": "42646266",
+          "pmcid": "PMC13515584",
+          "pubYear": "2026",
+          "authorString": "Lin D, Chen Y, Huang C."
+        },
+        {
+          "id": "42846020",
+          "source": "MED",
+          "title": "Multi-omics profiling and cellular validation reveal distinct lipid networks of krill oil and its predicted mechanisms against insulin resistance.",
+          "doi": "10.3389/fnut.2026.1925480",
+          "pmid": "42846020",
+          "pmcid": "PMC13642128",
+          "pubYear": "2026",
+          "authorString": "Lin J, Zhou J, Luo S, Liu H, Yang J."
+        },
+        {
+          "id": "PMC13877340",
+          "source": "PMC",
+          "title": "Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC13877340",
+          "pubYear": null,
+          "authorString": "Gombe J, Dida G, Onyango N."
+        },
+        {
+          "id": "42514244",
+          "source": "MED",
+          "title": "MALDI-MSI-Guided Laser Capture Microdissection Coupled with MS for Integrated Spatial Multi-Omics in Mouse Brain.",
+          "doi": "10.3390/life16071177",
+          "pmid": "42514244",
+          "pmcid": "PMC13412975",
+          "pubYear": "2026",
+          "authorString": "Cho BK, Lukowski JK, Son M, Zamacona Calderon A, Levi M, Stumpo K, Snyder S, Esterling M, Goo YA."
+        },
+        {
+          "id": "43022607",
+          "source": "MED",
+          "title": "Spatial Multi-Omics Integration with Mass Spectrometry Imaging: Decoding Metabolic Landscapes and Disease Mechanisms.",
+          "doi": "10.34133/csbj.0257",
+          "pmid": "43022607",
+          "pmcid": "PMC13756773",
+          "pubYear": "2026",
+          "authorString": "Bu X, Wang L."
+        },
+        {
+          "id": "43004675",
+          "source": "MED",
+          "title": "Bringing Untargeted Metabolomics to the Clinic: Real-World Data and Implementation for Screening of Inherited Metabolic Diseases.",
+          "doi": "10.1002/jimd.70260",
+          "pmid": "43004675",
+          "pmcid": "PMC13748796",
+          "pubYear": "2026",
+          "authorString": "Augustijn D, Bonte R, Hagemeijer MC, Bierau J, Jacobs EH, Klein-de Ronde CJ, van der Star E, van Haaften-Visser DY, Peltenburg-de Jong NC, Debuy C, van Dijk M, Vos D, Ruijter GJG, Goorden SMI."
+        },
+        {
+          "id": "PPR1338281",
+          "source": "PPR",
+          "title": "mzQC: a versatile way to communicate quality information for biological mass spectrometry",
+          "doi": "10.64898/2026.10.02.756144",
+          "pmid": null,
+          "pmcid": null,
+          "pubYear": "2026",
+          "authorString": "Bielow C, Walzer M, Hoffmann N, Uszkoreit J, Mirzadeh Sarcheshmeh F, Nicolaus F, Andernach L, Boschmann P, Burla B, Dogu E, Eisenacher M, El Abiead Y, Jimenez-Morales D, Neumann S, Perez-Riverol Y, Sachsenberg T, Salek RM, Strobel M, Tenzer S, Van Den Bossche T, Vitek O, Wang M, Tabb DL, Bittremieux W."
+        },
+        {
+          "id": "43088509",
+          "source": "MED",
+          "title": "Proteomic Remodelling and Systemic Metabolic Alterations in Serrated Colorectal Lesions: An Exploratory Multi-Omic Study.",
+          "doi": "10.3390/cimb48111208",
+          "pmid": "43088509",
+          "pmcid": "PMC13802040",
+          "pubYear": "2026",
+          "authorString": "Bao F, Losada J, Grandes P."
+        },
+        {
+          "id": "42218686",
+          "source": "MED",
+          "title": "Trends in Computational Metabolomics: A Perspective on Five Years of Software Development, Challenges, and Opportunities (2021-2025).",
+          "doi": "10.1021/acs.analchem.6c00361",
+          "pmid": "42218686",
+          "pmcid": "PMC13373924",
+          "pubYear": "2026",
+          "authorString": "Domingo-Fern\u00e1ndez D, Healey D, Kind T, Allen A, Colluru V, Misra BB."
+        },
+        {
+          "id": "42458204",
+          "source": "MED",
+          "title": "aiSysMet: AI-powered systems metabolomics for biomarker discovery.",
+          "doi": "10.1093/bioinformatics/btag520",
+          "pmid": "42458204",
+          "pmcid": "PMC13412159",
+          "pubYear": "2026",
+          "authorString": "Ressom H, Yan L, Ao H, Zhang X, Hashemi S, Varghese R, Nezami B, Mengistu D."
+        },
+        {
+          "id": "42485533",
+          "source": "MED",
+          "title": "Metabolomics of per- and polyfluoroalkyl substances (PFAS) exposure: Advances in LC-MS technology and applications.",
+          "doi": "10.38212/2224-6614.3575",
+          "pmid": "42485533",
+          "pmcid": "PMC13391000",
+          "pubYear": "2026",
+          "authorString": "Wang YM, Lin PC, Zheng YD, Wu PS, Hua KT, Chen SF."
+        },
+        {
+          "id": "43090394",
+          "source": "MED",
+          "title": "Circadian Rhythms, Exercise, and Metabolic Remodeling in MASLD: From Chronometabolism to Muscle-Preserving Care.",
+          "doi": "10.3390/metabo16110857",
+          "pmid": "43090394",
+          "pmcid": "PMC13805312",
+          "pubYear": "2026",
+          "authorString": "Li A, Gu S, Sun M, Zhang Z, Wu Z, Wang M, Li K, Tong F."
+        },
+        {
+          "id": "43028362",
+          "source": "MED",
+          "title": "Compartmentalization of Host Multi-Omics Responses in Lower Respiratory Tract Infection: Discordance Between Airway-Local and Systemic Molecular Profiles-A Narrative Review.",
+          "doi": "10.3390/diagnostics16213489",
+          "pmid": "43028362",
+          "pmcid": "PMC13761603",
+          "pubYear": "2026",
+          "authorString": "Tang S, Hao A, Su B, Liu B."
+        },
+        {
+          "id": "42941180",
+          "source": "MED",
+          "title": "Metabolomics for Athlete Monitoring: An Evidence-Readiness Framework for Contextual Validation.",
+          "doi": "10.3390/metabo16100704",
+          "pmid": "42941180",
+          "pmcid": "PMC13706814",
+          "pubYear": "2026",
+          "authorString": "Lin D, Chen Y, Huang C, Zou Z."
+        },
+        {
+          "id": "PPR1347195",
+          "source": "PPR",
+          "title": "CPMsi: a data-driven Computational Pipeline for fast, large-scale Mass Spectrometry Imaging analysis",
+          "doi": "10.64898/2026.10.15.758756",
+          "pmid": null,
+          "pmcid": null,
+          "pubYear": "2026",
+          "authorString": "Tasca P, Sidorov I, Dalebout HJ, Ogrinc N, Heeren RMA, de Vries AP, de Vries AP, Kers J, Wuhrer M, Rabelink TJ, Giera M, Mohammed Y."
+        },
+        {
+          "id": "42791399",
+          "source": "MED",
+          "title": "Systematic mass-spectrometry-guided metabolic fingerprinting elucidates diversity of specialized metabolites across the Brassicaceae.",
+          "doi": "10.1007/s11306-026-02537-y",
+          "pmid": "42791399",
+          "pmcid": "PMC13615159",
+          "pubYear": "2026",
+          "authorString": "Wolters FC, Woldu T, Schranz ME, Medema MH, Bouwmeester K, van der Hooft JJJ."
+        },
+        {
+          "id": "PPR1250664",
+          "source": "PPR",
+          "title": "Dissecting the sources of variation in neuronally differentiated iPSC lines through multi-omics analysis",
+          "doi": "10.64898/2026.06.10.731279",
+          "pmid": null,
+          "pmcid": null,
+          "pubYear": "2026",
+          "authorString": "Visser Cd, Rahm L, Lewerissa E, Mijdam R, Doornbos C, Huang J, O\u2019Gorman L, Badmus F, van Karnebeek CD, Faber CG, Verhoeven J, van Bokhoven H, Kasri NN, Lefeber DJ, \u2019t Hoen PA, van Gool AJ, Kulkarni P."
+        },
+        {
+          "id": "43176931",
+          "source": "MED",
+          "title": "Effects of Sample Preparation Workflows on Proteomic and Metabolomic Coverage of B16 Melanoma Cells Assessed by LC-HRMS/MS.",
+          "doi": "10.3390/molecules31234500",
+          "pmid": "43176931",
+          "pmcid": "PMC13860982",
+          "pubYear": "2026",
+          "authorString": "Baranova SV, Alekseeva IV, Chernonosov AA."
+        },
+        {
+          "id": "43090417",
+          "source": "MED",
+          "title": "Metabolomics in Cancer Drug-Response Prediction and Target Discovery: From Experimental Models to Clinical Translation.",
+          "doi": "10.3390/metabo16110880",
+          "pmid": "43090417",
+          "pmcid": "PMC13805582",
+          "pubYear": "2026",
+          "authorString": "Liu Z, Chen Y, Wang L, Yang W, Liu Y, Wang Z, Wang C."
+        },
+        {
+          "id": "42767217",
+          "source": "MED",
+          "title": "Early diagnosis and molecular classification of gastric cancer peritoneal metastasis by deep learning-driven single-cell lipidomics.",
+          "doi": "10.1016/j.xcrm.2026.103055",
+          "pmid": "42767217",
+          "pmcid": "PMC13710696",
+          "pubYear": "2026",
+          "authorString": "Pan S, Chen X, Xu W, Chen J, Xu K, Gao P, Li Y, Zhao J, Yang J, Du M, Cheng R, Cao J, Li J, Zhao X, Qiao T, Chen T, Li X, Lu C, Xiong S, Yao H, Huang X, Zhang S, Zhang X, Wang Z."
+        },
+        {
+          "id": "42829397",
+          "source": "MED",
+          "title": "Metabolomic biomarkers and metabolic remodelling in genetically characterised hypertrophic cardiomyopathy: a systematic review.",
+          "doi": "10.1007/s11306-026-02526-1",
+          "pmid": "42829397",
+          "pmcid": "PMC13633945",
+          "pubYear": "2026",
+          "authorString": "Ahmad Razmy AH, Abd Latip N, Ab-Rahim S, Sheikh Abdul Kadir SH."
+        },
+        {
+          "id": "43168587",
+          "source": "MED",
+          "title": "Exercise training and the human lipidome in type 2 diabetes mellitus: a scoping review.",
+          "doi": "10.3389/fphys.2026.1944622",
+          "pmid": "43168587",
+          "pmcid": "PMC13851526",
+          "pubYear": "2026",
+          "authorString": "Cardenal JE, Aya Aldana V, Cala M, S\u00e1ez de Villarreal S\u00e1ez E."
+        },
+        {
+          "id": "42509817",
+          "source": "MED",
+          "title": "Effects of Red Onion Peel Extracts on Oxidative Stress in &lt;i&gt;Caenorhabditis elegans&lt;/i&gt;.",
+          "doi": "10.3390/biom16071024",
+          "pmid": "42509817",
+          "pmcid": "PMC13406387",
+          "pubYear": "2026",
+          "authorString": "Palacios H, Rodr\u00edguez M\u00c1, Abasolo N, Ceret\u00f3 A, de Cripan SM, Malterre C, Leonard K, Torrell H, Del Pino A, Canela N, Tchoumtchoua J, Riu M."
+        }
+      ]
+    }
+  }
+}

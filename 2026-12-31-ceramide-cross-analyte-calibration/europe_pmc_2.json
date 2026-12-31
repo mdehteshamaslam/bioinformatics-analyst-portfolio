@@ -1,0 +1,207 @@
+{
+  "query": "lipidomics AND (\"cross-analyte\" OR \"class-specific\" OR \"leave-one-out\") AND (calibration OR normalization)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=lipidomics+AND+%28%22cross-analyte%22+OR+%22class-specific%22+OR+%22leave-one-out%22%29+AND+%28calibration+OR+normalization%29&format=json&pageSize=25",
+  "hitCount": 764,
+  "results": [
+    {
+      "title": "Quantitative MSI Evaluation of Pathogen Inactivation Strategies for Spatial Lipidomics.",
+      "doi": "10.1021/jasms.6c00164",
+      "pmid": "43122854",
+      "pmcid": null,
+      "pubYear": "2026",
+      "authorString": "Bergamin de Castro T, Iba\u00f1ez A, Mahadevan A, Shakya M, Scott AJ."
+    },
+    {
+      "title": "Marine Functional Lipids: From Composition and Processing to Lipidomics-Enabled Quality Assessment.",
+      "doi": "10.3390/foods15234224",
+      "pmid": "43177508",
+      "pmcid": "PMC13857842",
+      "pubYear": "2026",
+      "authorString": "Ying J, Cao S, Huang Z, Yang H, Shen Q, Wang J, Qi X."
+    },
+    {
+      "title": "From ion images to concentration maps: quantitative DESI-MSI in spatial metabolomics.",
+      "doi": "10.1007/s11306-026-02572-9",
+      "pmid": "43222100",
+      "pmcid": "PMC13893783",
+      "pubYear": "2026",
+      "authorString": "de Melo Porcari A, Sanches PHG, Silva AAR."
+    },
+    {
+      "title": "Protocol for untargeted lipidomics of human serum using LC-TIMS-PASEF.",
+      "doi": "10.1016/j.xpro.2026.104607",
+      "pmid": "42224078",
+      "pmcid": "PMC13251676",
+      "pubYear": "2026",
+      "authorString": "Monteiro FS, Buzatto AZ."
+    },
+    {
+      "title": "Profiling Temperature-Dependent Lipid Remodeling in Yersinia pestis Using Ion Mobility-Mass Spectrometry and Ozonolysis.",
+      "doi": "10.1021/jasms.6c00337",
+      "pmid": "43122857",
+      "pmcid": "PMC13833216",
+      "pubYear": "2026",
+      "authorString": "Ross DH, Hansen JR, Burnet MC, Eder JG, Kaiser BLD, Zheng X."
+    },
+    {
+      "title": "Serum lipidomic alterations associated with post-stroke cognitive impairment: an exploratory prospective study.",
+      "doi": "10.3389/fneur.2026.1882198",
+      "pmid": "42591140",
+      "pmcid": "PMC13461449",
+      "pubYear": "2026",
+      "authorString": "Zhang X, Hao X, Chen J, Li Y, Feng B, Yasen A, Dan Z, Zheng X, Zhang A, Man Q."
+    },
+    {
+      "title": "Fast untargeted and targeted high-resolution mass spectrometry workflows for large-scale lipidomics.",
+      "doi": "10.1016/j.aca.2026.345759",
+      "pmid": "42508890",
+      "pmcid": "PMC13408214",
+      "pubYear": "2026",
+      "authorString": "Pang YY, Teo GS, Tham WK, Koh WP, Heng CK, Rupasinghe TWT, Baker PRS, Torta F, Choi H."
+    },
+    {
+      "title": "Volatile, Lipidomic and Transcriptomic Profiles of Longissimus Muscle from Yunong Black and Landrace Pigs: An Exploratory Comparison.",
+      "doi": "10.3390/foods15213973",
+      "pmid": "43027604",
+      "pmcid": "PMC13763303",
+      "pubYear": "2026",
+      "authorString": "Wang T, Wang X, Zhang K, Wang C, Yu T, Yang F, Li X, Nan J, Han X, Li X."
+    },
+    {
+      "title": "Mass Spectrometry-Based Omics: An Integrated Framework for Analytical Quality, Data Integrity, and Biological Interpretation.",
+      "doi": "10.3390/molecules31203604",
+      "pmid": "42943676",
+      "pmcid": "PMC13707520",
+      "pubYear": "2026",
+      "authorString": "Gawor A, Bulska E."
+    },
+    {
+      "title": "A targeted lipidomics workflow for high-throughput phenotyping and mechanism-based in vitro hepatotoxicity studies.",
+      "doi": "10.1016/j.tiv.2026.106290",
+      "pmid": "42542256",
+      "pmcid": "PMC13598559",
+      "pubYear": "2026",
+      "authorString": "Yen TH, Negi CK, Sakolish C, Baker ES, Rusyn I."
+    },
+    {
+      "title": "Lipid-driven flavor deterioration in Tibetan chicken breast meat during repeated freeze-thaw cycles: discriminative lipid and volatile markers for different numbers of freeze-thaw cycles.",
+      "doi": "10.1016/j.fochx.2026.104809",
+      "pmid": "43105387",
+      "pmcid": "PMC13813177",
+      "pubYear": "2026",
+      "authorString": "Xu Y, Dao B, Li J, Li R, Yang C, Li J."
+    },
+    {
+      "title": "Urinary multi-omics reveal non-invasive diagnostic biomarkers in clear cell renal cell carcinoma.",
+      "doi": "10.1038/s44321-026-00498-2",
+      "pmid": "42581140",
+      "pmcid": "PMC13562635",
+      "pubYear": "2026",
+      "authorString": "Jonsson G, Oliveira T, Hofmann M, Lemberger U, Stejskal K, Kr\u0161\u0161\u00e1kov\u00e1 G, Sakic I, Novatchkova M, Mereiter S, Grabmann G, K\u00f6cher T, Koglgruber R, Kikic Z, Camano P\u00e1ez S, Luna Sanchez B, D\u00edez Nicol\u00e1s V, Rechberger GN, Z\u00fcllig T, Hagelkruys A, Englinger B, Schmidinger M, Penninger JM."
+    },
+    {
+      "title": "Quantitative MALDI-MSI Workflow for Lipids with a LC-MS-Based Quality Control Pipeline.",
+      "doi": "10.1021/acsmeasuresciau.6c00083",
+      "pmid": "42631176",
+      "pmcid": "PMC13495717",
+      "pubYear": "2026",
+      "authorString": "Hormann FL, Heiles S."
+    },
+    {
+      "title": "Circulating Plasma Adiposomes as a Partial Lipidomic Readout of Matched Subcutaneous Adipose Tissue: Implications for Interorgan Communication.",
+      "doi": "10.1002/cph4.70296",
+      "pmid": "42974003",
+      "pmcid": "PMC13724754",
+      "pubYear": "2026",
+      "authorString": "Rakab MS, Mirza I, Metwally E, Morsy M, Martinez C, Masrur M, Hassan C, Bianco FM, Layden BT, Mahmoud AM."
+    },
+    {
+      "title": "MALDI Mass Spectrometry Imaging in Alzheimer's Disease Lipidomics: Matrix Selection, Spatial Lipid Pathology and Emerging Analytical Strategies.",
+      "doi": "10.3390/ijms27167074",
+      "pmid": "42653081",
+      "pmcid": "PMC13512854",
+      "pubYear": "2026",
+      "authorString": "Aebisher D, Krzysztofi\u0144ska A, Smolak B, Bernat P, Czajka W, Kowal M, Kraso\u0144 S, Dynarowicz K, Guz W, Bartusik-Aebisher D."
+    },
+    {
+      "title": "Integrated Volatilomics and Lipidomics Identify Lactones as Correlation Hubs Associated With Lipid Remodeling, Flavor, and Texture in Postharvest Nectarines.",
+      "doi": "10.1111/1750-3841.71185",
+      "pmid": "42366884",
+      "pmcid": null,
+      "pubYear": "2026",
+      "authorString": "Han R, Su M, Ye Z, Zhou H, Du J, Zhang M, Leng F, Liu H, Yang S, Li X, Zhang X."
+    },
+    {
+      "title": "A Structured Computational Roadmap for Lipidomics in R: Reproducible Workflows from Raw Data to Functional Insight.",
+      "doi": "10.3390/metabo16050288",
+      "pmid": "42187997",
+      "pmcid": "PMC13208769",
+      "pubYear": "2026",
+      "authorString": "Papatheodorou MP, Vlamos P, Krokidis MG."
+    },
+    {
+      "title": "Metabolite and lipid profiling of human vitreous reveals purine metabolic dysregulation and inflammatory lipid remodeling as the drivers of bacterial endophthalmitis.",
+      "doi": "10.1128/spectrum.00788-26",
+      "pmid": "42690069",
+      "pmcid": "PMC13689336",
+      "pubYear": "2026",
+      "authorString": "Rudraprasad D, Khapuinamai A, Maiti S, Gagan S, Joseph J."
+    },
+    {
+      "title": "Post-Exposure JNJ-26366821 Treatment Attenuates Systemic Inflammation and Limits Cardiotoxic Risk.",
+      "doi": "10.3390/biom16091271",
+      "pmid": "42793102",
+      "pmcid": "PMC13604254",
+      "pubYear": "2026",
+      "authorString": "Chakraborty N, Holmes-Hampton GP, Neff LS, Kumar VP, Kannan S, Cheema AK, Guha C, Ghosh SP, Hammamieh R."
+    },
+    {
+      "title": "LipidAnalyst: A Comprehensive Tool for Lipidomic Data Visualization and Analysis.",
+      "doi": "10.3390/metabo16080526",
+      "pmid": "42646262",
+      "pmcid": "PMC13515139",
+      "pubYear": "2026",
+      "authorString": "Liu X, Karnovsky A, Pennathur S, Afshinnia F."
+    },
+    {
+      "title": "Candidate Obesity Biomarkers Identified Through Multi-Omics Analysis, Mendelian Randomization, and Mediation Analysis.",
+      "doi": "10.1002/fsn3.71803",
+      "pmid": "42023302",
+      "pmcid": "PMC13096563",
+      "pubYear": "2026",
+      "authorString": "Si M, Zhao Y, Wu Y, Zhao W, Liu X, Jiang M."
+    },
+    {
+      "title": "Untargeted UPLC-MS/MS Lipidomics of &lt;i&gt;Calocybe indica&lt;/i&gt; and &lt;i&gt;Ganoderma lucidum&lt;/i&gt;.",
+      "doi": "10.3390/jof12120894",
+      "pmid": "43238465",
+      "pmcid": "PMC13907082",
+      "pubYear": "2026",
+      "authorString": "Hosseinzadeh H, Meade R, Nix B, Balan V."
+    },
+    {
+      "title": "Sex-Dependent Lipidomic Remodeling in Plasma and Feces Following High-Fat Diet Intake in Adult Rats.",
+      "doi": "10.3390/nu18183014",
+      "pmid": "42796997",
+      "pmcid": "PMC13610511",
+      "pubYear": "2026",
+      "authorString": "Gonz\u00e1lez-Las Heras S, Forsten R, Rio-Aige K, Castell M, Costabile A, Melgar S, P\u00e9rez-Cano FJ, Massot-Cladera M, Rodr\u00edguez-Lagunas MJ."
+    },
+    {
+      "title": "Identifying Platelet Lipidomic Networks and Evaluating Machine-Learning Models to Identify Distinctive Features Between Chronic and Acute Coronary Syndrome.",
+      "doi": "10.3390/cells15131190",
+      "pmid": "42439667",
+      "pmcid": "PMC13359697",
+      "pubYear": "2026",
+      "authorString": "Kanpa VN, Whoriskey S, Le Chevillier A, de Villiers J, Brun A, Harm T, Sigle M, Dittrich K, Goldschmied A, Rath D, L\u00e4mmerhofer M, Maguire PB, Gawaz MP, Weiss L."
+    },
+    {
+      "title": "Sphingolipid Remodeling in Colorectal Cancer Reveals a Continuum-like Metabolic Organization.",
+      "doi": "10.3390/antiox15091136",
+      "pmid": "42792175",
+      "pmcid": "PMC13603189",
+      "pubYear": "2026",
+      "authorString": "Markowski AR, St\u0119pniak K, Zabielski P, Hady HR, \u0141ukaszewicz A, G\u0142uszy\u0144ska P, Sadowska P, Chlabicz U, B\u0142achnio-Zabielska A."
+    }
+  ]
+}

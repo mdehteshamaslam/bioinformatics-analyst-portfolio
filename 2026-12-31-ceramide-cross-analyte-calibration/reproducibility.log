@@ -1,0 +1,25 @@
+Pre-data hashes:
+PROTOCOL.md: OK
+NOVELTY.md: OK
+Unit tests:
+test_heldout_matrix_cannot_change_factor (test_analysis.TestTransfer.test_heldout_matrix_cannot_change_factor) ... ok
+test_peer_median_excludes_focal_lab (test_analysis.TestTransfer.test_peer_median_excludes_focal_lab) ... ok
+test_reject_invalid_panel (test_analysis.TestTransfer.test_reject_invalid_panel) ... ok
+test_shared_multiplicative_error (test_analysis.TestTransfer.test_shared_multiplicative_error) ... ok
+test_target_reference_withheld (test_analysis.TestTransfer.test_target_reference_withheld) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK
+Deterministic outputs (two consecutive executions):
+primary.png: OK
+matrix_target.png: OK
+qc.csv: OK
+eda.csv: OK
+sensitivity.csv: OK
+summary.json: OK
+matrix_summary.csv: OK
+matrix_target.csv: OK
+refit_sensitivity.csv: OK
+OK: 49 relative Markdown file links resolve.

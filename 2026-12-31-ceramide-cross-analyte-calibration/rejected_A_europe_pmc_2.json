@@ -1,0 +1,311 @@
+{
+  "query": "metabolomics AND (\"spectral library\" OR \"library matching\") AND (benchmark OR reproducibility) AND (algorithm OR consensus)",
+  "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=metabolomics+AND+%28%22spectral+library%22+OR+%22library+matching%22%29+AND+%28benchmark+OR+reproducibility%29+AND+%28algorithm+OR+consensus%29&format=json&pageSize=30&resultType=core",
+  "result": {
+    "hitCount": 899,
+    "resultList": {
+      "result": [
+        {
+          "id": "42646321",
+          "source": "MED",
+          "title": "PyCompound: An Open-Source Python Package for Spectral-Library Matching in Mass Spectrometry-Based Metabolomics.",
+          "doi": "10.3390/metabo16080585",
+          "pmid": "42646321",
+          "pmcid": "PMC13515664",
+          "pubYear": "2026",
+          "authorString": "Dlugas H, Zhang X, Bao X, Li J, Kato I, Kim S."
+        },
+        {
+          "id": "PPR1288699",
+          "source": "PPR",
+          "title": "Quantifying per-match Reliability in Library Matching for Untargeted Metabolomics Workflows",
+          "doi": "10.64898/2026.07.30.741704",
+          "pmid": null,
+          "pmcid": null,
+          "pubYear": "2026",
+          "authorString": "Charria-Gir\u00f3n E, van IJcken J, Della Vedova L, Torres-Ortega LR, van der Hooft JJ."
+        },
+        {
+          "id": "PPR1362951",
+          "source": "PPR",
+          "title": "Annotate this: A comparative benchmark of MS/MS annotation algorithms across reference compounds and complex samples",
+          "doi": "10.21203/rs.3.rs-11509200/v1",
+          "pmid": null,
+          "pmcid": null,
+          "pubYear": "2026",
+          "authorString": "Costa M, Cuadros-Inostroza \u00c1, Kierszniowska S."
+        },
+        {
+          "id": "42813088",
+          "source": "MED",
+          "title": "X-Align: annotation-independent cross-platform alignment of untargeted metabolomics features.",
+          "doi": "10.1039/d6sc04644d",
+          "pmid": "42813088",
+          "pmcid": "PMC13621952",
+          "pubYear": "2026",
+          "authorString": "Bao H, Yan Z, Wang B, Wang X, Zhao X, Zhao C, Qin W, Wang W, Liu C, Lu X, Xu G."
+        },
+        {
+          "id": "42708764",
+          "source": "MED",
+          "title": "MetaboAnnotate: An AI-powered Multiagent Framework for Integrating Annotation Tools for Untargeted Metabolomics.",
+          "doi": "10.1021/acs.analchem.6c01717",
+          "pmid": "42708764",
+          "pmcid": "PMC13576386",
+          "pubYear": "2026",
+          "authorString": "Zhou Chen Y, Mukadziwashe B, Zhang F, Hassoun S."
+        },
+        {
+          "id": "42832747",
+          "source": "MED",
+          "title": "From Single Injection to Dual Insights: Integrating EAD and CID Acquisition for Spectral Library Generation and EAD-CID Spectral Matching.",
+          "doi": "10.1021/acs.analchem.6c01204",
+          "pmid": "42832747",
+          "pmcid": "PMC13689410",
+          "pubYear": "2026",
+          "authorString": "Panzenboeck L, Brenner C, Fitz V, Wang M, Mueller P, Rampler E, El Abiead Y, Koellensperger G."
+        },
+        {
+          "id": "42218686",
+          "source": "MED",
+          "title": "Trends in Computational Metabolomics: A Perspective on Five Years of Software Development, Challenges, and Opportunities (2021-2025).",
+          "doi": "10.1021/acs.analchem.6c00361",
+          "pmid": "42218686",
+          "pmcid": "PMC13373924",
+          "pubYear": "2026",
+          "authorString": "Domingo-Fern\u00e1ndez D, Healey D, Kind T, Allen A, Colluru V, Misra BB."
+        },
+        {
+          "id": "42707398",
+          "source": "MED",
+          "title": "The data substrate of exposome intelligence: an interoperability profile for untargeted metabolomics.",
+          "doi": "10.3389/frai.2026.1901969",
+          "pmid": "42707398",
+          "pmcid": "PMC13547244",
+          "pubYear": "2026",
+          "authorString": "Hartung T."
+        },
+        {
+          "id": "43026432",
+          "source": "MED",
+          "title": "Development and systematic evaluation of an untargeted HILIC\u2011HRMS metabolomics workflow for multi-matrix human samples analyses.",
+          "doi": "10.1007/s11306-026-02549-8",
+          "pmid": "43026432",
+          "pmcid": "PMC13768364",
+          "pubYear": "2026",
+          "authorString": "Morano C, Centofanti L, Penati S, Vanerio S, Montavoci L, Casati S, Paroni R, Dei Cas M."
+        },
+        {
+          "id": "42645717",
+          "source": "MED",
+          "title": "ExpoLib: a framework for an MS/MS exposome library of anthropogenic and natural toxicants and their biotransformation products.",
+          "doi": "10.1007/s11306-026-02481-x",
+          "pmid": "42645717",
+          "pmcid": "PMC13518374",
+          "pubYear": "2026",
+          "authorString": "Hernandes VV, Ramos MAA, Breinbauer R, Fruhmann P, Mikula H, Ehling-Schulz M, Zechner EL, Balskus EP, Warth B."
+        },
+        {
+          "id": "42857156",
+          "source": "MED",
+          "title": "Non-volatile metabolomic differentiation of geographical origin and quality grade in pre-Qingming Xihu Longjing green tea using in-source fragment ion-assisted annotation.",
+          "doi": "10.1016/j.fochx.2026.104494",
+          "pmid": "42857156",
+          "pmcid": "PMC13651642",
+          "pubYear": "2026",
+          "authorString": "Wang XC, Yang C, Wu HX, Lv H, Zhai M, Ma H, Fan Y, Yu YJ, Fu HY, She Y."
+        },
+        {
+          "id": "41593726",
+          "source": "MED",
+          "title": "STRIKER: a spectral metadata repairing tool for expanding the comprehensiveness of spectral libraries.",
+          "doi": "10.1186/s13321-026-01150-4",
+          "pmid": "41593726",
+          "pmcid": "PMC12918191",
+          "pubYear": "2026",
+          "authorString": "Karam A, Ramzy A, Abdelmoneim TK, Mokhtar M, Youssef NA, Osama A, Sabar N, Magdeldin S."
+        },
+        {
+          "id": "43176931",
+          "source": "MED",
+          "title": "Effects of Sample Preparation Workflows on Proteomic and Metabolomic Coverage of B16 Melanoma Cells Assessed by LC-HRMS/MS.",
+          "doi": "10.3390/molecules31234500",
+          "pmid": "43176931",
+          "pmcid": "PMC13860982",
+          "pubYear": "2026",
+          "authorString": "Baranova SV, Alekseeva IV, Chernonosov AA."
+        },
+        {
+          "id": "42192700",
+          "source": "MED",
+          "title": "Combating Antibacterial Resistance: The Integrative Role of Artificial Intelligence in Bio-Based Product Development.",
+          "doi": "10.3390/antibiotics15050478",
+          "pmid": "42192700",
+          "pmcid": "PMC13203182",
+          "pubYear": "2026",
+          "authorString": "Gudepu R, Sirikonda S, Banoth R, Annagowni PK, Dahariya S, Velidandi A."
+        },
+        {
+          "id": "41919739",
+          "source": "MED",
+          "title": "Implementing Annotation Confidence Scoring in Untargeted Mass Spectrometry Workflows for Small Molecule Analysis.",
+          "doi": "10.1021/acs.analchem.5c03229",
+          "pmid": "41919739",
+          "pmcid": "PMC13084622",
+          "pubYear": "2026",
+          "authorString": "Krakko D, Tautenhahn R, Stutts WL."
+        },
+        {
+          "id": "42646266",
+          "source": "MED",
+          "title": "Exercise and Sports Metabolomics: Analytical Platforms, Metabolite Annotation, Pathway-Level Interpretation, and Biomarker-Panel Readiness.",
+          "doi": "10.3390/metabo16080530",
+          "pmid": "42646266",
+          "pmcid": "PMC13515584",
+          "pubYear": "2026",
+          "authorString": "Lin D, Chen Y, Huang C."
+        },
+        {
+          "id": "PPR1347195",
+          "source": "PPR",
+          "title": "CPMsi: a data-driven Computational Pipeline for fast, large-scale Mass Spectrometry Imaging analysis",
+          "doi": "10.64898/2026.10.15.758756",
+          "pmid": null,
+          "pmcid": null,
+          "pubYear": "2026",
+          "authorString": "Tasca P, Sidorov I, Dalebout HJ, Ogrinc N, Heeren RMA, de Vries AP, de Vries AP, Kers J, Wuhrer M, Rabelink TJ, Giera M, Mohammed Y."
+        },
+        {
+          "id": "43028255",
+          "source": "MED",
+          "title": "AI-Assisted Molecular Structure Prediction from Tandem Mass Spectra: Reliability and Validation.",
+          "doi": "10.3390/ijms272110012",
+          "pmid": "43028255",
+          "pmcid": "PMC13763900",
+          "pubYear": "2026",
+          "authorString": "Yu JS, Jeong SH, Kim Y, Lee DK, Yoo HH."
+        },
+        {
+          "id": "42943676",
+          "source": "MED",
+          "title": "Mass Spectrometry-Based Omics: An Integrated Framework for Analytical Quality, Data Integrity, and Biological Interpretation.",
+          "doi": "10.3390/molecules31203604",
+          "pmid": "42943676",
+          "pmcid": "PMC13707520",
+          "pubYear": "2026",
+          "authorString": "Gawor A, Bulska E."
+        },
+        {
+          "id": "42775861",
+          "source": "MED",
+          "title": "Genome mining and metabolomics reveal context-dependent biosynthetic potential in a core poplar dark septate endophyte.",
+          "doi": "10.1128/msystems.00838-26",
+          "pmid": "42775861",
+          "pmcid": "PMC13712853",
+          "pubYear": "2026",
+          "authorString": "Cosner JB, Mudbhari S, Orebaugh JA, Hettich RL, Abraham PE, Rush TA."
+        },
+        {
+          "id": "42409848",
+          "source": "MED",
+          "title": "Large-scale discovery and annotation of substructure patterns in mass spectrometry profiles.",
+          "doi": "10.1038/s41467-026-75038-0",
+          "pmid": "42409848",
+          "pmcid": "PMC13473578",
+          "pubYear": "2026",
+          "authorString": "Torres Ortega LR, Dietrich J, Wandy J, Mol H, van der Hooft JJJ."
+        },
+        {
+          "id": "43127291",
+          "source": "MED",
+          "title": "Metabolomic differences in irritable bowel syndrome with and without anxiety: a cross-sectional study with exploratory machine learning analysis.",
+          "doi": "10.1186/s12876-026-05303-5",
+          "pmid": "43127291",
+          "pmcid": "PMC13831993",
+          "pubYear": "2026",
+          "authorString": "Yang Y, Liu H, Tao Y, Tang L."
+        },
+        {
+          "id": "42940328",
+          "source": "MED",
+          "title": "Effects of Brewing Temperature and Time on the Quality Attributes and Chemical Profiles of &lt;i&gt;Cyclocarya paliurus&lt;/i&gt; Tea Infusions.",
+          "doi": "10.3390/foods15203691",
+          "pmid": "42940328",
+          "pmcid": "PMC13703686",
+          "pubYear": "2026",
+          "authorString": "Fu Y, Zhao J, Zhou W, Ye J, Long B, Huang N, Wang W, Tian X."
+        },
+        {
+          "id": "42271568",
+          "source": "MED",
+          "title": "MultiMS2: A curated multi-modal, multi-energy spectral library for metabolomics.",
+          "doi": "10.1093/gigascience/giag069",
+          "pmid": "42271568",
+          "pmcid": "PMC13312951",
+          "pubYear": "2026",
+          "authorString": "Rutz A, Correia MSP, Zamboni N."
+        },
+        {
+          "id": "43124065",
+          "source": "MED",
+          "title": "Chemically Engineered Carbon Nanotubes Map Class-Selective Metabolite Enrichment from Human Plasma.",
+          "doi": "10.1021/jacs.6c15416",
+          "pmid": "43124065",
+          "pmcid": "PMC13830933",
+          "pubYear": "2026",
+          "authorString": "Hwang IJ, Gray JS, Kim M."
+        },
+        {
+          "id": "42685267",
+          "source": "MED",
+          "title": "Evaluation of peak alignment performance of commercial and open-source tools for GC\u00d7GC-MS based non-targeted screening.",
+          "doi": "10.1093/bib/bbag458",
+          "pmid": "42685267",
+          "pmcid": "PMC13537445",
+          "pubYear": "2026",
+          "authorString": "Rebryk A, van Herwerden D, Samanipour S, Haglund P."
+        },
+        {
+          "id": "42213254",
+          "source": "MED",
+          "title": "Automated, targeted, NMR spectral profiling of human breast milk.",
+          "doi": "10.1007/s11306-026-02472-y",
+          "pmid": "42213254",
+          "pmcid": "PMC13221347",
+          "pubYear": "2026",
+          "authorString": "Lee BL, Nunes AT, Kovur P, Gholami M, Firouzi A, Mandal R, Wishart DS."
+        },
+        {
+          "id": "42865745",
+          "source": "MED",
+          "title": "Integrated counter current separation and omics approaches for discovery of bioactive compounds from medicinal plants.",
+          "doi": "10.3389/fphar.2026.1901153",
+          "pmid": "42865745",
+          "pmcid": "PMC13655692",
+          "pubYear": "2026",
+          "authorString": "Chettupalli AK, Pathak P, Sharma P, Jadi RK, Thota SK."
+        },
+        {
+          "id": "43032063",
+          "source": "MED",
+          "title": "Phytochemical-rich fraction from raw and cooked kodo millet (&lt;i&gt;Paspalum scrobiculatum&lt;/i&gt; L.) reduced the viability of colorectal- and breast cancer cells &lt;i&gt;in vitro&lt;/i&gt; by inducing apoptosis.",
+          "doi": "10.1039/d6ra05280k",
+          "pmid": "43032063",
+          "pmcid": "PMC13760499",
+          "pubYear": "2026",
+          "authorString": "PhanindraSharma B, Sahana S, Kuruburu MG, Anantharaju PG, Anoop K, Javarappa KK, Dugganaboyana GK, Kuppusamy G, Madhunapantula SV."
+        },
+        {
+          "id": "42631186",
+          "source": "MED",
+          "title": "FERMO: A Dashboard for Biochemometric Prioritization of Molecular Features from Mass Spectral Data.",
+          "doi": "10.1021/acsmeasuresciau.6c00022",
+          "pmid": "42631186",
+          "pmcid": "PMC13495721",
+          "pubYear": "2026",
+          "authorString": "Zdouc MM, Augustijn HE, Machushynets NV, Bayona LM, Soldatou S, de Jonge NF, Casu S, Jaspars M, van Wezel GP, Medema MH, van der Hooft JJJ."
+        }
+      ]
+    }
+  }
+}

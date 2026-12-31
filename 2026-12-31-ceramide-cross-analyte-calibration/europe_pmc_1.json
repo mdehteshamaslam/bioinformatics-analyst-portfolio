@@ -1,0 +1,207 @@
+{
+  "query": "lipidomics AND (\"reference material\" OR \"reference materials\") AND (normalization OR harmonization OR recalibration) AND (surrogate OR calibration OR interlaboratory)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=lipidomics+AND+%28%22reference+material%22+OR+%22reference+materials%22%29+AND+%28normalization+OR+harmonization+OR+recalibration%29+AND+%28surrogate+OR+calibration+OR+interlaboratory%29&format=json&pageSize=25",
+  "hitCount": 239,
+  "results": [
+    {
+      "title": "From ion images to concentration maps: quantitative DESI-MSI in spatial metabolomics.",
+      "doi": "10.1007/s11306-026-02572-9",
+      "pmid": "43222100",
+      "pmcid": "PMC13893783",
+      "pubYear": "2026",
+      "authorString": "de Melo Porcari A, Sanches PHG, Silva AAR."
+    },
+    {
+      "title": "Multi-omics in coronary atherosclerosis: mechanistic insights and advances in precision diagnosis and treatment.",
+      "doi": "10.3389/fendo.2026.1974206",
+      "pmid": "42979256",
+      "pmcid": "PMC13728927",
+      "pubYear": "2026",
+      "authorString": "Chen J, Duan F, Zhu G, Liu H, Wang X, Cui Y, Luo Y, Zhang H."
+    },
+    {
+      "title": "Extracellular Vesicle Bioinformatics in Heart Failure Pharmacology and Translational Biomarker Development.",
+      "doi": "10.1021/acsptsci.6c00471",
+      "pmid": "43195641",
+      "pmcid": "PMC13871385",
+      "pubYear": "2026",
+      "authorString": "Ferreira R, Mesquita-Bastos J, Vitorino R."
+    },
+    {
+      "title": "Artificial intelligence in biomarker discovery for diseases: diagnostic and therapeutic prospects.",
+      "doi": "10.1038/s41392-026-02946-4",
+      "pmid": "42786165",
+      "pmcid": "PMC13612816",
+      "pubYear": "2026",
+      "authorString": "Dinc R, Ardic N."
+    },
+    {
+      "title": "MALDI Mass Spectrometry Imaging in Alzheimer's Disease Lipidomics: Matrix Selection, Spatial Lipid Pathology and Emerging Analytical Strategies.",
+      "doi": "10.3390/ijms27167074",
+      "pmid": "42653081",
+      "pmcid": "PMC13512854",
+      "pubYear": "2026",
+      "authorString": "Aebisher D, Krzysztofi\u0144ska A, Smolak B, Bernat P, Czajka W, Kowal M, Kraso\u0144 S, Dynarowicz K, Guz W, Bartusik-Aebisher D."
+    },
+    {
+      "title": "A fast method to quantify free and esterified cholesterol in human plasma and disease models.",
+      "doi": "10.1016/j.jlr.2026.101138",
+      "pmid": "42722202",
+      "pmcid": "PMC13658872",
+      "pubYear": "2026",
+      "authorString": "Chocholou\u0161kov\u00e1 M, Tham WK, He M, Koh WP, Heng CK, Silver DL, Torta F."
+    },
+    {
+      "title": "Perioperative endocrine-metabolic biomarkers for treatment stratification in glioblastoma: linking systemic dynamics to myeloid immune states.",
+      "doi": "10.3389/fendo.2026.2022519",
+      "pmid": "43115599",
+      "pmcid": "PMC13817386",
+      "pubYear": "2026",
+      "authorString": "Zhan W, Dai L, Zhou P."
+    },
+    {
+      "title": "Spatial Multi-Omics Integration with Mass Spectrometry Imaging: Decoding Metabolic Landscapes and Disease Mechanisms.",
+      "doi": "10.34133/csbj.0257",
+      "pmid": "43022607",
+      "pmcid": "PMC13756773",
+      "pubYear": "2026",
+      "authorString": "Bu X, Wang L."
+    },
+    {
+      "title": "Marine Functional Lipids: From Composition and Processing to Lipidomics-Enabled Quality Assessment.",
+      "doi": "10.3390/foods15234224",
+      "pmid": "43177508",
+      "pmcid": "PMC13857842",
+      "pubYear": "2026",
+      "authorString": "Ying J, Cao S, Huang Z, Yang H, Shen Q, Wang J, Qi X."
+    },
+    {
+      "title": "The data substrate of exposome intelligence: an interoperability profile for untargeted metabolomics.",
+      "doi": "10.3389/frai.2026.1901969",
+      "pmid": "42707398",
+      "pmcid": "PMC13547244",
+      "pubYear": "2026",
+      "authorString": "Hartung T."
+    },
+    {
+      "title": "The SIMPLIFY Protocol: A Monophasic Extraction System Suitable for Exposomics, Metabolomics, Lipidomics, and Proteomics Research.",
+      "doi": "10.1021/acs.analchem.5c05322",
+      "pmid": "41258906",
+      "pmcid": "PMC12676512",
+      "pubYear": "2025",
+      "authorString": "Nguyen AH, Castro-Alves V, Holmstr\u00f6m Flores E, Barbosa JMG, Kr\u00e5kstr\u00f6m M, Reinivuori P, Kauko O, Dickens A, Ore\u0161i\u010d M, Hy\u00f6tyl\u00e4inen T."
+    },
+    {
+      "title": "Concordant inter-laboratory derived concentrations of ceramides in human plasma reference materials via authentic standards.",
+      "doi": "10.1038/s41467-024-52087-x",
+      "pmid": "39362843",
+      "pmcid": "PMC11449902",
+      "pubYear": "2024",
+      "authorString": "Torta F, Hoffmann N, Burla B, Alecu I, Arita M, Bamba T, Bennett SAL, Bertrand-Michel J, Br\u00fcgger B, Cala MP, Camacho-Mu\u00f1oz D, Checa A, Chen M, Chocholou\u0161kov\u00e1 M, Cinel M, Chu-Van E, Colsch B, Coman C, Connell L, Sousa BC, Dickens AM, Fedorova M, Eir\u00edksson FF, Gallart-Ayala H, Ghorasaini M, Giera M, Guan XL, Haid M, Hankemeier T, Harms A, H\u00f6ring M, Hol\u010dapek M, Hornemann T, Hu C, H\u00fclsmeier AJ, Huynh K, Jones CM, Ivanisevic J, Izumi Y, K\u00f6feler HC, Lam SM, Lange M, Lee JC, Liebisch G, Lippa K, Lopez-Clavijo AF, Manzi M, Martinefski MR, Math RGH, Mayor S, Meikle PJ, Monge ME, Moon MH, Muralidharan S, Nicolaou A, Nguyen-Tran T, O'Donnell VB, Ore\u0161i\u010d M, Ramanathan A, Riols F, Saigusa D, Schock TB, Schwartz-Zimmermann H, Shui G, Singh M, Takahashi M, Thorsteinsd\u00f3ttir M, Tomiyasu N, Tournadre A, Tsugawa H, Tyrrell VJ, van der Gugten G, Wakelam MO, Wheelock CE, Wolrab D, Xu G, Xu T, Bowden JA, Ekroos K, Ahrends R, Wenk MR."
+    },
+    {
+      "title": "Precision hyperbaric oxygen therapy: a biomarker-driven framework.",
+      "doi": "10.1186/s12967-026-08722-w",
+      "pmid": "42947214",
+      "pmcid": "PMC13711866",
+      "pubYear": "2026",
+      "authorString": "Simayijiang H, Lin Y, Zhong T, Li Z, Zhang K, Long Y."
+    },
+    {
+      "title": "Aletheia: an open-source pipeline for QC dilution-based feature filtering in untargeted LC-MS metabolomics and lipidomics.",
+      "doi": "10.1007/s11306-026-02560-z",
+      "pmid": "43062608",
+      "pmcid": "PMC13788101",
+      "pubYear": "2026",
+      "authorString": "Peralbo-Molina \u00c1, L\u00f3pez CM, Salinas-Gavil\u00e1n A, Chicano-G\u00e1lvez E."
+    },
+    {
+      "title": "Multiplatform metabolomic interlaboratory study of a whole human stool candidate reference material from omnivore and vegan donors.",
+      "doi": "10.1007/s11306-024-02185-0",
+      "pmid": "39495321",
+      "pmcid": "PMC11904883",
+      "pubYear": "2024",
+      "authorString": "Cruz AK, Alves MA, Andresson T, Bayless AL, Bloodsworth KJ, Bowden JA, Bullock K, Burnet MC, Neto FC, Choy A, Clish CB, Couvillion SP, Cumeras R, Dailey L, Dallmann G, Davis WC, Deik AA, Dickens AM, Djukovic D, Dorrestein PC, Eder JG, Fiehn O, Flores R, Gika H, Hagiwara KA, Pham TH, Harynuk JJ, Aristizabal-Henao JJ, Hoyt DW, Jean-Fran\u00e7ois F, Kr\u00e5kstr\u00f6m M, Kumar A, Kyle JE, Lamichhane S, Li Y, Nam SL, Mandal R, de la Mata AP, Meehan MJ, Meikopoulos T, Metz TO, Mouskeftara T, Munoz N, Gowda GAN, Ore\u0161ic M, Panitchpakdi M, Pierre-Hugues S, Raftery D, Rushing B, Schock T, Seifried H, Servetas S, Shen T, Sumner S, Carrillo KST, Thibaut D, Trejo JB, Van Meulebroek L, Vanhaecke L, Virgiliou C, Weldon KC, Wishart DS, Zhang L, Zheng J, Da Silva S."
+    },
+    {
+      "title": "Analytical practices, use and needs of standard and reference materials in the German-speaking metabolomics community: results of an online survey.",
+      "doi": "10.1007/s11306-025-02360-x",
+      "pmid": "41241667",
+      "pmcid": "PMC12619739",
+      "pubYear": "2025",
+      "authorString": "Jaeger C, Lintelmann J, Franke R, Artati A, Cecil A, Broda F, Klawonn F, Erban A, Kopka J, Fuchs B, Sommer U, Neumann-Schaal M, O'Connor G, Standards and Reference Materials Working Group of the Deutsche Gesellschaft f\u00fcr Metabolomforschung (DGMet)."
+    },
+    {
+      "title": "Recent Advances in Omics Technology in Food Flavor.",
+      "doi": "10.3390/foods15152637",
+      "pmid": "42587896",
+      "pmcid": "PMC13465112",
+      "pubYear": "2026",
+      "authorString": "Xiao Y, Wang X, Zhang J, Hu X, Wang W, Ji L, Bai T, Zhang J."
+    },
+    {
+      "title": "Metabolomics in Cancer Drug-Response Prediction and Target Discovery: From Experimental Models to Clinical Translation.",
+      "doi": "10.3390/metabo16110880",
+      "pmid": "43090417",
+      "pmcid": "PMC13805582",
+      "pubYear": "2026",
+      "authorString": "Liu Z, Chen Y, Wang L, Yang W, Liu Y, Wang Z, Wang C."
+    },
+    {
+      "title": "Plasma Lipid Remodeling in Fabry Disease Links Phosphatidylethanolamines With Renal Dysfunction: A Nationwide Cross-Sectional Study.",
+      "doi": "10.1002/jimd.70285",
+      "pmid": "43144943",
+      "pmcid": "PMC13841563",
+      "pubYear": "2027",
+      "authorString": "Chantzichristos D, Oscarson M, Kindmark A, Levin M, Bergh PO, Henricsson M, Boren J, Bj\u00f6rnson E, Blomqvist M."
+    },
+    {
+      "title": "Toward Machine Learning Electrospray Ionization Sensitivity Prediction for Semiquantitative Lipidomics in Stem Cells.",
+      "doi": "10.1021/acs.jcim.4c02040",
+      "pmid": "39907635",
+      "pmcid": "PMC11863365",
+      "pubYear": "2025",
+      "authorString": "Grouw AV, Rainey MA, Reid OK, Ogle MM, Moore SG, Temenoff JS, Fern\u00e1ndez FM."
+    },
+    {
+      "title": "Integrated serum metabolomics and MRI biomarkers for MASLD: a practical framework for noninvasive staging and monitoring.",
+      "doi": "10.1007/s00261-026-05573-3",
+      "pmid": "42189212",
+      "pmcid": "PMC13768241",
+      "pubYear": "2026",
+      "authorString": "Alghzawi HM, Sahu S, Rana A, Mwita R, Gundapaneni S, Dahiya D."
+    },
+    {
+      "title": "Advancements in Mass Spectrometry-Based Targeted Metabolomics and Lipidomics: Implications for Clinical Research.",
+      "doi": "10.3390/molecules29245934",
+      "pmid": "39770023",
+      "pmcid": "PMC11677340",
+      "pubYear": "2024",
+      "authorString": "Anh NK, Thu NQ, Tien NTN, Long NP, Nguyen HT."
+    },
+    {
+      "title": "A lipidomics roadmap: from basic research to societal challenges.",
+      "doi": "10.1038/s41467-026-73797-4",
+      "pmid": "42209482",
+      "pmcid": "PMC13219694",
+      "pubYear": "2026",
+      "authorString": "Fedorova M, Bendt AK, Bertrand-Michel J, Fiehn O, Godzien J, Goracci L, Gruber F, Guan XL, Han X, Hol\u010dapek M, Kuligowski J, Meikle PJ, Nepachalovich P, O'Donnell VB, Ore\u0161i\u010d M, Penkov S, Petrovi\u0107 S, Potapov A, Prabutzki P, Righetti L, Ruskovska T, Shevchenko A, Simons K, Spickett CM, Vvedenskaya O, Watts J, Wenk MR, Witting M, Xia Y, Yang B, Domingues MR."
+    },
+    {
+      "title": "Trends in Computational Metabolomics: A Perspective on Five Years of Software Development, Challenges, and Opportunities (2021-2025).",
+      "doi": "10.1021/acs.analchem.6c00361",
+      "pmid": "42218686",
+      "pmcid": "PMC13373924",
+      "pubYear": "2026",
+      "authorString": "Domingo-Fern\u00e1ndez D, Healey D, Kind T, Allen A, Colluru V, Misra BB."
+    },
+    {
+      "title": "Clinical lipidomics reveals high individuality and sex specificity of circulatory lipid signatures: a prospective healthy population study.",
+      "doi": "10.1016/j.jlr.2025.100780",
+      "pmid": "40112951",
+      "pmcid": "PMC12022646",
+      "pubYear": "2025",
+      "authorString": "Medina J, Goss N, Correia GDS, Borreggine R, Teav T, Kutalik Z, Vidal PM, Gallart-Ayala H, Ivanisevic J."
+    }
+  ]
+}

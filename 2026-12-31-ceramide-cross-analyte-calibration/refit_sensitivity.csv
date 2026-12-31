@@ -1,0 +1,2 @@
+scenario,runs,min_improvement,max_improvement,median_improvement
+Exploratory: omit each lab and refit other-lab medians,33,0.05654452924763135,0.11294819737045293,0.10621364846991244

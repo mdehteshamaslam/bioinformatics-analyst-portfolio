@@ -1,0 +1,11 @@
+# Source, provenance and use
+
+Torta F, Hoffmann N, Burla B, et al. Concordant inter-laboratory derived concentrations of ceramides in human plasma reference materials via authentic standards. Nature Communications 15, 8562 (2024). https://doi.org/10.1038/s41467-024-52087-x (PMID 39362843; PMCID PMC11449902).
+
+- [Full text and supplemental materials](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449902/).
+- [Publisher article and Supplementary Dataset 1](https://www.nature.com/articles/s41467-024-52087-x).
+- [Original evaluation repository](https://github.com/lifs-tools/ils-ceramide-ring-trial), archived at [DOI 10.5281/zenodo.10081970](https://doi.org/10.5281/zenodo.10081970).
+- [Cardiff institutional copy and license notice](https://orca.cardiff.ac.uk/id/eprint/172937/): CC BY-NC-ND 4.0, [license text](https://creativecommons.org/licenses/by-nc-nd/4.0/). The publication and associated supplemental materials should not be copied/adapted for public release beyond permitted terms. The original GitHub repository metadata declares no license; direct Zenodo record/API access returned 403/unavailable, so archive-specific license could not be confirmed. No archive files or code acquired or republished.
+- [provenance.json](provenance.json) records exact HTTP 200 publisher accessions, UTC retrieval dates, sizes and SHA-256. Data files remain in ignored local data directory. Only MOESM3 (Supplementary Dataset 1, two quantitative concentration sheets) is used; MOESM4/MOESM5 were protocol templates and are not used.
+- This educational research reanalysis provides newly computed factual aggregate statistics and original plots/code, not modified versions of the publisher's figures, text, or spreadsheets; no raw measurements, per-lab records or identifiers are republished. Use original data source and comply with its terms, do not redistribute the spreadsheets or assume a commercial-use grant. Seek permission/confirm applicable dataset terms before journal submission or commercial reuse.
+- All measurements refer to anonymously contributing laboratories' measurements on pooled human-plasma reference materials. No individual-level patient measurements, identities, clinical endpoints, or reidentification attempts. Source lab codes are processed only locally and not mapped to institution names.

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "8231_Data-1.xlsx",
+    "source": "https://data.nist.gov/od/ds/mds2-3894/8231_Data-1.xlsx",
+    "resolved": "https://nist-oar-cache.s3.amazonaws.com/prd/fst4/mds2-3894/8231_Data-1.xlsx",
+    "timestamp_utc": "2026-12-31T07:18:36.509376+00:00",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified": "Mon, 22 Dec 2025 01:51:19 GMT",
+    "bytes": 285194,
+    "sha256": "b28b57a9f07d037470481d85bd22c1f24f3f2f82c3045df226109555b7c791dd"
+  },
+  {
+    "file": "8231_Data-2.xlsx",
+    "source": "https://data.nist.gov/od/ds/mds2-3894/8231_Data-2.xlsx",
+    "resolved": "https://nist-oar-cache.s3.amazonaws.com/prd/fst4/mds2-3894/8231_Data-2.xlsx",
+    "timestamp_utc": "2026-12-31T07:18:37.921002+00:00",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified": "Mon, 22 Dec 2025 01:51:34 GMT",
+    "bytes": 284607,
+    "sha256": "29ab0f5dfb6dda3c9698aa017cb20ec35f02dcec61a73cf8cc7cf76f1928b038"
+  },
+  {
+    "file": "8231_Data-3.xlsx",
+    "source": "https://data.nist.gov/od/ds/mds2-3894/8231_Data-3.xlsx",
+    "resolved": "https://nist-oar-cache.s3.amazonaws.com/prd/fst4/mds2-3894/8231_Data-3.xlsx",
+    "timestamp_utc": "2026-12-31T07:18:36.580515+00:00",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified": "Mon, 22 Dec 2025 01:51:45 GMT",
+    "bytes": 283475,
+    "sha256": "a6d0664b9d278aed8986f55d56a10dbc2ae16b023702f491c27bacb834421cec"
+  }
+]

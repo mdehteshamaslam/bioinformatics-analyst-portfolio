@@ -1,0 +1,10 @@
+test_heldout_matrix_cannot_change_factor (test_analysis.TestTransfer.test_heldout_matrix_cannot_change_factor) ... ok
+test_peer_median_excludes_focal_lab (test_analysis.TestTransfer.test_peer_median_excludes_focal_lab) ... ok
+test_reject_invalid_panel (test_analysis.TestTransfer.test_reject_invalid_panel) ... ok
+test_shared_multiplicative_error (test_analysis.TestTransfer.test_shared_multiplicative_error) ... ok
+test_target_reference_withheld (test_analysis.TestTransfer.test_target_reference_withheld) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.021s
+
+OK
