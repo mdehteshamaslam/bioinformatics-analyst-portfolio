@@ -1,0 +1,16 @@
+{
+  "rank_panel_auc1_median": 0.9262475,
+  "rank_panel_auc2_median": 0.928445,
+  "drug_lineage_group_size_median": 25.0,
+  "drug_lineage_groups_with_defined_spearman": 1995,
+  "median_drug_lineage_spearman": 0.32782258064516134,
+  "dose_sensitivity_coverage": {
+    "paired_rows": 7056,
+    "paired_models": 777,
+    "paired_drugs": 15,
+    "rank_eligible_rows": 6426,
+    "rank_eligible_models": 744,
+    "rank_eligible_drugs": 13,
+    "max_drugs_per_target_pathway": 1
+  }
+}

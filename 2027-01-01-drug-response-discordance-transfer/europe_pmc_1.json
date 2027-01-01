@@ -1,0 +1,277 @@
+{
+  "query": "(cancer AND (\"drug response\" OR \"drug sensitivity\") AND (reproducibility OR concordance OR discordance) AND (\"same target\" OR \"drug class\" OR \"mechanism of action\") AND (GDSC OR CTRP OR pharmacogenomic))",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28cancer+AND+%28%22drug+response%22+OR+%22drug+sensitivity%22%29+AND+%28reproducibility+OR+concordance+OR+discordance%29+AND+%28%22same+target%22+OR+%22drug+class%22+OR+%22mechanism+of+action%22%29+AND+%28GDSC+OR+CTRP+OR+pharmacogenomic%29%29&format=json&pageSize=30&resultType=core",
+  "count": 554,
+  "results": [
+    {
+      "title": "Multi-objective domain adaptation for pan-cancer transfer of pharmacogenomic drug response to patient tumours",
+      "doi": "10.64898/2026.11.04.764164",
+      "id": "PPR1359745",
+      "pmid": null,
+      "pmcid": null,
+      "pubYear": "2026",
+      "authorString": "Rintala T, Fortino V."
+    },
+    {
+      "title": "PKIDB-informed molecular profiling improves reproducible prediction of cancer kinase-inhibitor response.",
+      "doi": "10.3389/fphar.2026.1923164",
+      "id": "42824304",
+      "pmid": "42824304",
+      "pmcid": "PMC13627788",
+      "pubYear": "2026",
+      "authorString": "Liu M, Song J, Liu X, Zhao L, Xiong Y."
+    },
+    {
+      "title": "DISCERN: inferring drug sensitivity from single-cell transcriptomes using cell-type-specific genetic interaction networks.",
+      "doi": "10.1186/s13073-026-01688-w",
+      "id": "42304445",
+      "pmid": "42304445",
+      "pmcid": "PMC13505051",
+      "pubYear": "2026",
+      "authorString": "Liu M, Tian Y, Jia Y, Zhang J, Yi X, Sang S, Zhang N, Liu K, Peng Y, Wang Y, Li X, Chen B, Liang H, Gu Y."
+    },
+    {
+      "title": "Interpretable anticancer drug response prediction in cell lines with tissue-specific gene weighting.",
+      "doi": "10.1093/bib/bbag653",
+      "id": "43084576",
+      "pmid": "43084576",
+      "pmcid": "PMC13801335",
+      "pubYear": "2026",
+      "authorString": "Lee J, Seo J, Ko Y."
+    },
+    {
+      "title": "Transcriptomic Profiles Carry Most of the Multi-Omics Signal for Drug Sensitivity Prediction in Cancer Cell Lines: A Cross-Lineage and Independent-Screen Evaluation of Twelve Anticancer Agents.",
+      "doi": "10.3390/cancers18213503",
+      "id": "43026824",
+      "pmid": "43026824",
+      "pmcid": "PMC13761415",
+      "pubYear": "2026",
+      "authorString": "Alfawaz SA, Almukadi H, Shinawi T, Alfawaz D, Alyousfi D, Nasser KK, El Harouni AA, Shaik NA, Banaganapalli B."
+    },
+    {
+      "title": "Integrating artificial intelligence across the cancer drug discovery pipeline using a design-test-refine workflow.",
+      "doi": "10.3389/fonc.2026.1937655",
+      "id": "42756558",
+      "pmid": "42756558",
+      "pmcid": "PMC13583913",
+      "pubYear": "2026",
+      "authorString": "Bai J, Faure JS, Khalfe TA, Huang R, Burmeister CA, van Niekerk A, Prince S."
+    },
+    {
+      "title": "A single-cell-informed digital pathology framework for stemness-driven risk stratification and therapeutic vulnerability in laryngeal squamous cell carcinoma.",
+      "doi": "10.3389/fcell.2026.1930975",
+      "id": "43213958",
+      "pmid": "43213958",
+      "pmcid": "PMC13881855",
+      "pubYear": "2026",
+      "authorString": "Ren Q, Wang S, Fei B, Wu H, Tian J, Zhang Z, Ni H."
+    },
+    {
+      "title": "drGT: interpretable drug response prediction with attention-guided gene attribution on a drug-cell-gene heterogeneous graph.",
+      "doi": "10.1186/s12859-026-06417-z",
+      "id": "42304175",
+      "pmid": "42304175",
+      "pmcid": "PMC13523525",
+      "pubYear": "2026",
+      "authorString": "Inoue Y, Lee H, Fu T, Kuang R, Luna A."
+    },
+    {
+      "title": "Foundation models and deep learning for cancer drug response prediction: a framework for data, metrics, and validation.",
+      "doi": "10.1093/bib/bbag225",
+      "id": "42153322",
+      "pmid": "42153322",
+      "pmcid": "PMC13184516",
+      "pubYear": "2026",
+      "authorString": "Sada Del Real K, Swamy VS, Arcagni J, Wang E, Rabadan R, Rubio A."
+    },
+    {
+      "title": "Drug response in the era of precision medicine: A methodological review.",
+      "doi": "10.1016/j.csbj.2025.11.067",
+      "id": "41446807",
+      "pmid": "41446807",
+      "pmcid": "PMC12722026",
+      "pubYear": "2025",
+      "authorString": "Okyere D, Bravo-Merodio L, Xu Y, Guan X, Parkhi D, Gkoutos G, Acharjee A."
+    },
+    {
+      "title": "Pan-cancer profiles of mesothelin (MSLN) unveil diagnostic potential and therapeutic targetability of pancreatic adenocarcinoma.",
+      "doi": "10.1371/journal.pone.0354334",
+      "id": "42623414",
+      "pmid": "42623414",
+      "pmcid": "PMC13492821",
+      "pubYear": "2026",
+      "authorString": "Sheikh MR, Mistry B, Shafin RH, Apu A, Sara TH, Tasnim J, Dutta D, Nandy A, Rahman A."
+    },
+    {
+      "title": "Monotherapy cancer drug-blind response prediction is limited to intraclass generalization.",
+      "doi": "10.1371/journal.pcbi.1013232",
+      "id": "42018603",
+      "pmid": "42018603",
+      "pmcid": "PMC13128123",
+      "pubYear": "2026",
+      "authorString": "Herbert WG, Chia N, Jensen PA, Walther-Antonio MRS."
+    },
+    {
+      "title": "Advances and Challenges in Drug Screening for Cancer Therapy: A Comprehensive Review.",
+      "doi": "10.3390/bioengineering12121315",
+      "id": "41463612",
+      "pmid": "41463612",
+      "pmcid": "PMC12729921",
+      "pubYear": "2025",
+      "authorString": "Motohashi S, Katsuta E, Ban D."
+    },
+    {
+      "title": "Predicting gene essentiality and drug response from preclinical perturbation screens with layered ensemble of autoencoders and predictors.",
+      "doi": "10.1038/s41598-026-56381-0",
+      "id": "42265257",
+      "pmid": "42265257",
+      "pmcid": "PMC13493823",
+      "pubYear": "2026",
+      "authorString": "Bodinier B, Dissez G, Ter-Minassian L, Bleistein L, Codato R, Klein J, Durand E, Dauvin A."
+    },
+    {
+      "title": "Multi-dimensional identification and functional analysis of anoikis-related molecular subtypes and the candidate metastasis driver gene &lt;i&gt;STC1&lt;/i&gt; in gastric cancer.",
+      "doi": "10.21037/tgh-2026-0145",
+      "id": "43143661",
+      "pmid": "43143661",
+      "pmcid": "PMC13838596",
+      "pubYear": "2026",
+      "authorString": "Zhou T, Guo J, Jiang Q, Wang X, Liu D, Guo Y, Fu W."
+    },
+    {
+      "title": "Drug repurposing strategies for stunting and malnutrition via malabsorption syndrome: an integrated bioinformatics approach.",
+      "doi": "10.1016/j.jgeb.2026.100839",
+      "id": "43160906",
+      "pmid": "43160906",
+      "pmcid": "PMC13744375",
+      "pubYear": "2026",
+      "authorString": "Muhammad Irham L, Putri DH, Arya B, Adikusuma W, Maliza R."
+    },
+    {
+      "title": "LncRNA SOX21-AS1 is associated with poor prognosis and immunomodulation in glioblastoma.",
+      "doi": "10.21037/tcr-2025-1-2684",
+      "id": "42305519",
+      "pmid": "42305519",
+      "pmcid": "PMC13265177",
+      "pubYear": "2026",
+      "authorString": "Yang Y, Sun J, Fang Y, Shan W, Li P, Ma Y, Ni W."
+    },
+    {
+      "title": "Bulk Transcriptomic Foundation Modeling for Predictive Transfer and Gene-Level Interpretation.",
+      "doi": "10.1002/advs.79354",
+      "id": "43218852",
+      "pmid": "43218852",
+      "pmcid": "PMC13889921",
+      "pubYear": "2026",
+      "authorString": "Kim JH, Ha S, Yoon J, Yu S, Yun J, Lee M, Jang J, Lee J."
+    },
+    {
+      "title": "HSPA8 is a biomarker associated with prognosis and immunity in skin cutaneous melanoma.",
+      "doi": "10.1007/s12672-025-04335-9",
+      "id": "41486312",
+      "pmid": "41486312",
+      "pmcid": "PMC12811223",
+      "pubYear": "2026",
+      "authorString": "Liang W, Hou C, Yan F, Bo Y, Wang X, Liu S, Guo F, Li Z, Ni D, Xu R, Jing T, Wang P, Meng Q, Ran R."
+    },
+    {
+      "title": "Drug response profile-based machine learning enables strategic cell line and compound selection for drug development.",
+      "doi": "10.1093/bioinformatics/btag293",
+      "id": "42103986",
+      "pmid": "42103986",
+      "pmcid": "PMC13242297",
+      "pubYear": "2026",
+      "authorString": "Abdel-Rehim A, Tate E, Soldatova LN, King RD."
+    },
+    {
+      "title": "Genome-Wide Characterisation of Somatic Mutations Across COSMIC Cancer Cell Lines Enables Gene-Centric Experimental Model Selection.",
+      "doi": "10.3390/ijms27198636",
+      "id": "42883885",
+      "pmid": "42883885",
+      "pmcid": "PMC13664858",
+      "pubYear": "2026",
+      "authorString": "Alsulami AF."
+    },
+    {
+      "title": "From paradox to target: IFN-\u03b2 hijacks MEK signaling to drive a cell death-evading dormant phenotype in colorectal cancer.",
+      "doi": "10.1186/s13046-026-03768-6",
+      "id": "42365316",
+      "pmid": "42365316",
+      "pmcid": "PMC13576298",
+      "pubYear": "2026",
+      "authorString": "Zhou Y, Geng H, Xu Y, Hong Y, Mei B, Wu H, Jin X, Ye M, Wang Y, Shen Z, Zheng Z, Zhu Z, Yang X, Zhang Z, Zhu C."
+    },
+    {
+      "title": "A novel explainable AI for revealing determinants of cancer drug response through integrative multi-omics analysis.",
+      "doi": "10.3389/fonc.2026.1759001",
+      "id": "42232535",
+      "pmid": "42232535",
+      "pmcid": "PMC13223125",
+      "pubYear": "2026",
+      "authorString": "Gopalan SP, Sundararajan V."
+    },
+    {
+      "title": "Enhancing cross-context generalization in drug perturbation prediction with a multimodal conditional diffusion framework.",
+      "doi": "10.1093/bioinformatics/btag482",
+      "id": "42378442",
+      "pmid": "42378442",
+      "pmcid": "PMC13364675",
+      "pubYear": "2026",
+      "authorString": "Ma Y, Du K, Li Y, Li P, Yu L."
+    },
+    {
+      "title": "Biologically-informed integration of drug representations for breast cancer treatment using deep learning.",
+      "doi": "10.1038/s41467-025-66384-6",
+      "id": "41381442",
+      "pmid": "41381442",
+      "pmcid": "PMC12765028",
+      "pubYear": "2025",
+      "authorString": "Ge H, Mo H, Wei Y, Wang J, Qi Y, Li L, Ma F."
+    },
+    {
+      "title": "A RAIR-ATC transcriptional axis and multimodal drug-response modelling reveal class-level vulnerabilities in thyroid cancer.",
+      "doi": "10.3389/fphar.2026.1789743",
+      "id": "42232186",
+      "pmid": "42232186",
+      "pmcid": "PMC13223037",
+      "pubYear": "2026",
+      "authorString": "Wang S, Zhang D, Liu W, Zhu M, Li R, Liu Z, Wu P, Liu T."
+    },
+    {
+      "title": "ReCorDE: a framework for identifying drug classes targeting shared vulnerabilities with applications to synergistic drug discovery.",
+      "doi": "10.3389/fonc.2024.1343091",
+      "id": "38884087",
+      "pmid": "38884087",
+      "pmcid": "PMC11176476",
+      "pubYear": "2024",
+      "authorString": "John AJ, Ghose ET, Gao H, Luck M, Jeong D, Kalari KR, Wang L."
+    },
+    {
+      "title": "CellMinerCDB: NCATS Is a Web-Based Portal Integrating Public Cancer Cell Line Databases for Pharmacogenomic Explorations.",
+      "doi": "10.1158/0008-5472.can-22-2996",
+      "id": "37140427",
+      "pmid": "37140427",
+      "pmcid": "PMC10330642",
+      "pubYear": "2023",
+      "authorString": "Reinhold WC, Wilson K, Elloumi F, Bradwell KR, Ceribelli M, Varma S, Wang Y, Duveau D, Menon N, Trepel J, Zhang X, Klumpp-Thomas C, Micheal S, Shinn P, Luna A, Thomas C, Pommier Y."
+    },
+    {
+      "title": "Gene-Guided Therapy in Type 2 Diabetes Mellitus: An Integrative Review of the Pharmacogenetics of Metformin and Sodium-Glucose Cotransporter-2 Inhibitors.",
+      "doi": "10.1002/edm2.70343",
+      "id": "42864845",
+      "pmid": "42864845",
+      "pmcid": "PMC13658931",
+      "pubYear": "2026",
+      "authorString": "Hossain I, Haidar M, Ratul MA, Sumona JF, Shabnaz S, Nokib AF, Fatema-Tuz-Zohora."
+    },
+    {
+      "title": "Pharmacogenomic predictors of proton pump inhibitor response in pediatric eosinophilic esophagitis.",
+      "doi": "10.3389/fphar.2026.1913372",
+      "id": "43031977",
+      "pmid": "43031977",
+      "pmcid": "PMC13759821",
+      "pubYear": "2026",
+      "authorString": "Arbitrio M, Tambucci R, Tallarico V, Gnasso I, Scionti F, Agapito G, Altomare E, Cannataro M, D'Arrigo G, Tripepi G, Concolino D, De Masi F, Puoti MG, Rea F, Malamisura M, Ricci AM, Artesani MC, Urbani S, Calandrelli V, Fiocchi AG, De Angelis P, Pensabene L."
+    }
+  ]
+}

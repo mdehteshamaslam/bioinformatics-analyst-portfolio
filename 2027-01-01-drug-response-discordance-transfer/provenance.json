@@ -1,0 +1,16 @@
+[
+  {
+    "file": "GDSC1_fitted_dose_response_24Jul22.xlsx",
+    "url": "https://ftp.sanger.ac.uk/pub/project/cancerrxgene/releases/release-8.4/GDSC1_fitted_dose_response_24Jul22.xlsx",
+    "bytes": 29354843,
+    "sha256": "fdb2be3cd9bf7a865dd63e0f581b89419fccfe3c2a2054a5581d0c4880910796",
+    "verified_utc": "2027-01-01T10:38:09.219498+00:00"
+  },
+  {
+    "file": "GDSC2_fitted_dose_response_24Jul22.xlsx",
+    "url": "https://ftp.sanger.ac.uk/pub/project/cancerrxgene/releases/release-8.4/GDSC2_fitted_dose_response_24Jul22.xlsx",
+    "bytes": 21324432,
+    "sha256": "6757b6d2bda06d810dcb67ebdd40e13a8634e86ea5d568710608773d8a05a186",
+    "verified_utc": "2027-01-01T10:38:08.965388+00:00"
+  }
+]

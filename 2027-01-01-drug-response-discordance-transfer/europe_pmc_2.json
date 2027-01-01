@@ -1,0 +1,277 @@
+{
+  "query": "(pharmacogenomics AND (\"drug pairs\" OR \"drug pair\" OR \"drug-specific\" OR \"target class\") AND (replication OR reproducibility OR discordance))",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28pharmacogenomics+AND+%28%22drug+pairs%22+OR+%22drug+pair%22+OR+%22drug-specific%22+OR+%22target+class%22%29+AND+%28replication+OR+reproducibility+OR+discordance%29%29&format=json&pageSize=30&resultType=core",
+  "count": 607,
+  "results": [
+    {
+      "title": "Pharmaco-multiomics in major depressive disorder: a narrative review and proposed translational framework for difficult-to-treat and treatment-resistant depression.",
+      "doi": "10.3389/fphar.2026.1934360",
+      "id": "42756843",
+      "pmid": "42756843",
+      "pmcid": "PMC13583672",
+      "pubYear": "2026",
+      "authorString": "Baune BT."
+    },
+    {
+      "title": "PKIDB-informed molecular profiling improves reproducible prediction of cancer kinase-inhibitor response.",
+      "doi": "10.3389/fphar.2026.1923164",
+      "id": "42824304",
+      "pmid": "42824304",
+      "pmcid": "PMC13627788",
+      "pubYear": "2026",
+      "authorString": "Liu M, Song J, Liu X, Zhao L, Xiong Y."
+    },
+    {
+      "title": "Repositioning candidate gene approaches in the post-GWAS era: a clinical perspective from psychiatric pharmacogenetics.",
+      "doi": "10.3389/fgene.2026.1828563",
+      "id": "42677320",
+      "pmid": "42677320",
+      "pmcid": "PMC13529293",
+      "pubYear": "2026",
+      "authorString": "Pjevac M, Bon J, Dol\u017ean V."
+    },
+    {
+      "title": "Pharmacogenomics in epilepsy care across Asia.",
+      "doi": "10.1002/epi.70279",
+      "id": "42104902",
+      "pmid": "42104902",
+      "pmcid": "PMC13525591",
+      "pubYear": "2026",
+      "authorString": "Raheja A, Tan Z, Narasimhalu K."
+    },
+    {
+      "title": "Implementation of Pharmacogenomics in Pediatric-Focused Institutions Within the Pharmacogenomics Global Research Network.",
+      "doi": "10.1002/cpt.70553",
+      "id": "42998038",
+      "pmid": "42998038",
+      "pmcid": "PMC13744161",
+      "pubYear": "2026",
+      "authorString": "Ramsey LB, Bousman C, Brand R, Cook K, Gregornik DB, Haidar CE, Hakooz N, Keuler N, Lamb N, Nagy M, Nguyen JQ, Paetznick C, Schultz A, Smith DM, Tsermpini EE, Elchynski AL."
+    },
+    {
+      "title": "Pharmacogenomics-guided cardiovascular therapy in low- and middle-income countries: A systematic review of barriers, equity gaps, and pathways to personalized medicine.",
+      "doi": "10.1371/journal.pgph.0006591",
+      "id": "42981307",
+      "pmid": "42981307",
+      "pmcid": "PMC13734450",
+      "pubYear": "2026",
+      "authorString": "Mashfi MFR, Mou SS, Riya M, Bahar NB, Islam T, Ahmad FR, Fatima F, Al-Mamun ME."
+    },
+    {
+      "title": "Integrating Artificial Intelligence with Emerging Pharmaceutical Technologies: Current Progress, Clinical Translation, and Future Challenges.",
+      "doi": "10.3390/ijms27177864",
+      "id": "42737761",
+      "pmid": "42737761",
+      "pmcid": "PMC13566878",
+      "pubYear": "2026",
+      "authorString": "Sharma P, Tiwari S, Park N, Szeleszczuk \u0141."
+    },
+    {
+      "title": "Feed-Forward Deep Neural Networks Predict Substrate-Specific Effects of Transporter Variants to Explain Drug Response Variability.",
+      "doi": "10.1111/cts.70592",
+      "id": "42104208",
+      "pmid": "42104208",
+      "pmcid": "PMC13156069",
+      "pubYear": "2026",
+      "authorString": "Park Y, Zhou Y, Xiao M, Nies AT, Lauschke VM."
+    },
+    {
+      "title": "An agentic AI system for automated pharmacogenomic recommendation generation.",
+      "doi": "10.1038/s41746-026-02590-w",
+      "id": "41986608",
+      "pmid": "41986608",
+      "pmcid": "PMC13369662",
+      "pubYear": "2026",
+      "authorString": "Zack M, Savinkov A, Stupichev D, Moore A, Sokolov D, Trifonov I, Yankovskiy A, Reshetnikov K, Ydyrysova N, Gobbs A."
+    },
+    {
+      "title": "Personalized Geriatric Pharmacotherapy: Pharmacogenomics, Polypharmacy, and Age-Related Pharmacokinetic and Pharmacodynamic Changes.",
+      "doi": "10.3390/ijms27219948",
+      "id": "43028193",
+      "pmid": "43028193",
+      "pmcid": "PMC13764178",
+      "pubYear": "2026",
+      "authorString": "Buianova AA, Mironenko IV, Arbatskiy MS, Churov AV."
+    },
+    {
+      "title": "Pharmacogenomics in clinical practice: Biomarker information in Brazilian drug labels.",
+      "doi": "10.1002/bcp.70278",
+      "id": "41016862",
+      "pmid": "41016862",
+      "pmcid": "PMC12746351",
+      "pubYear": "2026",
+      "authorString": "Suarez-Kurtz G."
+    },
+    {
+      "title": "Emerging real-world evidence and clinical outcomes study considerations for pharmacogenomic biomarker CYP2D6.",
+      "doi": "10.1017/cts.2026.10820",
+      "id": "43201659",
+      "pmid": "43201659",
+      "pmcid": "PMC13874881",
+      "pubYear": "2026",
+      "authorString": "Rodriguez P, Kikerkov E, Emmott N, Lu CY, Hendricks-Sturrup RM."
+    },
+    {
+      "title": "Pharmacogenomics and Opioid Efficacy in Sickle Cell Disease: Is the Field Ready for Precision Prescribing?",
+      "doi": "10.3390/jpm16080424",
+      "id": "42645918",
+      "pmid": "42645918",
+      "pmcid": "PMC13514778",
+      "pubYear": "2026",
+      "authorString": "Jaja C, Sop DM, Campbell A, Smith WR."
+    },
+    {
+      "title": "Defining Treatment Response in Pediatric Asthma Pharmacogenomics: Comments on \"Gene Polymorphisms Associated with Treatment Response of Asthma in Chinese Children\" [Letter].",
+      "doi": "10.2147/jaa.s654536",
+      "id": "42802865",
+      "pmid": "42802865",
+      "pmcid": "PMC13616172",
+      "pubYear": "2026",
+      "authorString": "Y\u0131lmaz E."
+    },
+    {
+      "title": "A Three-Axis Framework for Therapy Prioritization in MBD4-Deficient Tumors: De-confounded Synthetic Lethality Modeling, Replication-Stress Pharmacology, and PARP1 Trapping Decoupling",
+      "doi": "10.64898/2026.11.10.765519",
+      "id": "PPR1366162",
+      "pmid": null,
+      "pmcid": null,
+      "pubYear": "2026",
+      "authorString": "Kiani F, Nayeem R."
+    },
+    {
+      "title": "The potential role of large language models in addressing phenoconversion in pharmacogenomics.",
+      "doi": "10.3389/fgene.2026.1987469",
+      "id": "42979603",
+      "pmid": "42979603",
+      "pmcid": "PMC13730465",
+      "pubYear": "2026",
+      "authorString": "Garc\u00eda-Ag\u00fandez A, Ag\u00fandez JAG."
+    },
+    {
+      "title": "Toward evidence-grounded AI systems for medication safety.",
+      "doi": "10.3389/fphar.2026.1949488",
+      "id": "43141610",
+      "pmid": "43141610",
+      "pmcid": "PMC13835307",
+      "pubYear": "2026",
+      "authorString": "Zhang Z, Hu X, Chen Y, Li T, Zhou J, Wang L."
+    },
+    {
+      "title": "Interpretable Drug Response Prediction via Integrating Cellular Multi-Omics and Drug Structures.",
+      "doi": "10.34133/csbj.0259",
+      "id": "43140834",
+      "pmid": "43140834",
+      "pmcid": "PMC13834241",
+      "pubYear": "2026",
+      "authorString": "Ok Y, Cho M, Yoo S, Kang MG, Kim J."
+    },
+    {
+      "title": "Genome Sequencing Enhances Precision and Clinical Utility of Pharmacogenetic Data Compared to Arrays.",
+      "doi": "10.1002/jcph.70235",
+      "id": "42405643",
+      "pmid": "42405643",
+      "pmcid": "PMC13496236",
+      "pubYear": "2026",
+      "authorString": "Numanagi\u0107 I, Similuk M, Sissung TM, Hari A, Ford MKB, Walkiewicz MA, Yan J, Ghosh R, Lack J, Cao W, Baugher RN, Young TB, Manolio T, Biesecker LG, Hewitt SM, Sahinalp SC, Holland SM, Figg WD."
+    },
+    {
+      "title": "Pharmacogenomic landscape in Thailand: Array-based profiling and EMR-linked medication exposure.",
+      "doi": "10.1371/journal.pone.0355201",
+      "id": "42545959",
+      "pmid": "42545959",
+      "pmcid": "PMC13432136",
+      "pubYear": "2026",
+      "authorString": "Pasookhush P, Suta S, Pumeiam S, Mongkolsucharitkul P, Pinsawas B, Ophakas S, Mayurasakorn K."
+    },
+    {
+      "title": "Pharmacogenetic analyses in people with dementia in Northeast Germany.",
+      "doi": "10.1002/dad2.70423",
+      "id": "42459754",
+      "pmid": "42459754",
+      "pmcid": "PMC13368705",
+      "pubYear": "2026",
+      "authorString": "Meyer-T\u00f6nnies MJ, Schwarz L, Wucherer D, Hoffmann W, Thyrian JR, Tzvetkov MV."
+    },
+    {
+      "title": "CYP2C19 and CYP2D6 variation and serotonin reuptake inhibitor outcomes in obsessive-compulsive disorder: a systematic review.",
+      "doi": "10.1016/j.pnpbp.2026.111943",
+      "id": "42800502",
+      "pmid": "42800502",
+      "pmcid": null,
+      "pubYear": "2026",
+      "authorString": "Ivy SC, Akther R, Barek MA, Sarwar MS, Shahriar M, Islam MS."
+    },
+    {
+      "title": "Non-Coding RNA Networks in CYP Phenotype Variability: Mechanistic Evidence, Candidate Biomarkers, and Phenoconversion",
+      "doi": null,
+      "id": "PMC13909453",
+      "pmid": null,
+      "pmcid": "PMC13909453",
+      "pubYear": "2026",
+      "authorString": null
+    },
+    {
+      "title": "Pharmacogenomic transferability to the Druze: a testable founder-population framework",
+      "doi": null,
+      "id": "PMC13844573",
+      "pmid": null,
+      "pmcid": "PMC13844573",
+      "pubYear": null,
+      "authorString": "Dabour Z, Dabour K."
+    },
+    {
+      "title": "Precision Cardiovascular Medicine: Integrating Pharmacogenomics, Biomarkers, Artificial Intelligence, and Real-World Evidence.",
+      "doi": "10.3390/life16111771",
+      "id": "43090591",
+      "pmid": "43090591",
+      "pmcid": "PMC13804661",
+      "pubYear": "2026",
+      "authorString": "M Alshahrani A, Selvaraj L, Kandasamy G, Anandan S."
+    },
+    {
+      "title": "Evaluating genotype-treatment interactions for high-risk medications in British general practice: a retrospective cohort study using UK Biobank.",
+      "doi": "10.3399/bjgp.2024.0806",
+      "id": "40473432",
+      "pmid": "40473432",
+      "pmcid": "PMC13044196",
+      "pubYear": "2026",
+      "authorString": "Mokbel K, Weedon M, Daniels R, Moye V, Jackson L."
+    },
+    {
+      "title": "Development of a web-based clinical decision-support tool for implementing pharmacogenetic recommendation: geneXmedica",
+      "doi": null,
+      "id": "PMC13890275",
+      "pmid": null,
+      "pmcid": "PMC13890275",
+      "pubYear": null,
+      "authorString": "Alsultan M, Alasous W."
+    },
+    {
+      "title": "Integrating Omics to Advance Antiretroviral Pharmacology in Pregnancy: Dolutegravir-Based Regimens as a Case Study.",
+      "doi": "10.1002/jcph.70324",
+      "id": "42968405",
+      "pmid": "42968405",
+      "pmcid": "PMC13854878",
+      "pubYear": "2026",
+      "authorString": "Eke AC."
+    },
+    {
+      "title": "Harmonization and integration of pharmacogenomics screens.",
+      "doi": "10.1093/bioinformatics/btag382",
+      "id": "42286248",
+      "pmid": "42286248",
+      "pmcid": "PMC13330920",
+      "pubYear": "2026",
+      "authorString": "Chen AT, Kelly MR, Ideker T, Mattson NM."
+    },
+    {
+      "title": "Commentary: Whole-exome sequencing reveals cumulative rare variant burden associated with susceptibility to anti-tuberculosis drug-induced liver injury in a Han Chinese cohort",
+      "doi": null,
+      "id": "PMC13920408",
+      "pmid": null,
+      "pmcid": "PMC13920408",
+      "pubYear": null,
+      "authorString": "Guo J, Guo Y."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "query": "DOI:10.64898/2026.04.29.721574",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.64898%2F2026.04.29.721574&format=json&pageSize=30&resultType=core",
+  "count": 1,
+  "results": [
+    {
+      "title": "Improving reproducibility in pharmacogenomic screens through cross-study benchmarking",
+      "doi": "10.64898/2026.04.29.721574",
+      "id": "PPR1212253",
+      "pmid": null,
+      "pmcid": null,
+      "pubYear": "2026",
+      "authorString": "Nader K, Ianevski F, Ianevski A, Aittokallio T."
+    }
+  ]
+}

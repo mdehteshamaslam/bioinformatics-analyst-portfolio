@@ -1,0 +1,17 @@
+{
+  "events": 3245,
+  "models": 691,
+  "targets": 12,
+  "lineages": 24,
+  "estimable": true,
+  "same_model_rate": 0.30690210657649153,
+  "control_model_rate": 0.4010883191418647,
+  "paired_difference": -0.0941862125653732,
+  "conditional_low": -0.11911087224401262,
+  "conditional_high": -0.07082428455529036,
+  "same_event_rate": 0.3047765793528505,
+  "control_event_rate": 0.3950693374422188,
+  "mean_abs_match_error": 0.00587490669019257,
+  "eligible": 3304,
+  "unmatched": 59
+}
