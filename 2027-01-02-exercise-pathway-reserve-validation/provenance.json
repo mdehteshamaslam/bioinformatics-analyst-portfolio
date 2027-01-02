@@ -1,0 +1,30 @@
+{
+  "verified_at_utc": "2027-01-02T05:07:16.291152+00:00",
+  "inputs": {
+    "GSE28422.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE28nnn/GSE28422/matrix/GSE28422_series_matrix.txt.gz",
+      "bytes": 22024774,
+      "sha256": "3c90ab6ba806e4d54f963b54330d6d508f87b2bdc037fa8c9d91f5d84926a7f5"
+    },
+    "GSE59088.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59088/matrix/GSE59088_series_matrix.txt.gz",
+      "bytes": 5186356,
+      "sha256": "cbc9e595db5f5b24c10bce606bd452cb02d3b0dd9451d8f33fbe3c394139dd67"
+    },
+    "GPL570.annot.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+      "bytes": 8471521,
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    },
+    "GPL6244.annot.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6244/annot/GPL6244.annot.gz",
+      "bytes": 7193437,
+      "sha256": "99ee70f87e02c75ff1c8dc57b6c40c0482c7ef2760e004301315ac34344ac6dc"
+    },
+    "pathways.gmt": {
+      "url": "https://data.wikipathways.org/20261210/gmt/wikipathways-20261210-gmt-Homo_sapiens.gmt",
+      "bytes": 342197,
+      "sha256": "1266d03c6e1ec2db52a36d06d82c3679b63482c1cfb4eafebf7ef2f16c478c18"
+    }
+  }
+}

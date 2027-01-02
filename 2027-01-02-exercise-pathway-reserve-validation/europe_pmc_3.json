@@ -1,0 +1,17 @@
+{
+  "query": "DOI:10.1101/2023.02.07.527478",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2023.02.07.527478&format=json&pageSize=40&resultType=core",
+  "count": 1,
+  "results": [
+    {
+      "title": "Pgc-1\u03b1 is an exercise-responsive regulator of myosteatosis in older individuals",
+      "authorString": "Iijima H, Ambrosio F, Matsui Y.",
+      "pubYear": "2023",
+      "doi": "10.1101/2023.02.07.527478",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR614102",
+      "source": "PPR"
+    }
+  ]
+}

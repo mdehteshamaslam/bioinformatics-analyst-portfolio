@@ -1,0 +1,407 @@
+{
+  "query": "(TITLE_ABS:\"skeletal muscle\" AND (TITLE_ABS:\"resistance exercise\" OR TITLE_ABS:\"strength exercise\") AND (TITLE_ABS:transcriptome OR TITLE_ABS:transcriptomic OR TITLE_ABS:enrichment))",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22skeletal+muscle%22+AND+%28TITLE_ABS%3A%22resistance+exercise%22+OR+TITLE_ABS%3A%22strength+exercise%22%29+AND+%28TITLE_ABS%3Atranscriptome+OR+TITLE_ABS%3Atranscriptomic+OR+TITLE_ABS%3Aenrichment%29%29&format=json&pageSize=40&resultType=core",
+  "count": 82,
+  "results": [
+    {
+      "title": "Transcriptomic Profiling Reveals Early Molecular Adaptations to Resistance Exercise During Disuse Muscle Atrophy with Complementary Automated H&amp;E-Based Muscle Morphometry.",
+      "authorString": "Fatima HE, Lin CL, Cheng YJ.",
+      "pubYear": "2026",
+      "doi": "10.3390/life16091403",
+      "pmid": "42795270",
+      "pmcid": "PMC13608562",
+      "id": "42795270",
+      "source": "MED"
+    },
+    {
+      "title": "The impact of biological mechanisms of aging on response variability to resistance training in older adults (BRIO): design and methods of a randomized, placebo-controlled trial.",
+      "authorString": "Mete A, Tweed A, Menon A, Das SK, Ceglia L, Nelson LA, Boring S, Peaslee M, Pignolo R, White T, Lanza I, Chandra T, Winham S, Atkinson EJ, LeBrasseur NK, Fielding RA.",
+      "pubYear": "2026",
+      "doi": "10.1007/s11357-026-02709-7",
+      "pmid": "43155345",
+      "pmcid": null,
+      "id": "43155345",
+      "source": "MED"
+    },
+    {
+      "title": "Transcriptomic time course of skeletal muscle disuse and rehabilitation in middle-aged adults.",
+      "authorString": "Von Ruff ZD, Kilroe SP, Marchant ED, Arentson-Lantz EJ, Widen S, Thompson J, Villasante-Tezanos A, Volpi E, Paddon-Jones D, Rasmussen BB.",
+      "pubYear": "2025",
+      "doi": "10.14814/phy2.70497",
+      "pmid": "40771108",
+      "pmcid": "PMC12329351",
+      "id": "40771108",
+      "source": "MED"
+    },
+    {
+      "title": "Transcriptomic response of skeletal muscle to acute aerobic versus combined exercise in chronic kidney disease.",
+      "authorString": "Baker LA, Graham-Brown M, Wilkinson TJ, Smith AC, Watson EL.",
+      "pubYear": "2026",
+      "doi": "10.1371/journal.pone.0324303",
+      "pmid": "41739819",
+      "pmcid": "PMC12935244",
+      "id": "41739819",
+      "source": "MED"
+    },
+    {
+      "title": "Human Multi-Omics Meta-Analysis Identifies Molecular Layer-Specific Responses to Resistance and Endurance Exercise.",
+      "authorString": "Bellar A, Welch N, Mishra S, Kannan P, Pothabathula SV, Musich R, Kasumov T, Rotroff DM, Rajagopalan S, Dobre M, Dasarathy S.",
+      "pubYear": "2026",
+      "doi": "10.1249/mss.0000000000004211",
+      "pmid": "43024799",
+      "pmcid": null,
+      "id": "43024799",
+      "source": "MED"
+    },
+    {
+      "title": "Exercise modulation of the alternative splicing landscape in human tissues",
+      "authorString": "Zhang Z, Nudelman G, Pincas H, Iyer G, Smith GR, Keshishian H, Jin CA, Trappe S, Katz DH, Burant CF, Nair VD, Zaslavsky E, Sealfon SC, the MoTrPAC Study Group.",
+      "pubYear": "2026",
+      "doi": "10.64898/2026.03.03.704460",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1221376",
+      "source": "PPR"
+    },
+    {
+      "title": "The interactive effect of sustained sleep restriction and resistance exercise on skeletal muscle transcriptomics in young females.",
+      "authorString": "Knowles OE, Soria M, Saner NJ, Trewin AJ, Alexander SE, Roberts SSH, Hiam D, Garnham AP, Drinkwater EJ, Aisbett B, Lamon S.",
+      "pubYear": "2024",
+      "doi": "10.1152/physiolgenomics.00010.2024",
+      "pmid": "38766755",
+      "pmcid": null,
+      "id": "38766755",
+      "source": "MED"
+    },
+    {
+      "title": "Resistance exercise training in older men reduces ATF4-activated and senescence-associated mRNAs in skeletal muscle.",
+      "authorString": "Von Ruff ZD, Miller MJ, Moro T, Reidy PT, Ebert SM, Volpi E, Adams CM, Rasmussen BB.",
+      "pubYear": "2025",
+      "doi": "10.1007/s11357-025-01564-2",
+      "pmid": "40011348",
+      "pmcid": "PMC12181168",
+      "id": "40011348",
+      "source": "MED"
+    },
+    {
+      "title": "The response of the skeletal muscle transcriptome to exercise in chronic kidney disease",
+      "authorString": "Baker LA, Graham-Brown M, Wilkinson TJ, Smith AC, Watson EL.",
+      "pubYear": "2025",
+      "doi": "10.1101/2025.04.25.650585",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1011699",
+      "source": "PPR"
+    },
+    {
+      "title": "Fibro-adipogenic Progenitor and Macrophage Remodeling of the Aging Skeletal Muscle Niche During Exercise-Induced Hypertrophy",
+      "authorString": "Wang J, Brorson J, Kuhdal S, Just J, Thybo FF, Bjerre M, de Paoli FV, Jessen N, Vissing K, Farup J.",
+      "pubYear": "2026",
+      "doi": "10.64898/2026.09.25.754304",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1329575",
+      "source": "PPR"
+    },
+    {
+      "title": "Ginsenoside Rg1 enhances stem cell abundance in aging human skeletal muscle after resistance exercise.",
+      "authorString": "Nicholls A, Condello G, Huang CY, Lai LF, Dewi L, Liao YC, Peng LN, Chen LK, Kuo TC, Kung HJ, Jean WH, Kuo CH.",
+      "pubYear": "2026",
+      "doi": "10.1016/j.jgr.2026.101028",
+      "pmid": "42395016",
+      "pmcid": "PMC13323887",
+      "id": "42395016",
+      "source": "MED"
+    },
+    {
+      "title": "APLNR reduction in kidney-muscle crosstalk in renal model recovered by exercise and STAT3 inhibition.",
+      "authorString": "Pereira G, de Oliveira Santos TC, Arioni ST, Seibt PM, Dos Santos EP, Fortuna L, Lazzarotto R, Zazula MF, Agudelo JSH, Resende E Silva DT, Perez Hurtado EC, Naliwaiko K, Fernandez R, Almeida DC, Pereira RL.",
+      "pubYear": "2026",
+      "doi": "10.1016/j.bbrep.2026.102565",
+      "pmid": "42016932",
+      "pmcid": "PMC13092669",
+      "id": "42016932",
+      "source": "MED"
+    },
+    {
+      "title": "The interactive effect of sustained sleep restriction and resistance exercise on skeletal muscle transcriptomics in young females",
+      "authorString": "Knowles OE, Soria M, Saner NJ, Trewin AJ, Alexander SE, Roberts SS, Hiam D, Garnham A, Drinkwater EJ, Aisbett B, Lamon S.",
+      "pubYear": "2024",
+      "doi": "10.1101/2024.02.15.580577",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR816654",
+      "source": "PPR"
+    },
+    {
+      "title": "Time-series transcriptomics reveals distinctive mRNA expression dynamics associated with gene ontology specificity and protein expression in skeletal muscle after electrical stimulation-induced resistance exercise.",
+      "authorString": "Kusano T, Sotani Y, Takeda R, Hatano A, Kawata K, Kano R, Matsumoto M, Kano Y, Hoshino D.",
+      "pubYear": "2024",
+      "doi": "10.1096/fj.202401420rr",
+      "pmid": "39545720",
+      "pmcid": "PMC11698011",
+      "id": "39545720",
+      "source": "MED"
+    },
+    {
+      "title": "Differential effects of aerobic, resistance, and combined exercise on skeletal muscle function in high-fat diet-induced obese mice: integration of gut microbiota and metabolomics.",
+      "authorString": "Wang Y, Gao P, Hao Z, Cui J, Song F, Wu L.",
+      "pubYear": "2026",
+      "doi": "10.3389/fendo.2026.1817173",
+      "pmid": "42369051",
+      "pmcid": null,
+      "id": "42369051",
+      "source": "MED"
+    },
+    {
+      "title": "Comparative analysis of acute eccentric contraction-induced changes to the skeletal muscle transcriptome in young and aged mice and humans.",
+      "authorString": "Boykin JR, Steiner JL, Laskin GR, Roberts MD, Vied C, Willis CRG, Etheridge T, Gordon BS.",
+      "pubYear": "2025",
+      "doi": "10.1152/ajpregu.00224.2024",
+      "pmid": "39495237",
+      "pmcid": "PMC12150768",
+      "id": "39495237",
+      "source": "MED"
+    },
+    {
+      "title": "Bioinformatic inference of the exercise-responsive control of p70 S6 kinase through  <i>RPS6KB1</i>  expression",
+      "authorString": "McColl TJ, Zhang R, Dugourd A, Saez-Rodriguez J, Clarke DC.",
+      "pubYear": "2025",
+      "doi": "10.1101/2025.10.11.681841",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1101487",
+      "source": "PPR"
+    },
+    {
+      "title": "Deciphering the miRNA-mRNA Interaction Network Regulating Aging Skeletal Muscle in Various Exercise Regimens through Comprehensive Bioinformatics Analysis.",
+      "authorString": "Yu Z, Ni PS, Wang ZZ, Zhao ZY, Chen BY, Zhang ZE, Li FH.",
+      "pubYear": "2025",
+      "doi": "10.1007/s12013-025-01848-6",
+      "pmid": "40748585",
+      "pmcid": null,
+      "id": "40748585",
+      "source": "MED"
+    },
+    {
+      "title": "Combined endurance and resistance exercise training alters the spatial transcriptome of skeletal muscle in young adults.",
+      "authorString": "Stec MJ, Graham ZA, Su Q, Adler C, Ni M, Le Rouzic V, Golann DR, Ferrara PJ, Halasz G, Sleeman MW, Lavin KM, Broderick TJ, Bamman MM.",
+      "pubYear": "2025",
+      "doi": "10.1016/j.isci.2025.113301",
+      "pmid": "40894879",
+      "pmcid": "PMC12398908",
+      "id": "40894879",
+      "source": "MED"
+    },
+    {
+      "title": "Increased mitochondrial surface area and cristae density in the skeletal muscle of strength athletes",
+      "authorString": "Botella J, Schytz CT, Pehrson TF, Hokken R, Laugesen S, Aagaard P, Suetta C, Christensen B, \u00d8rtenblad N, Nielsen J.",
+      "pubYear": "2023",
+      "doi": "10.1101/2023.01.15.524144",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR599197",
+      "source": "PPR"
+    },
+    {
+      "title": "Metformin suppresses the mitochondrial and transcriptional response to exercise, revealing a conserved BCL6B-associated angiogenic program.",
+      "authorString": "Bruss MD, Elliehausen CJ, Clark JP, Minton DM, Konopka AR.",
+      "pubYear": "2025",
+      "doi": "10.1152/japplphysiol.00432.2025",
+      "pmid": "40695624",
+      "pmcid": "PMC12375879",
+      "id": "40695624",
+      "source": "MED"
+    },
+    {
+      "title": "Molecular profiling of high-level athlete skeletal muscle after acute endurance or resistance exercise - A systems biology approach.",
+      "authorString": "Reitzner SM, Emanuelsson EB, Arif M, Kaczkowski B, Kwon AT, Mardinoglu A, Arner E, Chapman MA, Sundberg CJ.",
+      "pubYear": "2024",
+      "doi": "10.1016/j.molmet.2023.101857",
+      "pmid": "38141850",
+      "pmcid": "PMC10805945",
+      "id": "38141850",
+      "source": "MED"
+    },
+    {
+      "title": "Effects of short-term endurance and strength exercise in the molecular regulation of skeletal muscle in hyperinsulinemic and hyperglycemic Slc2a4<sup>+/-</sup> mice.",
+      "authorString": "Mu\u00f1oz VR, Botezelli JD, Gaspar RC, da Rocha AL, Vieira RFL, Crisol BM, Braga RR, Severino MB, Nakandakari SCBR, Antunes GC, Brunetto SQ, Ramos CD, Velloso LA, Simabuco FM, de Moura LP, da Silva ASR, Ropelle ER, Cintra DE, Pauli JR.",
+      "pubYear": "2023",
+      "doi": "10.1007/s00018-023-04771-2",
+      "pmid": "37052684",
+      "pmcid": "PMC11072257",
+      "id": "37052684",
+      "source": "MED"
+    },
+    {
+      "title": "Increased mitochondrial surface area and cristae density in the skeletal muscle of strength athletes.",
+      "authorString": "Botella J, Schytz CT, Pehrson TF, Hokken R, Laugesen S, Aagaard P, Suetta C, Christensen B, \u00d8rtenblad N, Nielsen J.",
+      "pubYear": "2023",
+      "doi": "10.1113/jp284394",
+      "pmid": "37042493",
+      "pmcid": null,
+      "id": "37042493",
+      "source": "MED"
+    },
+    {
+      "title": "Molecular landscape of sex- and modality-specific exercise adaptation in human skeletal muscle through large-scale multi-omics integration.",
+      "authorString": "Jacques M, Landen S, Sharples AP, Garnham A, Schittenhelm R, Steele J, Heikkinen A, Sillanp\u00e4\u00e4 E, Ollikainen M, Broatch J, Zarekookandeh N, Hanson O, Ekstr\u00f6m O, Asplund O, Lamon S, Alexander SE, Smith C, Bauer C, Woessner MN, Levinger I, Teschendorff AE, Gillberg L, Blom I, Helge JW, Harvey NR, Haupt LM, Griffiths LR, Deshmukh AS, Pietil\u00e4inen KH, Piiril\u00e4 P, Seaborne RAE, Klevjer M, Bye A, Wisl\u00f8ff U, Jones-Freeman B, Eynon N.",
+      "pubYear": "2025",
+      "doi": "10.1016/j.celrep.2025.115750",
+      "pmid": "40445834",
+      "pmcid": null,
+      "id": "40445834",
+      "source": "MED"
+    },
+    {
+      "title": "Skeletal muscle hypertrophy: cell growth is cell growth.",
+      "authorString": "Burke BI, Ismaeel A, von Walden F, Murach KA, McCarthy JJ.",
+      "pubYear": "2024",
+      "doi": "10.1152/ajpcell.00418.2024",
+      "pmid": "39069829",
+      "pmcid": "PMC11901336",
+      "id": "39069829",
+      "source": "MED"
+    },
+    {
+      "title": "Contractile regulation of the glucocorticoid-sensitive transcriptome in young and aged skeletal muscle.",
+      "authorString": "Laskin GR, Waddell DS, Vied C, Gordon BS.",
+      "pubYear": "2024",
+      "doi": "10.1152/ajpendo.00223.2024",
+      "pmid": "39259162",
+      "pmcid": "PMC11559643",
+      "id": "39259162",
+      "source": "MED"
+    },
+    {
+      "title": "The 24-Hour Time Course of Integrated Molecular Responses to Resistance Exercise in Human Skeletal Muscle Implicates  <i>MYC</i>  as a Hypertrophic Regulator That is Sufficient for Growth",
+      "authorString": "Edman S, Jones RG, Jannig PR, Fernandez-Gonzalo R, Norrbom J, Thomas NT, Khadgi S, Koopmans PJ, Morena F, Peterson CS, Scott LN, Greene NP, Figueiredo VC, Fry CS, Zhengye L, Lanner JT, Wen Y, Alkner B, Murach KA, von Walden F.",
+      "pubYear": "2024",
+      "doi": "10.1101/2024.03.26.586857",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR828246",
+      "source": "PPR"
+    },
+    {
+      "title": "Combined aerobic and resistance exercise training alters the spatial transcriptome of skeletal muscle in young adults",
+      "authorString": "Stec MJ, Graham ZA, Su Q, Adler C, Ni M, Rouzic VL, Golann DR, Ferrara PJ, Halasz G, Sleeman MW, Lavin KM, Broderick TJ, Bamman MM.",
+      "pubYear": "2024",
+      "doi": "10.1101/2024.06.07.597971",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR864769",
+      "source": "PPR"
+    },
+    {
+      "title": "Dileucine-supplemented essential amino acids support whole-body anabolism after resistance exercise and serum-stimulated cell-based anabolism.",
+      "authorString": "Aguilera JA, Tinline-Goodfellow CT, Lees MJ, Kortebi I, West DWD, Abou Sawan S, Sharma M, Bashir R, Barnes TM, Ulanov AV, Burd NA, Moore DR.",
+      "pubYear": "2025",
+      "doi": "10.1080/15502783.2025.2590090",
+      "pmid": "41321015",
+      "pmcid": "PMC12671060",
+      "id": "41321015",
+      "source": "MED"
+    },
+    {
+      "title": "Different Resistance Exercise Loading Paradigms Similarly Affect Skeletal Muscle Gene Expression Patterns of Myostatin-Related Targets and mTORC1 Signaling Markers.",
+      "authorString": "McIntosh MC, Sexton CL, Godwin JS, Ruple BA, Michel JM, Plotkin DL, Ziegenfuss TN, Lopez HL, Smith R, Dwaraka VB, Sharples AP, Dalbo VJ, Mobley CB, Vann CG, Roberts MD.",
+      "pubYear": "2023",
+      "doi": "10.3390/cells12060898",
+      "pmid": "36980239",
+      "pmcid": "PMC10047349",
+      "id": "36980239",
+      "source": "MED"
+    },
+    {
+      "title": "Artificial neural network inference analysis identified novel genes and gene interactions associated with skeletal muscle aging.",
+      "authorString": "Tarum J, Ball G, Gustafsson T, Altun M, Santos L.",
+      "pubYear": "2024",
+      "doi": "10.1002/jcsm.13562",
+      "pmid": "39210538",
+      "pmcid": "PMC11446686",
+      "id": "39210538",
+      "source": "MED"
+    },
+    {
+      "title": "The effect of neuromuscular electrical stimulation on the human skeletal muscle transcriptome.",
+      "authorString": "Flodin J, Reitzner SM, Emanuelsson EB, Sundberg CJ, Ackermann P.",
+      "pubYear": "2024",
+      "doi": "10.1111/apha.14129",
+      "pmid": "38459757",
+      "pmcid": null,
+      "id": "38459757",
+      "source": "MED"
+    },
+    {
+      "title": "Molecular Landscape of Modality-Specific Exercise Adaptation in Human Skeletal Muscle through Large-Scale Multi-OMICs Integration",
+      "authorString": "Jacques M, Landen S, Sharples AP, Garnham A, Schittenhelm R, Stele J, Heikkinen A, Sillanp\u00e4\u00e4 E, Ollikainen M, Broatch J, Zarekookandeh N, Hanson O, Ekstr\u00f6m O, Asplund O, Lamon S, Alexander SE, Smith C, Bauer C, Woessner MN, Levinger I, Teschendorff AE, Gillberg L, Blom I, Wulff Helge J, Harvey NR, Haupt LM, Griffiths LR, Deshmukh AS, Pietil\u00e4inen KH, Piiril\u00e4 P, Seaborne RA, Jones-Freeman B, Eynon N.",
+      "pubYear": "2024",
+      "doi": "10.1101/2024.07.14.603458",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR881586",
+      "source": "PPR"
+    },
+    {
+      "title": "Molecular profiling of high-level athlete skeletal muscle after acute exercise \u2013 a systems biology approach",
+      "authorString": "Reitzner SM, Emanuelsson EB, Arif M, Kaczkowski B, Kwon AT, Mardinoglu A, Arner E, Chapman MA, Sundberg CJ.",
+      "pubYear": "2023",
+      "doi": "10.1101/2023.04.11.535671",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR643421",
+      "source": "PPR"
+    },
+    {
+      "title": "Mustn1 is a smooth muscle cell-secreted microprotein that modulates skeletal muscle extracellular matrix composition.",
+      "authorString": "Ducommun S, Jannig PR, Cervenka I, Murgia M, Mittenb\u00fchler MJ, Chernogubova E, Dias JM, Jude B, Correia JC, Van Vranken JG, Ocana-Santero G, Porsmyr-Palmertz M, McCann Haworth S, Mart\u00ednez-Redondo V, Liu Z, Carlstr\u00f6m M, Mann M, Lanner JT, Teixeira AI, Maegdefessel L, Spiegelman BM, Ruas JL.",
+      "pubYear": "2024",
+      "doi": "10.1016/j.molmet.2024.101912",
+      "pmid": "38458566",
+      "pmcid": "PMC10950823",
+      "id": "38458566",
+      "source": "MED"
+    },
+    {
+      "title": "Methylome-proteome integration after late-life voluntary exercise training reveals regulation and target information for improved skeletal muscle health.",
+      "authorString": "Chambers TL, Dimet-Wiley A, Keeble AR, Haghani A, Lo WJ, Kang G, Brooke R, Horvath S, Fry CS, Watowich SJ, Wen Y, Murach KA.",
+      "pubYear": "2025",
+      "doi": "10.1113/jp286681",
+      "pmid": "39058663",
+      "pmcid": "PMC11702923",
+      "id": "39058663",
+      "source": "MED"
+    },
+    {
+      "title": "Rheumatoid sarcopenia: loss of skeletal muscle strength and mass in rheumatoid arthritis.",
+      "authorString": "Bennett JL, Pratt AG, Dodds R, Sayer AA, Isaacs JD.",
+      "pubYear": "2023",
+      "doi": "10.1038/s41584-023-00921-9",
+      "pmid": "36801919",
+      "pmcid": null,
+      "id": "36801919",
+      "source": "MED"
+    },
+    {
+      "title": "Autophagy and Exercise: Current Insights and Future Research Directions.",
+      "authorString": "Botella J, Shaw CS, Bishop DJ.",
+      "pubYear": "2024",
+      "doi": "10.1055/a-2153-9258",
+      "pmid": "37582398",
+      "pmcid": null,
+      "id": "37582398",
+      "source": "MED"
+    },
+    {
+      "title": "Electrical pulse stimulation-induced muscle contraction alters the microRNA and mRNA profiles of circulating extracellular vesicles in mice.",
+      "authorString": "Kawanishi N, Tominaga T, Suzuki K.",
+      "pubYear": "2023",
+      "doi": "10.1152/ajpregu.00121.2022",
+      "pmid": "37092746",
+      "pmcid": null,
+      "id": "37092746",
+      "source": "MED"
+    }
+  ]
+}

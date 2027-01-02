@@ -1,0 +1,22 @@
+{
+  "n_strength": 6,
+  "n_control": 6,
+  "strength_mean": 0.010884013523282698,
+  "control_mean": 0.007334746415111317,
+  "strength_sd": 0.019787582739704712,
+  "control_sd": 0.031000295677648167,
+  "difference": 0.0035492671081713808,
+  "ci_low": -0.03072610438521554,
+  "ci_high": 0.037824638601558304,
+  "p": 0.8187288842083551,
+  "welch_df": 8.494260912245862,
+  "n_selected": 24,
+  "n_retained": 24,
+  "n_driver_union": 331,
+  "n_reserve_union": 700,
+  "n_overlap": 0,
+  "permutation_p": 0.8225108225108225,
+  "permutation_assignments": 924,
+  "eligible_size_pathways": 376,
+  "total_gmt_pathways": 991
+}

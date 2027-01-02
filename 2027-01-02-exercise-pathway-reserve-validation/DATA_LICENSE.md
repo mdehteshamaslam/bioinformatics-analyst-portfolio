@@ -1,0 +1,10 @@
+# Provenance, usage and redistribution
+Retrieved 2 January 2027 (India); exact URLs and SHA-256 hashes in [provenance.json](provenance.json). Public human skeletal muscle microarray expression, not controlled-access genomic variants, not identifiable patient records. No per-donor expression, source sample identifiers or raw files redistributed. Only aggregate QC, pathway membership (gene IDs from open pathway annotations), statistical summaries, plots and code are committed. Users retrieve GEO files directly from NCBI.
+
+| Input | Original source / citation | Usage |
+|---|---|---|
+| GSE28422, GPL570 | [GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE28422), [platform](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570); [Raue et al. 2012](https://doi.org/10.1152/japplphysiol.00435.2011) | Public processed normalized array, coded samples; no source-specific blanket license verified. |
+| GSE59088, GPL6244 | [GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59088), [platform](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6244); [Vissing & Schjerling 2014](https://doi.org/10.1038/sdata.2014.41) | Public processed normalized array. Access does not establish unrestricted rights for all files; no raw redistribution. |
+| WikiPathways | [archive](https://data.wikipathways.org/20261210/gmt/); [2024 citation](https://doi.org/10.1093/nar/gkad960); [2018 database article](https://academic.oup.com/nar/article/46/D1/D661/4612963) | Pathway content CC0 per database article. Archive filename 20261210; embedded header 20261211; exact file hash identifies used version. Original GMT not redistributed. |
+
+See [NCBI GEO disclaimer](https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html): access is open but submitters may claim rights; NCBI does not grant blanket authorization for submitted data. Cite both original papers and GEO accessions. Recheck source terms for new uses. No clinical advice, patient records, claims of diagnostic or therapy performance. 

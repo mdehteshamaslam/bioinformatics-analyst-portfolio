@@ -1,0 +1,327 @@
+{
+  "query": "(TITLE_ABS:\"gene set enrichment\" OR TITLE_ABS:\"pathway enrichment\") AND (TITLE_ABS:reproducibility OR TITLE_ABS:replication OR TITLE_ABS:validation) AND (TITLE_ABS:\"leading edge\" OR TITLE_ABS:\"gene subset\")",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22gene+set+enrichment%22+OR+TITLE_ABS%3A%22pathway+enrichment%22%29+AND+%28TITLE_ABS%3Areproducibility+OR+TITLE_ABS%3Areplication+OR+TITLE_ABS%3Avalidation%29+AND+%28TITLE_ABS%3A%22leading+edge%22+OR+TITLE_ABS%3A%22gene+subset%22%29&format=json&pageSize=40&resultType=core",
+  "count": 32,
+  "results": [
+    {
+      "title": "Integrative transcriptomic analysis identifies a candidate breast cancer treatment-resistance signature using RUVIII-PRPS normalized data and DESeq2.",
+      "authorString": "Hafezi-Bakhtiari G, Mohamadi Farsani F, Ganjalikhany MR.",
+      "pubYear": "2026",
+      "doi": "10.1016/j.tranon.2026.103149",
+      "pmid": "43181200",
+      "pmcid": "PMC13889511",
+      "id": "43181200",
+      "source": "MED"
+    },
+    {
+      "title": "Integrated Transcriptomic Analysis and Experimental Validation Reveal Source-Associated SYK Expression Heterogeneity and Osteoimmune Transcriptional Signatures in Postmenopausal Osteoporosis.",
+      "authorString": "Liu Z, Xu L, Lu F, Teng F, Zhang X, Zhou L, Liu Z, Wen L, Jiang J, Xia Y.",
+      "pubYear": "2026",
+      "doi": "10.3390/biology15232237",
+      "pmid": "43177424",
+      "pmcid": "PMC13858213",
+      "id": "43177424",
+      "source": "MED"
+    },
+    {
+      "title": "Distinct Transcriptional Responses to 17\u03b2-Estradiol in Human Meniscal Fibrochondrocytes from a Female and a Male Donor.",
+      "authorString": "Yu Y, Vergis J, Eby HM, Markho M, Kopacz J, Cartwright K, Hershey M, Liu J, McCullumsmith RE.",
+      "pubYear": "2026",
+      "doi": "10.3390/ijms27219881",
+      "pmid": "43028127",
+      "pmcid": "PMC13763670",
+      "id": "43028127",
+      "source": "MED"
+    },
+    {
+      "title": "Hepatic physiological and transcriptomic responses associated with behavioral cold tolerance in greenfin horse-faced filefish (Thamnaconus septentrionalis) during acute cold exposure.",
+      "authorString": "Liu Y, Ye H, Zhao W, Wang Y, Zou Y, Wang J, Song A, Yu C.",
+      "pubYear": "2026",
+      "doi": "10.1016/j.jtherbio.2026.104647",
+      "pmid": "43216320",
+      "pmcid": null,
+      "id": "43216320",
+      "source": "MED"
+    },
+    {
+      "title": "Transcriptomic differences in chromatin and cell cycle regulation in A549 cells after irradiation with carbon ions and X-rays.",
+      "authorString": "Nisar H, Ser\u00e7in \u00d6, Hellweg CE.",
+      "pubYear": "2026",
+      "doi": "10.3389/fonc.2026.1869974",
+      "pmid": "42524029",
+      "pmcid": "PMC13408517",
+      "id": "42524029",
+      "source": "MED"
+    },
+    {
+      "title": "Identification of distinct gene and miRNA expression profiles in severe early-onset COPD providing novel insights in disease pathogenesis.",
+      "authorString": "Bekker NJ, Van Nijnatten JL, Horvatovich PL, Wolters JC, Guryev V, Karp T, Kooistra W, Reinders-Luinge M, Woldhuis RR, Timens W, Faiz A, van den Berge M, Brandsma CA.",
+      "pubYear": "2026",
+      "doi": "10.1136/thorax-2025-224419",
+      "pmid": "42481400",
+      "pmcid": null,
+      "id": "42481400",
+      "source": "MED"
+    },
+    {
+      "title": "Transcriptomic Evidence of MAS1 Receptor Dysregulation and a Failed Compensatory State in Human Vascular Cognitive Impairment",
+      "authorString": "Hoyer-Kimura C, Huentelman M, Hay M.",
+      "pubYear": "2026",
+      "doi": "10.64898/2026.05.06.26352482",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1236147",
+      "source": "PPR"
+    },
+    {
+      "title": "Cross-cohort transcriptomic analysis identifies a reproducible immune-active program associated with neoadjuvant treatment response in rectal cancer",
+      "authorString": "FEI X, CHEN H, ZHANG Y, ZHOU F.",
+      "pubYear": "2026",
+      "doi": "10.21203/rs.3.rs-10645533/v1",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1310851",
+      "source": "PPR"
+    },
+    {
+      "title": "Full-ranking transcriptomic analysis reveals a shared NF-\u03baB inflammatory program across vascular-wall spot clusters during venous arterialization.",
+      "authorString": "Layton GR, Antoun I, Angelini GD, Evans P, Antoniades C, Murphy GJ, Zakkar M.",
+      "pubYear": "2026",
+      "doi": "10.1016/j.vph.2026.107736",
+      "pmid": "43186839",
+      "pmcid": null,
+      "id": "43186839",
+      "source": "MED"
+    },
+    {
+      "title": "Systematic Review and Meta-Analysis of Genome-Wide CRISPR-Cas Screens to Identify Host Factors Involved in HIV-1 Infection.",
+      "authorString": "Zhu M, Sun Z, Xu K, Ye L.",
+      "pubYear": "2026",
+      "doi": "10.3390/v18101135",
+      "pmid": "42944055",
+      "pmcid": "PMC13709478",
+      "id": "42944055",
+      "source": "MED"
+    },
+    {
+      "title": "Polycomb-Derived Posttraumatic Stress Disorder (PTSD) Signals Diverge From Classical Aging Pathways and Converge on Neuroimmune Genes.",
+      "authorString": "Cheung N.",
+      "pubYear": "2026",
+      "doi": "10.7759/cureus.112717",
+      "pmid": "42459169",
+      "pmcid": "PMC13371501",
+      "id": "42459169",
+      "source": "MED"
+    },
+    {
+      "title": "Transient acceleration of &lt;i&gt;Lyophyllum decastes&lt;/i&gt; mycelial biomass accumulation by &lt;i&gt;Acanthopanax senticosus&lt;/i&gt; extract.",
+      "authorString": "Wen S, Li W, Jian R, Wei X, Sun X, Liu C, Li W, Wen C, Yang W, Yang Y, Wang H, Qiu Z.",
+      "pubYear": "2026",
+      "doi": "10.3389/fmicb.2026.1894250",
+      "pmid": "42756431",
+      "pmcid": "PMC13582560",
+      "id": "42756431",
+      "source": "MED"
+    },
+    {
+      "title": "Genomic Regions Associated with Respiratory Disease in Holstein Calves in the Southern United States.",
+      "authorString": "Herrick AL, Kiser JN, White SN, Neibergs HL.",
+      "pubYear": "2025",
+      "doi": "10.3390/genes16070741",
+      "pmid": "40725399",
+      "pmcid": "PMC12294756",
+      "id": "40725399",
+      "source": "MED"
+    },
+    {
+      "title": "Whole-transcriptome identification of deleterious variants in candidate genes linked to bovine paratuberculosis.",
+      "authorString": "Badia-Bringu\u00e9 G, Lam S, C\u00e1novas \u00c1, Alonso-Hearn M.",
+      "pubYear": "2026",
+      "doi": "10.1038/s41598-026-37675-9",
+      "pmid": "41588165",
+      "pmcid": "PMC12905410",
+      "id": "41588165",
+      "source": "MED"
+    },
+    {
+      "title": "Neutrophil extracellular traps-associated candidate genes in IgA vasculitis: an exploratory multi-omics analysis integrating transcriptomics and Mendelian randomization.",
+      "authorString": "Lin L, Wu Z, Wu J, Luo W.",
+      "pubYear": "2026",
+      "doi": "10.1186/s12969-026-01197-5",
+      "pmid": "41787453",
+      "pmcid": "PMC13078038",
+      "id": "41787453",
+      "source": "MED"
+    },
+    {
+      "title": "Computational Transcriptional Deconvolution and Purity-Corrected Analysis Characterizes Invasion Programs in IDH-Wildtype Glioblastoma: Proneural Distinctiveness, Transcription Factor Proxy Activity, and Dual Mechanisms of Therapeutic Resistance",
+      "authorString": "Saadawy M, Elkoumi O, Saadawy E.",
+      "pubYear": "2026",
+      "doi": "10.21203/rs.3.rs-9716905/v1",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR1234671",
+      "source": "PPR"
+    },
+    {
+      "title": "Validation of loci and genes associated with fertility in Holstein cows using gene-set enrichment analysis-SNP and genotype-by-sequencing.",
+      "authorString": "Kiser JN, Seabury CM, Neupane M, Moraes JGN, Herrick AL, Dalton J, Burns GW, Spencer TE, Neibergs HL.",
+      "pubYear": "2025",
+      "doi": "10.1186/s12864-025-11364-9",
+      "pmid": "39984840",
+      "pmcid": "PMC11846197",
+      "id": "39984840",
+      "source": "MED"
+    },
+    {
+      "title": "Integrative Transcriptomic and Perturbagen Analyses Reveal Sex-Specific Molecular Signatures Across Glioma Subtypes.",
+      "authorString": "Rami Reddy MVSR, Wood JF, Norris J, Becker K, Murphy SC, Doddi S, Imami A, Ryan V WG, Nguyen J, Schroeder J, Eisenmann K, McCullumsmith RE.",
+      "pubYear": "2025",
+      "doi": "10.3390/cancers18010052",
+      "pmid": "41514565",
+      "pmcid": "PMC12784860",
+      "id": "41514565",
+      "source": "MED"
+    },
+    {
+      "title": "Database-assisted screening of autism spectrum disorder related gene set.",
+      "authorString": "Kereszturi \u00c9.",
+      "pubYear": "2024",
+      "doi": "10.1186/s13041-024-01127-0",
+      "pmid": "39123267",
+      "pmcid": "PMC11316361",
+      "id": "39123267",
+      "source": "MED"
+    },
+    {
+      "title": "An Interaction-Based Method for Refining Results From Gene Set Enrichment Analysis.",
+      "authorString": "Wang Y, Hong Y, Mao S, Jiang Y, Cui Y, Pan J, Luo Y.",
+      "pubYear": "2022",
+      "doi": "10.3389/fgene.2022.890672",
+      "pmid": "35706447",
+      "pmcid": "PMC9189359",
+      "id": "35706447",
+      "source": "MED"
+    },
+    {
+      "title": "Altered Peripheral Blood Gene Expression in Childhood Cancer Survivors With Anthracycline-Induced Cardiomyopathy - A COG-ALTE03N1 Report.",
+      "authorString": "Singh P, Shah DA, Jouni M, Cejas RB, Crossman DK, Magdy T, Qiu S, Wang X, Zhou L, Sharafeldin N, Hageman L, McKenna DE, Armenian SH, Balis FM, Hawkins DS, Keller FG, Hudson MM, Neglia JP, Ritchey AK, Ginsberg JP, Landier W, Bhatia R, Burridge PW, Bhatia S.",
+      "pubYear": "2023",
+      "doi": "10.1161/jaha.123.029954",
+      "pmid": "37750583",
+      "pmcid": "PMC10727235",
+      "id": "37750583",
+      "source": "MED"
+    },
+    {
+      "title": "Dissecting Crucial Gene Markers Involved in HPV-Associated Oropharyngeal Squamous Cell Carcinoma from RNA-Sequencing Data through Explainable Artificial Intelligence.",
+      "authorString": "Sekaran K, Varghese RP, Krishnan S, Zayed H, El Allali A, Doss GPC.",
+      "pubYear": "2024",
+      "doi": "10.31083/j.fbl2906220",
+      "pmid": "38940026",
+      "pmcid": null,
+      "id": "38940026",
+      "source": "MED"
+    },
+    {
+      "title": "Gene-Interaction-Sensitive enrichment analysis in congenital heart disease.",
+      "authorString": "Woodward AA, Taylor DM, Goldmuntz E, Mitchell LE, Agopian AJ, Moore JH, Urbanowicz RJ.",
+      "pubYear": "2022",
+      "doi": "10.1186/s13040-022-00287-w",
+      "pmid": "35151364",
+      "pmcid": "PMC8841104",
+      "id": "35151364",
+      "source": "MED"
+    },
+    {
+      "title": "Prognostic modeling of the immune-centric transcriptome reveals interleukin signaling candidates contributing to differential patient outcomes.",
+      "authorString": "Watza D, Lusk CM, Dyson G, Purrington KS, Chen K, Wenzlaff AS, Ratliff V, Neslund-Dudas C, Bepler G, Schwartz AG.",
+      "pubYear": "2018",
+      "doi": "10.1093/carcin/bgy119",
+      "pmid": "30202894",
+      "pmcid": "PMC6314333",
+      "id": "30202894",
+      "source": "MED"
+    },
+    {
+      "title": "Microarray profiling of hypothalamic gene expression changes in Huntington's disease mouse models.",
+      "authorString": "Dickson E, Dwijesha AS, Andersson N, Lundh S, Bj\u00f6rkqvist M, Peters\u00e9n \u00c5, Soylu-Kucharz R.",
+      "pubYear": "2022",
+      "doi": "10.3389/fnins.2022.1027269",
+      "pmid": "36408416",
+      "pmcid": "PMC9671106",
+      "id": "36408416",
+      "source": "MED"
+    },
+    {
+      "title": "Molecular modeling of C1-inhibitor as SARS-CoV-2 target identified from the immune signatures of multiple tissues:\u00a0An integrated bioinformatics study.",
+      "authorString": "Sekaran K, Polachirakkal Varghese R, Gnanasambandan R, Karthik G, Ramya I, George Priya Doss C.",
+      "pubYear": "2023",
+      "doi": "10.1002/cbf.3769",
+      "pmid": "36517964",
+      "pmcid": null,
+      "id": "36517964",
+      "source": "MED"
+    },
+    {
+      "title": "A radiogenomics biomarker based on immunological heterogeneity for non-invasive prognosis of renal clear cell carcinoma.",
+      "authorString": "Gao J, Ye F, Han F, Jiang H, Zhang J.",
+      "pubYear": "2022",
+      "doi": "10.3389/fimmu.2022.956679",
+      "pmid": "36177018",
+      "pmcid": "PMC9513051",
+      "id": "36177018",
+      "source": "MED"
+    },
+    {
+      "title": "Biomarker-based outcome prediction in prostate adenocarcinoma depends on the  <i>TMPRSS2-ERG</i>  status",
+      "authorString": "Gerke JS, Orth MF, Tolkach Y, Romero-P\u00e9rez L, Wehweck F, Stein S, Musa J, Knott MML, H\u00f6lting TLB, Li J, Sannino G, Marchetto A, Ohmura S, Cidre-Aranaz F, M\u00fcller-Nurasyid M, Strauch K, Stief C, Kristiansen G, Kirchner T, Buchner A, Gr\u00fcnewald TGP.",
+      "pubYear": "2019",
+      "doi": "10.1101/546200",
+      "pmid": null,
+      "pmcid": null,
+      "id": "PPR69915",
+      "source": "PPR"
+    },
+    {
+      "title": "PATH-63. TRANSCRIPTIONAL SIGNATURES IN HISTOLOGIC STRUCTURES WITHIN GLIOBLASTOMA TUMORS MAY PREDICT PERSONALIZED TREATMENT SENSITIVITY AND SURVIVAL",
+      "authorString": "Kersch C, Claunch C, Ambady P, Bucher E, Schwartz D, Barajas R, Iliff J, Heiser L, Muldoon L, Neuwelt E.",
+      "pubYear": "2019",
+      "doi": null,
+      "pmid": null,
+      "pmcid": "PMC6847743",
+      "id": "PMC6847743",
+      "source": "PMC"
+    },
+    {
+      "title": "Identification of Master Regulator Genes in Human Periodontitis.",
+      "authorString": "Sawle AD, Kebschull M, Demmer RT, Papapanou PN.",
+      "pubYear": "2016",
+      "doi": "10.1177/0022034516653588",
+      "pmid": "27302879",
+      "pmcid": "PMC4959625",
+      "id": "27302879",
+      "source": "MED"
+    },
+    {
+      "title": "Genome-wide DNA methylation and gene expression analyses of monozygotic twins discordant for intelligence levels.",
+      "authorString": "Yu CC, Furukawa M, Kobayashi K, Shikishima C, Cha PC, Sese J, Sugawara H, Iwamoto K, Kato T, Ando J, Toda T.",
+      "pubYear": "2012",
+      "doi": "10.1371/journal.pone.0047081",
+      "pmid": "23082141",
+      "pmcid": "PMC3474830",
+      "id": "23082141",
+      "source": "MED"
+    },
+    {
+      "title": "MAPK Activation Predicts Poor Outcome and the MEK Inhibitor, Selumetinib, Reverses Antiestrogen Resistance in ER-Positive High-Grade Serous Ovarian Cancer.",
+      "authorString": "Hew KE, Miller PC, El-Ashry D, Sun J, Besser AH, Ince TA, Gu M, Wei Z, Zhang G, Brafford P, Gao W, Lu Y, Mills GB, Slingerland JM, Simpkins F.",
+      "pubYear": "2016",
+      "doi": "10.1158/1078-0432.ccr-15-0534",
+      "pmid": "26482043",
+      "pmcid": "PMC4755805",
+      "id": "26482043",
+      "source": "MED"
+    }
+  ]
+}

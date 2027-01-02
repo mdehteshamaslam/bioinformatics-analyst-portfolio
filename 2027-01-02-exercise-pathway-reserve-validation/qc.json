@@ -1,0 +1,44 @@
+{
+  "discovery": {
+    "total_array_rows": 54675,
+    "total_array_samples": 110,
+    "included_samples": 30,
+    "numeric_missing_cells": 0,
+    "nonpositive_cells": 0,
+    "submitted_values_min": 0.0806933,
+    "submitted_values_median": 200.778,
+    "submitted_values_max": 215554.0,
+    "unmapped_or_ambiguous_rows": 11771,
+    "unique_mapping_rows": 42904,
+    "mapped_genes": 20848,
+    "genes_with_incomplete_collapsed_values": 0
+  },
+  "validation": {
+    "total_array_rows": 28869,
+    "total_array_samples": 54,
+    "included_samples": 54,
+    "numeric_missing_cells": 0,
+    "nonpositive_cells": 0,
+    "submitted_values_min": 2.4511,
+    "submitted_values_median": 4.687844999999999,
+    "submitted_values_max": 14.1742,
+    "unmapped_or_ambiguous_rows": 9063,
+    "unique_mapping_rows": 19806,
+    "mapped_genes": 18992,
+    "genes_with_incomplete_collapsed_values": 0
+  },
+  "common_complete_genes": 17056,
+  "discovery_pairs": 15,
+  "discovery_incomplete_pairs": 1,
+  "validation_complete_triplets": 18,
+  "validation_incomplete_triplets": 0,
+  "discovery_pairs_by_sex": {
+    "Male": 8,
+    "Female": 7
+  },
+  "validation_pairs_by_group": {
+    "S": 6,
+    "C": 6,
+    "E": 6
+  }
+}
