@@ -1,0 +1,6 @@
+raw/
+__pycache__/
+.venv/
+*.part
+.env
+*.log
