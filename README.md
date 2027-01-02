@@ -13,7 +13,8 @@ Independent analyses of publicly accessible research data, with a transparent sc
 | [05 · Proteome tissue-panel robustness](2026-12-30-proteome-tissue-panel-robustness/) | Wang PXD010154 and MannLab/HPA PXD074522 | Matched tissue coverage QC, comparator-omission benchmark, cross-atlas verification and sensitivity |
 | [06 · Ceramide cross-analyte calibration](2026-12-31-ceramide-cross-analyte-calibration/) | Torta et al. 2024 human plasma ring trial | Interlaboratory QC, held-target/held-lab reference transfer, paired log-error, robustness and novelty screen |
 | [07 · Same-target drug response discordance transfer](2027-01-01-drug-response-discordance-transfer/) | Sanger GDSC1/GDSC2 release 8.4 | Paired assay harmonization, lineage-relative ranks, matched control contrasts, conditional bootstrap and sensitivity analysis |
+| [08 · Exercise pathway reserve-signal transfer](2027-01-02-exercise-pathway-reserve-validation/) | NCBI GEO GSE28422 and GSE59088; WikiPathways | Cross-platform annotation, disjoint discovery-driver exclusion, paired ranks, external control comparison and sensitivity analysis |
 
-Projects 01–02 are portfolio/replication baselines. Projects 03–07 are provisionally novelty-screened research benchmarks, not a claim of journal acceptance.
+Projects 01–02 are portfolio/replication baselines. Projects 03–08 are provisionally novelty-screened research benchmarks, not a claim of journal acceptance.
 
 Each dated project has setup and data retrieval instructions in its README. Raw datasets are excluded unless redistribution is explicitly permitted.
